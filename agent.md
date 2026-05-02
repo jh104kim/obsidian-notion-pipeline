@@ -33,63 +33,13 @@ Primary trip context:
 
 ## Skill Registry
 
-Use these skill names as the project vocabulary for future work:
+Use these skill files as the project vocabulary for future work:
 
-### `trip_itinerary_ingest`
-
-Use when converting an itinerary image or PDF into structured Markdown and CSV.
-
-Outputs:
-
-- source transcription
-- day-by-day Markdown
-- Notion-ready itinerary CSV
-- items needing confirmation
-
-### `notion_mcp_bootstrap`
-
-Use when connecting Codex to Notion, creating databases, or loading rows into Notion.
-
-Includes:
-
-- `codex mcp add notion`
-- OAuth login
-- page access verification
-- database creation
-- bulk row population
-
-### `obsidian_mcp_wsl_bridge`
-
-Use when Obsidian runs on Windows but Codex is operating from WSL.
-
-Includes:
-
-- Local REST API verification
-- Windows localhost versus WSL localhost diagnosis
-- proxy setup for MCP calls
-- vault file listing and content reads
-
-### `packing_list_builder`
-
-Use when building or expanding a trip packing checklist from destination-specific guidance.
-
-Includes:
-
-- mandatory versus recommended items
-- day-specific packing
-- hut or lodge etiquette
-- weather and terrain risk items
-
-### `github_publish_initial`
-
-Use when preparing a local workspace for a first commit, pushing to a new remote, and documenting the repo.
-
-Includes:
-
-- repo initialization
-- commit staging
-- remote setup
-- push verification
+- [`skills/travel-oze-trip-itinerary-ingest/SKILL.md`](./skills/travel-oze-trip-itinerary-ingest/SKILL.md)
+- [`skills/travel-oze-notion-mcp-bootstrap/SKILL.md`](./skills/travel-oze-notion-mcp-bootstrap/SKILL.md)
+- [`skills/travel-oze-obsidian-mcp-wsl-bridge/SKILL.md`](./skills/travel-oze-obsidian-mcp-wsl-bridge/SKILL.md)
+- [`skills/travel-oze-packing-list-builder/SKILL.md`](./skills/travel-oze-packing-list-builder/SKILL.md)
+- [`skills/travel-oze-github-publish-initial/SKILL.md`](./skills/travel-oze-github-publish-initial/SKILL.md)
 
 ## Current Trip Documents
 
