@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 752,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/lukepadiachy/supabase-for-beginners/blob/main/docs/prerequisites.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/lukepadiachy/supabase-for-beginners/blob/main/docs/prerequisites.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 710,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/database/overview.mdx",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/database/overview.mdx",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 826,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/apps/docs/DEVELOPERS.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/apps/docs/DEVELOPERS.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 749,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 936,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/auth/managing-user-data.mdx",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/auth/managing-user-data.mdx",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 951,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://github.com/supabase",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 777,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/orgs/supabase/discussions/41806",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/orgs/supabase/discussions/41806",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 519,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/docker/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/docker/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 779,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/getting-started/tutorials/with-vue-3.mdx",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/supabase/supabase/blob/master/apps/docs/content/guides/getting-started/tutorials/with-vue-3.mdx",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 870,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://github.com/rowyio/buildship-docs/blob/main/pages/tutorials/supabase-rpc.mdx",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/buildship-ai/buildship-docs/blob/main/pages/tutorials/supabase-rpc.mdx",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1077,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://github.com/orgs/supabase/discussions/30213",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/orgs/supabase/discussions/30213",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 518,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://github.com/iamshaunjp/Supabase-Tutorial-for-Beginners",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/iamshaunjp/Supabase-Tutorial-for-Beginners",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 801,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://yoonschallenge.tistory.com/199",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://yoonschallenge.tistory.com/199",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 141,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 97,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 68,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:29+09:00"
+  },
+  {
+    "url": "https://applewiki.tistory.com/entry/%EB%AC%B4%EB%A3%8C-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%9D%98-%EC%B6%94%EC%B2%9C-%EC%99%95%EC%B4%88%EB%B3%B4%EB%8F%84-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-%EC%BD%94%EB%94%A9-%EC%9E%85%EB%AC%B8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://applewiki.tistory.com/entry/%EB%AC%B4%EB%A3%8C-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B0%95%EC%9D%98-%EC%B6%94%EC%B2%9C-%EC%99%95%EC%B4%88%EB%B3%B4%EB%8F%84-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-%EC%BD%94%EB%94%A9-%EC%9E%85%EB%AC%B8",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 112,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 976,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://core.asiae.co.kr/article/2025061208401731521",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://core.asiae.co.kr/article/2025061208401731521",
+    "content_type": "text/html",
+    "elapsed_ms": 87,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://designbase.co.kr/webdesign-12",
+    "ok": false,
+    "status": null,
+    "final_url": null,
+    "content_type": null,
+    "elapsed_ms": 50,
+    "error": "Cannot connect to host designbase.co.kr:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]",
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://www.news2day.co.kr/article/20250612500077",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.news2day.co.kr/article/20250612500077",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 119,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=cLqCjUXGux0",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=cLqCjUXGux0",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1080,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Q7P20fHJlm4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Q7P20fHJlm4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1415,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/c/supabase",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/c/supabase",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 580,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://techcodx.com/blog/getting-started-with-supabase-hands-on-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.techcodx.com/blog/getting-started-with-supabase-hands-on-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1073,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wn2y_Z0r3ok",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=wn2y_Z0r3ok",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1166,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=kyphLGnSz6Q",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=kyphLGnSz6Q",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1415,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  },
+  {
+    "url": "https://supabase.com/solutions/beginners",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://supabase.com/solutions/beginners",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 75,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:30+09:00"
+  },
+  {
+    "url": "https://supabase.com/docs/guides/getting-started",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://supabase.com/docs/guides/getting-started",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 661,
+    "error": null,
+    "checked_at": "2026-05-18T19:50:31+09:00"
+  }
+]

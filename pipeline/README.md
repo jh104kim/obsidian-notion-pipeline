@@ -23,6 +23,8 @@ python pipeline/cli.py verify-deep topic-slug
 python pipeline/cli.py verify topic-slug --mode all
 python pipeline/cli.py notion-package topic-slug
 python pipeline/cli.py notion-upload topic-slug
+python pipeline/cli.py slack-package topic-slug
+python pipeline/cli.py slack-post topic-slug --channel 교육
 python pipeline/cli.py run "topic" --resume --deep-verify --upload-notion
 ```
 
@@ -42,14 +44,19 @@ LLM_WIKI_EXTERNAL_VAULT_ROOT=F:\ai-obsidian\지식창고
 LLM_WIKI_HARNESS_ROOT=F:\ai-app-dev\01-harness
 NOTION_TOKEN=...
 NOTION_PARENT_PAGE_ID=...
+SLACK_BOT_TOKEN=...
+LLM_WIKI_SLACK_CHANNEL=교육
+LLM_WIKI_SLACK_CHANNEL_ID=...
 GITHUB_TOKEN=...
 YOUTUBE_API_KEY=...
 YOUTUBE_ACCESS_TOKEN=...
 ```
 
-`TAVILY_API_KEY` enables automatic web search through Tavily. `LLM_WIKI_EXTERNAL_VAULT_ROOT` is optional; when set, the generated topic vault is copied to that external Obsidian vault root under `topics/{topic-slug}/`. `LLM_WIKI_HARNESS_ROOT` points to the HTML report automation workspace.
+`TAVILY_API_KEY` enables automatic web search through Tavily. `LLM_WIKI_EXTERNAL_VAULT_ROOT` is optional; when set, the generated topic vault is copied directly to that external Obsidian vault root as `{topic-slug}/`. `LLM_WIKI_HARNESS_ROOT` points to the HTML report automation workspace.
 
 `NOTION_TOKEN` enables direct Notion API upload. `NOTION_PARENT_PAGE_ID` can override the default parent from `F:\ai-app-dev\01-harness\config\notion-destination.json`. `GITHUB_TOKEN` enriches deep verification with stars, pushed date, archived status, release, and license metadata. `YOUTUBE_API_KEY` enriches YouTube checks with publish date, duration, channel, and view count; use `YOUTUBE_ACCESS_TOKEN` only for OAuth-style credentials.
+
+`SLACK_BOT_TOKEN` enables direct Slack posting through `chat.postMessage`. `LLM_WIKI_SLACK_CHANNEL` defaults to `교육`; `LLM_WIKI_SLACK_CHANNEL_ID` can override channel resolution when needed. Without a token, Slack post attempts write a skipped result and continue.
 
 ## Current Behavior
 
@@ -60,12 +67,13 @@ YOUTUBE_ACCESS_TOKEN=...
 3. Uses Tavily when `TAVILY_API_KEY` is available.
 4. Writes normalized source records.
 5. Generates `vault/topics/{topic-slug}/`.
-6. Syncs to `LLM_WIKI_EXTERNAL_VAULT_ROOT` when configured.
+6. Syncs to `LLM_WIKI_EXTERNAL_VAULT_ROOT/{topic-slug}/` when configured.
 7. Generates an HTML report in `LLM_WIKI_HARNESS_ROOT`.
 8. Writes Notion upload Markdown to `runs/{date}-{topic-slug}/notion-upload.md`.
 9. Converts the Markdown report into a Hyperframe-style dynamic HTML report under `LLM_WIKI_HARNESS_ROOT`.
 10. Can run async light verification and optional deep GitHub/YouTube verification.
 11. Can create retryable Notion upload package JSON files.
+12. Can create and optionally post a short Slack education-channel summary.
 
 The report body follows `docs/report-writing-rules.md` and is reused across:
 
@@ -166,6 +174,35 @@ runs/{date}-{topic-slug}/notion-upload-result.json
 
 If `notion-upload-result.json` already exists, `notion-upload` skips publishing to avoid duplicate Notion pages. Use `--force` only when intentionally creating a new page.
 
+## Slack Education Channel
+
+After Notion upload, create a Slack-ready learning summary:
+
+```bash
+python pipeline/cli.py slack-package topic-slug
+```
+
+Outputs:
+
+```text
+runs/{date}-{topic-slug}/slack-message.md
+runs/{date}-{topic-slug}/slack-payload.json
+```
+
+Post to the configured education channel:
+
+```bash
+python pipeline/cli.py slack-post topic-slug --channel 교육
+```
+
+Output:
+
+```text
+runs/{date}-{topic-slug}/slack-post-result.json
+```
+
+If `SLACK_BOT_TOKEN` is missing or Slack returns an auth error, the command records the skipped/failed status and returns success by default. Add `--strict` when Slack failure should produce a non-zero exit code. If `slack-post-result.json` already records `status: posted`, later runs skip duplicate posting unless `--force` is used.
+
 ## Idempotent Run
 
 Use:
@@ -180,4 +217,4 @@ The run command writes a checkpoint file:
 runs/{date}-{topic-slug}/.state.json
 ```
 
-Use `--deep-verify` to include GitHub and YouTube deep verification. The integrated run now executes `report -> hyperframe_report -> publish_hyperframe -> notion_package` when Hyperframe publishing is requested. Add `--upload-notion` to publish the packaged report after generation, and add `--include-hyperframe-embed` when the Notion page should include the public Hyperframe embed. Use `--from-step` or `--force-step` to resume or rerun specific parts.
+Use `--deep-verify` to include GitHub and YouTube deep verification. The integrated run now executes `report -> hyperframe_report -> publish_hyperframe -> notion_package` when Hyperframe publishing is requested. Add `--upload-notion` to publish the packaged report after generation, add `--include-hyperframe-embed` when the Notion page should include the public Hyperframe embed, and add `--post-slack` to create and post the education-channel summary. Use `--from-step` or `--force-step` to resume or rerun specific parts.

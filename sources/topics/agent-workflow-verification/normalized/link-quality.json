@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://github.com/orgs/community/discussions/186451",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/orgs/community/discussions/186451",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1024,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://github.com/wshobson/agents/blob/main/docs/usage.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/wshobson/agents/blob/main/docs/usage.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 829,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/agent-builder-safety",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/api/docs/guides/agent-builder-safety",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 97,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/workflows/agent-teams.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/workflows/agent-teams.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1007,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/agent-evals",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/api/docs/guides/agent-evals",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 94,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://github.com/GSA-TTS/devCrew_s/blob/master/docs/templates/AI%20Agent%20Specification%20Template.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/GSA-TTS/devCrew_s1/blob/master/docs/templates/AI%20Agent%20Specification%20Template.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1066,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://github.com/ruvnet/ruflo/wiki/Agent-Usage-Guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/ruvnet/ruflo/wiki/Agent-Usage-Guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 491,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/agent-builder",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/api/docs/guides/agent-builder",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 106,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://github.github.com/gh-aw/blog/authors/mara-kiefer/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.github.com/gh-aw/blog/authors/mara-kiefer/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 279,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://github.com/github/gh-aw",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/github/gh-aw",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1364,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 404,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://www.anthropic.com/research/building-effective-agents",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 6632,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:43+09:00"
+  },
+  {
+    "url": "https://www.vouched.id/learn/blog/agentic-workflow-verification-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.vouched.id/learn/blog/agentic-workflow-verification-guide",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 489,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://m.blog.naver.com/PostView.naver?blogId=yangbsun&logNo=224175111188",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://m.blog.naver.com/PostView.naver?blogId=yangbsun&logNo=224175111188",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 192,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:36+09:00"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/danielhulme_ai-agents-aigovernance-activity-7413951426592362497-BEiJ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.linkedin.com/posts/danielhulme_ai-agents-aigovernance-activity-7413951426592362497-BEiJ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1104,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.couchbase.com/blog/evaluating-agentic-ai-workflows/",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://www.couchbase.com/blog/evaluating-agentic-ai-workflows/",
+    "content_type": "text/html",
+    "elapsed_ms": 84,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://pub.towardsai.net/how-multi-agent-self-verification-actually-works-and-why-it-changes-everything-for-production-ai-71923df63d01",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://pub.towardsai.net/how-multi-agent-self-verification-actually-works-and-why-it-changes-everything-for-production-ai-71923df63d01",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 82,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://www.cequence.ai/blog/ai/verifiable-ai-agent-identification/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.cequence.ai/blog/ai/verifiable-ai-agent-identification/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 1016,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4",
+    "content_type": "text/plain",
+    "elapsed_ms": 287,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%96%B4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://namu.wiki/w/%ED%95%9C%EA%B5%AD%EC%96%B4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 325,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:37+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ta2Gj3oPjaU",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ta2Gj3oPjaU",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 927,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7gtzXAaA82I",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=7gtzXAaA82I",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 944,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=o2Pubq36Pao",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=o2Pubq36Pao",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 903,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://m.youtube.com/watch?v=HV0zjpQEh_o",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?app=desktop&v=HV0zjpQEh_o",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1193,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=EsTrWCV0Ph4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=EsTrWCV0Ph4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1053,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=MxyRjL7NG18&vl=en",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=MxyRjL7NG18&vl=en",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1271,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=a8NA0WGI9OI&vl=en",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=a8NA0WGI9OI&vl=en",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1073,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Dvk-DyGaddM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Dvk-DyGaddM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 884,
+    "error": null,
+    "checked_at": "2026-05-18T19:47:38+09:00"
+  }
+]

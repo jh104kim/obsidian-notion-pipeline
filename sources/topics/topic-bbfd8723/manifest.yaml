@@ -1,0 +1,24 @@
+topic: "업무용 대시보드 전략: 재료비 총원가 과제 관리 시료 현황"
+slug: "topic-bbfd8723"
+status: "collected"
+created_at: "2026-05-18T17:31:50+09:00"
+updated_at: "2026-05-18T17:31:50+09:00"
+scope:
+  include:
+    - "official documentation"
+    - "official release notes"
+    - "official GitHub repositories"
+    - "official webinars or videos"
+    - "community learning links"
+  exclude:
+    - "unverified rumors"
+    - "uncited claims"
+preferred_sources:
+  - "official docs"
+  - "official developer blogs"
+  - "official GitHub repositories"
+  - "official webinars or videos"
+  - "high-quality community videos clearly labeled as community"
+vault_path: "vault/topics/topic-bbfd8723"
+review_status: "needs-review"
+confidence: "medium"

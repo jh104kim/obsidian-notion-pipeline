@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://github.com/swhan0329/codex-101/blob/main/README_KO.md",
+    "owner": "swhan0329",
+    "repo": "codex-101",
+    "exists": true,
+    "head_sha": "9fa04693711487f25c9c9a3ad847084cac620366",
+    "api_checked": true,
+    "stars": 15,
+    "forks": 6,
+    "open_issues": 0,
+    "default_branch": "main",
+    "pushed_at": "2026-05-18T01:29:15Z",
+    "archived": false,
+    "latest_release": null,
+    "license_name": null,
+    "activity_status": "active",
+    "maintenance_note": "GitHub API 메타데이터 확인 완료",
+    "checked_at": "2026-05-18T14:51:02+09:00",
+    "error": null
+  }
+]

@@ -23,12 +23,15 @@ if str(PACKAGE_ROOT) not in sys.path:
 
 from pipeline.generators.notion_builder import build_notion_package
 from pipeline.generators.hyperframe_report import build_hyperframe_report
+from pipeline.generators.markdown_html import markdown_to_html
 from pipeline.generators.report_context import topic_specific_context
+from pipeline.generators.slack_builder import build_slack_message
 from pipeline.io_utils import write_json
 from pipeline.models.quality import SourceQualityReport
 from pipeline.models.source import SourceRecord
 from pipeline.publishers.hyperframe_public import publish_hyperframe_report
 from pipeline.publishers.notion_api import update_markdown_page, upload_markdown_page
+from pipeline.publishers.slack_api import post_slack_package
 from pipeline.state import load_state, mark_step
 from pipeline.verifiers.github_verifier import verify_github_repos
 from pipeline.verifiers.light_link_verifier import verify_urls
@@ -996,7 +999,7 @@ def generate_html_report(topic: str, slug: str, sources: list[dict], vault_root:
     official_count = sum(1 for s in sources if s.get("official"))
     community_count = sum(1 for s in sources if not s.get("official"))
     report_md = professional_report_markdown(topic, slug, sources, vault_root, report_path, run_dir)
-    escaped_report = html.escape(report_md)
+    report_body = markdown_to_html(report_md)
     report = f"""<!doctype html>
 <html lang="ko">
 <head>
@@ -1062,19 +1065,66 @@ def generate_html_report(topic: str, slug: str, sources: list[dict], vault_root:
       font-weight: 700;
     }}
     a {{ color: var(--accent); }}
+    p {{ margin: 12px 0; }}
+    section.report-body {{
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }}
+    section.report-body h1 {{
+      font-size: 34px;
+      margin-top: 0;
+    }}
+    section.report-body h2 {{
+      border-top: 1px solid var(--line);
+      padding-top: 28px;
+      margin-top: 34px;
+      font-size: 26px;
+    }}
+    section.report-body h3 {{
+      margin-top: 26px;
+      font-size: 20px;
+    }}
+    section.report-body ul,
+    section.report-body ol {{
+      padding-left: 24px;
+    }}
     code {{
       background: #e8e8ed;
       padding: 2px 5px;
       border-radius: 4px;
     }}
-    pre.report {{
-      white-space: pre-wrap;
-      background: var(--panel);
+    .table-wrap {{
+      overflow-x: auto;
+      margin: 16px 0 24px;
+    }}
+    table {{
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
       border: 1px solid var(--line);
       border-radius: 8px;
-      padding: 22px;
-      overflow-wrap: anywhere;
-      font-family: "Malgun Gothic", "Segoe UI", sans-serif;
+      overflow: hidden;
+      font-size: 14px;
+    }}
+    th,
+    td {{
+      border-bottom: 1px solid var(--line);
+      padding: 12px 14px;
+      text-align: left;
+      vertical-align: top;
+    }}
+    th {{
+      background: #f1f3f6;
+      font-weight: 700;
+    }}
+    pre.code-block {{
+      background: #111827;
+      color: #f9fafb;
+      border-radius: 8px;
+      padding: 18px;
+      overflow-x: auto;
       font-size: 14px;
     }}
     @media (max-width: 760px) {{
@@ -1109,7 +1159,9 @@ def generate_html_report(topic: str, slug: str, sources: list[dict], vault_root:
 
   <section>
     <h2>Professional Learning Report</h2>
-    <pre class="report">{escaped_report}</pre>
+    <section class="report-body">
+      {report_body}
+    </section>
   </section>
 </main>
 </body>
@@ -1132,7 +1184,7 @@ def sync_external_vault(vault_root: Path, slug: str) -> None:
     external_root = os.environ.get("LLM_WIKI_EXTERNAL_VAULT_ROOT", "").strip()
     if not external_root:
         return
-    destination = Path(external_root) / "topics" / slug
+    destination = Path(external_root) / slug
     ensure_dir(destination.parent)
     if destination.exists():
         shutil.rmtree(destination)
@@ -1439,6 +1491,44 @@ def run_notion_upload(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_slack_package(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    package = build_slack_message(topic, slug, run_dir)
+    print(f"slack_message={run_dir / 'slack-message.md'}")
+    print(f"slack_payload={run_dir / 'slack-payload.json'}")
+    print(f"channel={package.get('channel')}")
+    return 0
+
+
+def run_slack_post(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    result_path = run_dir / "slack-post-result.json"
+    if result_path.exists() and not getattr(args, "force", False):
+        existing = json.loads(result_path.read_text(encoding="utf-8"))
+        if existing.get("status") == "posted":
+            print(f"slack_post_exists={result_path}")
+            return 0
+    package_path = run_dir / "slack-payload.json"
+    if not package_path.exists() or getattr(args, "rebuild", False):
+        build_slack_message(topic, slug, run_dir)
+    result = post_slack_package(package_path, channel=args.channel, timeout_seconds=args.timeout)
+    print(f"slack_status={result.get('status')}")
+    print(f"slack_channel={result.get('channel')}")
+    print(f"slack_channel_id={result.get('channel_id') or ''}")
+    print(f"result={result_path}")
+    if getattr(args, "strict", False) and not result.get("ok"):
+        return 1
+    return 0
+
+
 def run_pipeline(args: argparse.Namespace) -> int:
     load_dotenv()
     topic = args.topic
@@ -1455,6 +1545,8 @@ def run_pipeline(args: argparse.Namespace) -> int:
     steps.append("notion_package")
     if args.upload_notion:
         steps.append("notion_upload")
+    if args.post_slack:
+        steps.extend(["slack_package", "slack_post"])
     steps.append("validate")
     if args.from_step:
         try:
@@ -1480,6 +1572,18 @@ def run_pipeline(args: argparse.Namespace) -> int:
                 force="notion_upload" in args.force_step,
                 update_existing=False,
                 include_hyperframe_embed=args.include_hyperframe_embed,
+            )
+        ),
+        "slack_package": lambda: run_slack_package(argparse.Namespace(slug=slug, topic=topic)),
+        "slack_post": lambda: run_slack_post(
+            argparse.Namespace(
+                slug=slug,
+                topic=topic,
+                channel=args.slack_channel,
+                timeout=args.slack_timeout,
+                force="slack_post" in args.force_step,
+                rebuild=False,
+                strict=False,
             )
         ),
         "validate": lambda: run_validate(argparse.Namespace(slug=slug)),
@@ -1569,14 +1673,32 @@ def main(argv: list[str] | None = None) -> int:
     notion_upload.add_argument("--include-hyperframe-embed", action="store_true")
     notion_upload.set_defaults(func=run_notion_upload)
 
+    slack_package = sub.add_parser("slack-package", help="Create a Slack education-channel summary package")
+    slack_package.add_argument("slug")
+    slack_package.add_argument("--topic")
+    slack_package.set_defaults(func=run_slack_package)
+
+    slack_post = sub.add_parser("slack-post", help="Post the Slack summary package to a configured Slack channel")
+    slack_post.add_argument("slug")
+    slack_post.add_argument("--topic")
+    slack_post.add_argument("--channel", default=None, help="Slack channel alias or ID. Defaults to the configured education channel.")
+    slack_post.add_argument("--timeout", type=int, default=30)
+    slack_post.add_argument("--force", action="store_true")
+    slack_post.add_argument("--rebuild", action="store_true")
+    slack_post.add_argument("--strict", action="store_true", help="Return a non-zero exit code when Slack posting fails.")
+    slack_post.set_defaults(func=run_slack_post)
+
     run = sub.add_parser("run", help="Run the full idempotent pipeline")
     run.add_argument("topic")
     run.add_argument("--slug")
     run.add_argument("--resume", action="store_true")
     run.add_argument("--deep-verify", action="store_true")
-    run.add_argument("--from-step", choices=["collect", "verify_light", "verify_deep", "report", "hyperframe_report", "publish_hyperframe", "notion_package", "notion_upload", "validate"])
+    run.add_argument("--from-step", choices=["collect", "verify_light", "verify_deep", "report", "hyperframe_report", "publish_hyperframe", "notion_package", "notion_upload", "slack_package", "slack_post", "validate"])
     run.add_argument("--force-step", action="append", default=[])
     run.add_argument("--upload-notion", action="store_true")
+    run.add_argument("--post-slack", action="store_true")
+    run.add_argument("--slack-channel", default=None, help="Slack channel alias or ID. Defaults to the configured education channel.")
+    run.add_argument("--slack-timeout", type=int, default=30)
     run.add_argument("--publish-hyperframe", action="store_true")
     run.add_argument("--include-hyperframe-embed", action="store_true")
     run.add_argument("--report-public-base-url")

@@ -1,0 +1,272 @@
+[
+  {
+    "url": "https://gist.github.com/szeyu/e7c92f16ea721ba9ffbe472a127006f1",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/szeyu/e7c92f16ea721ba9ffbe472a127006f1",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 677,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 865,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/ovh/docs/blob/develop/pages/public_cloud/ai_machine_learning/endpoints_tuto_21_pydantic_ai_integration/guide.en-gb.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/ovh/docs/blob/develop/pages/public_cloud/ai_machine_learning/endpoints_tuto_21_pydantic_ai_integration/guide.en-gb.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 918,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 904,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic/blob/main/docs/concepts/models.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic/blob/main/docs/concepts/models.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1048,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/issues/4477",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/issues/4477",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 803,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/issues/595",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/issues/595",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 912,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/blob/main/docs/web.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/blob/main/docs/web.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 899,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/abdallah-ali-abdallah/pydantic-ai-agents-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/abdallah-ali-abdallah/pydantic-ai-agents-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 919,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/issues/2405",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/issues/2405",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1325,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 725,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pydantic/pydantic-ai/issues/1028",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pydantic/pydantic-ai/issues/1028",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1070,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=dBhXFPX4s-Q",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=dBhXFPX4s-Q",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 970,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=pXktHVUpXUc",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=pXktHVUpXUc",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 996,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=S712jSrLWkA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=S712jSrLWkA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1037,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLe0lDFxNR_cjhL0PD5nM_cPm70u4MRPNb",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLe0lDFxNR_cjhL0PD5nM_cPm70u4MRPNb",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 400,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1hrzcjr/how_to_learn_pydanticai/?tl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/AI_Agents/comments/1hrzcjr/how_to_learn_pydanticai/?tl=ko",
+    "content_type": "text/html",
+    "elapsed_ms": 37,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://github.com/pandas-studio/langchain-basic-course",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pandas-studio/langchain-basic-course",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 836,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Eb5DuU3QaE4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Eb5DuU3QaE4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1226,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://allding.tistory.com/487",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://allding.tistory.com/487",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 856,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=4bJd3ooJVd8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=4bJd3ooJVd8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 824,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PL3JVwFmb_BnSUkFfREwBGOcQW-qleG-1k",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL3JVwFmb_BnSUkFfREwBGOcQW-qleG-1k",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 536,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.datacamp.com/tutorial/pydantic-ai-guide",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://www.datacamp.com/tutorial/pydantic-ai-guide",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 38,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:44+09:00"
+  },
+  {
+    "url": "https://www.projectpro.io/article/pydantic-ai/1088",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.projectpro.io/article/pydantic-ai/1088",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 1442,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:46+09:00"
+  },
+  {
+    "url": "https://machinelearningmastery.com/building-ai-agents-in-python-with-pydantic-ai/",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://machinelearningmastery.com/building-ai-agents-in-python-with-pydantic-ai/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 180,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://www.deeplearning.ai/courses/pydantic-for-llm-workflows",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.deeplearning.ai/courses/pydantic-for-llm-workflows",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 396,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:45+09:00"
+  },
+  {
+    "url": "https://realpython.com/courses/building-type-safe-llm-agents-with-pydantic-ai/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://realpython.com/courses/building-type-safe-llm-agents-with-pydantic-ai/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 768,
+    "error": null,
+    "checked_at": "2026-05-18T19:41:46+09:00"
+  }
+]

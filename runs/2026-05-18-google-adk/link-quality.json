@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/adk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/adk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 767,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/agent-development-kit/overview",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/adk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1580,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://github.com/google/adk-python",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/google/adk-python",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 795,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/en/agent-development-kit-easy-to-build-multi-agent-applications/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.googleblog.com/en/agent-development-kit-easy-to-build-multi-agent-applications/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 2001,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://github.com/google/adk-web",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/google/adk-web",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 994,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/building-collaborative-ai-a-developers-guide-to-multi-agent-systems-with-adk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://cloud.google.com/blog/topics/developers-practitioners/building-collaborative-ai-a-developers-guide-to-multi-agent-systems-with-adk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 726,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/introducing-the-developer-knowledge-api-and-mcp-server/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.googleblog.com/introducing-the-developer-knowledge-api-and-mcp-server/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 2814,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://docs.cloud.google.com/contact-center/ccai-platform/docs/android-sdk-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/contact-center/ccai-platform/docs/android-sdk-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 796,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api/get-started-adk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/live-api/get-started-adk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 696,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/developers-guide-to-multi-agent-patterns-in-adk/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.googleblog.com/developers-guide-to-multi-agent-patterns-in-adk/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1915,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/developers-guide-to-building-adk-agents-with-skills/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.googleblog.com/developers-guide-to-building-adk-agents-with-skills/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1389,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.googleblog.com/developers-guide-to-ai-agent-protocols/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 2329,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ekIT7n4xiQY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ekIT7n4xiQY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1074,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=iZdqqv-dIYU",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=iZdqqv-dIYU",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1228,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLtHLUuRctkZllTZWvbhJFAumm-NF7D1nI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLtHLUuRctkZllTZWvbhJFAumm-NF7D1nI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 443,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:41+09:00"
+  },
+  {
+    "url": "https://codelabs.developers.google.com/onramp/instructions?hl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://codelabs.developers.google.com/onramp/instructions?hl=ko",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 734,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1TL9REJqwn4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=1TL9REJqwn4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1000,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://developers.google.com/youtube/v3/quickstart/android?hl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.google.com/youtube/v3/quickstart/android?hl=ko",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 924,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://developer.android.com/courses?hl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developer.android.com/courses?hl=ko",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 849,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=PoqRQRpguGk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=PoqRQRpguGk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 976,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PL2sQdFoGnLIjoGQuK_jF92YOB-9iJAAlW",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL2sQdFoGnLIjoGQuK_jF92YOB-9iJAAlW",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 400,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:42+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wyhGh7nMugM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=wyhGh7nMugM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1313,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wgOCzHXKw4c",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=wgOCzHXKw4c",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1164,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-maharishi-markandeshwar-deemed-to-be-university-mullana-india-presents-build-amp-deploy-adk-agents-on-cloud-run-hands-on-webinar/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-maharishi-markandeshwar-deemed-to-be-university-mullana-india-presents-build-amp-deploy-adk-agents-on-cloud-run-hands-on-webinar/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 672,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xXQKoYaoZwA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=xXQKoYaoZwA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1306,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:44+09:00"
+  },
+  {
+    "url": "https://www.deeplearning.ai/courses/building-live-voice-agents-with-googles-adk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.deeplearning.ai/courses/building-live-voice-agents-with-googles-adk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 480,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://codelabs.developers.google.com/onramp/instructions",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://codelabs.developers.google.com/onramp/instructions",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 479,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  },
+  {
+    "url": "https://cloudonair.withgoogle.com/events/get-hands-on-with-agent-dev-kit",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://cloudonair.withgoogle.com/events/get-hands-on-with-agent-dev-kit",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 445,
+    "error": null,
+    "checked_at": "2026-05-18T19:40:43+09:00"
+  }
+]

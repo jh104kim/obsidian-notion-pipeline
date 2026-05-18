@@ -1,0 +1,88 @@
+{
+  "topic": "업무용 대시보드 전략: 재료비 총원가 과제 관리 시료 현황",
+  "slug": "topic-bbfd8723",
+  "started_at": "2026-05-18T17:31:50+09:00",
+  "updated_at": "2026-05-18T18:06:12+09:00",
+  "steps": {
+    "collect": {
+      "status": "success",
+      "started_at": "2026-05-18T17:31:50+09:00",
+      "completed_at": "2026-05-18T17:32:13+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_light": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:13+09:00",
+      "completed_at": "2026-05-18T17:32:17+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_deep": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:17+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "report": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:59+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "hyperframe_report": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:59+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "publish_hyperframe": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:59+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "notion_package": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:59+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "validate": {
+      "status": "success",
+      "started_at": "2026-05-18T17:32:59+09:00",
+      "completed_at": "2026-05-18T17:32:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "slack_package": {
+      "status": "success",
+      "started_at": "2026-05-18T18:06:12+09:00",
+      "completed_at": "2026-05-18T18:06:12+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "slack_post": {
+      "status": "success",
+      "started_at": "2026-05-18T18:06:12+09:00",
+      "completed_at": "2026-05-18T18:06:12+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    }
+  }
+}

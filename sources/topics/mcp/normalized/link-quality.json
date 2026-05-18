@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://docs.github.com/en/copilot/concepts/context/mcp",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.github.com/en/copilot/concepts/context/mcp",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 788,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 802,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://github.com/microsoft/mcp-for-beginners/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/microsoft/mcp-for-beginners/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 983,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/modelcontextprotocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 748,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://docs.anthropic.com/en/docs/mcp",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1236,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/modelcontextprotocol/servers",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 702,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://anthropic.com/news/model-context-protocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.anthropic.com/news/model-context-protocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 4140,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:25+09:00"
+  },
+  {
+    "url": "https://www.anthropic.com/news/model-context-protocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.anthropic.com/news/model-context-protocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 4027,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:25+09:00"
+  },
+  {
+    "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/docs/user-guide/mcp-servers.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/SuperClaude-Org/SuperClaude_Framework/blob/master/docs/user-guide/mcp-servers.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 853,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://github.com/cyanheads/model-context-protocol-resources/blob/main/guides/mcp-server-development-guide.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/cyanheads/model-context-protocol-resources/blob/main/guides/mcp-server-development-guide.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1296,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://cloud.google.com/discover/what-is-model-context-protocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://cloud.google.com/discover/what-is-model-context-protocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 919,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://github.com/figma/mcp-server-guide/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/figma/mcp-server-guide/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 617,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/learn/docs-mcp",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/learn/docs-mcp",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 72,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=zo9S2RNC1O8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=zo9S2RNC1O8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1218,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://wikidocs.net/322346",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://wikidocs.net/322346",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 43,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:21+09:00"
+  },
+  {
+    "url": "https://www.90daykorean.com/youtube-in-korean/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.90daykorean.com/youtube-in-korean/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 2221,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:24+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QYBUfFGbGAU",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=QYBUfFGbGAU",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1101,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-mcp%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%97%85%EB%AC%B4%EC%9E%90%EB%8F%99?cid=328130&srsltid=AfmBOoqNK0RLdP3w3scapM1CULGyNrV8ve_SyO5BPDmWZWfUsg9BHXl1",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-mcp%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%97%85%EB%AC%B4%EC%9E%90%EB%8F%99?cid=328130&srsltid=AfmBOoqNK0RLdP3w3scapM1CULGyNrV8ve_SyO5BPDmWZWfUsg9BHXl1",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 325,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-mcp%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%97%85%EB%AC%B4%EC%9E%90%EB%8F%99?cid=328130&srsltid=AfmBOoqZJJfRAOkiCMos9mORprYJ5HlDiFAPFHuBZDy8qP6TSJaAyY5O",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%EB%AA%A8%EB%91%90%EB%A5%BC-%EC%9C%84%ED%95%9C-mcp%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%97%85%EB%AC%B4%EC%9E%90%EB%8F%99?cid=328130&srsltid=AfmBOoqZJJfRAOkiCMos9mORprYJ5HlDiFAPFHuBZDy8qP6TSJaAyY5O",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 268,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:22+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=cxOoV2guNQQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=cxOoV2guNQQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1053,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/youtubekorea",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/youtubekorea",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1095,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLXBVh4y1Y6E3sxwqRH-BE0_UaUJhfVgao",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLXBVh4y1Y6E3sxwqRH-BE0_UaUJhfVgao",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 567,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KTvwPRewrmA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=KTvwPRewrmA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1100,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.pendo.io/mcp-webinar-recap/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.pendo.io/mcp-webinar-recap/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 561,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=I7_WXKhyGms",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=I7_WXKhyGms",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 858,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 412,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://maven.com/p/3b1afc/hands-on-with-ai-agents-and-model-context-protocol-mcp",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://maven.com/p/3b1afc/hands-on-with-ai-agents-and-model-context-protocol-mcp",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 411,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:23+09:00"
+  },
+  {
+    "url": "https://events.highbyte.com/highbyte/mcp-agents-a-hands-on-workshop-with-highbyte",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://events.highbyte.com/highbyte/mcp-agents-a-hands-on-workshop-with-highbyte",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1092,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:24+09:00"
+  },
+  {
+    "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1055,
+    "error": null,
+    "checked_at": "2026-05-18T19:44:24+09:00"
+  }
+]

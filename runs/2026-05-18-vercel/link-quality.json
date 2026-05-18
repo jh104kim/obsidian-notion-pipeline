@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://github.com/vercel/vercel",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/vercel",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 952,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/sdk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/sdk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 976,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/swr-site",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/swr-site",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 937,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/vercel-labs/agent-skills",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel-labs/agent-skills",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 744,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/examples",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/examples",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 825,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/vercel",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 700,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/mlc-ai/web-llm-chat/issues/92",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/mlc-ai/web-llm-chat/issues/92",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 852,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/storage/issues/829",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/storage/issues/829",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1005,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/next.js/discussions/71534",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/next.js/discussions/71534",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 612,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/IvanAmador/vercel-ai-docs-mcp",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/IvanAmador/vercel-ai-docs-mcp",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 741,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:20+09:00"
+  },
+  {
+    "url": "https://github.com/prisma/studio-vercel-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/prisma/studio-vercel-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 924,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/style-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/style-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1000,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/components.build",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/components.build",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 882,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://github.com/vercel-labs/ai-sdk-deployment-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel-labs/ai-sdk-deployment-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 680,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://aineversleep.com/lecture/vibecoding-first-step/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.aineversleep.com/lecture/vibecoding-first-step/",
+    "content_type": "text/html",
+    "elapsed_ms": 528,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://v0.app/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://v0.app/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1025,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Vercel",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://en.wikipedia.org/wiki/Vercel",
+    "content_type": "text/plain",
+    "elapsed_ms": 311,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://www.linkedin.com/company/vercel",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.linkedin.com/company/vercel",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1036,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://vercel.com/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://vercel.com/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 99,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://x.com/vercel?lang=en",
+    "ok": false,
+    "status": null,
+    "final_url": null,
+    "content_type": null,
+    "elapsed_ms": 235,
+    "error": "400, message='Got more than 8190 bytes (9976) when reading Header value is too long.', url='https://x.com/vercel?lang=en'",
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=0yLdJPcrxb4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=0yLdJPcrxb4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1006,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=pOz_evbzSX4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=pOz_evbzSX4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1087,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/@VercelHQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/@VercelHQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 551,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=zFXscjUoDDA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=zFXscjUoDDA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 978,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://vercel.com/go/intro-v0-vercel-march",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://vercel.com/go/intro-v0-vercel-march",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1302,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=n4UC3tX51b4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=n4UC3tX51b4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 791,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://vercel.com/academy/ai-sdk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://vercel.com/academy/ai-sdk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1164,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  },
+  {
+    "url": "https://vercel.com/events",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://vercel.com/events",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 68,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:21+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=mojZpktAiYQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=mojZpktAiYQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1186,
+    "error": null,
+    "checked_at": "2026-05-18T19:55:22+09:00"
+  }
+]

@@ -42,59 +42,117 @@ def extract_bullets(markdown: str, max_items: int = 5) -> list[str]:
     return bullets
 
 
+def extract_table_rows(markdown: str, heading: str, max_rows: int = 5) -> list[list[str]]:
+    pattern = re.compile(rf"^###?\s+{re.escape(heading)}\s*$", re.MULTILINE)
+    match = pattern.search(markdown)
+    search_area = markdown[match.end() :] if match else markdown
+    lines = [line.strip() for line in search_area.splitlines()]
+    table_lines: list[str] = []
+    started = False
+    for line in lines:
+        if line.startswith("|") and line.endswith("|"):
+            table_lines.append(line)
+            started = True
+            continue
+        if started:
+            break
+    rows: list[list[str]] = []
+    for line in table_lines:
+        cells = [cell.strip() for cell in line.strip("|").split("|")]
+        if cells and not all(re.fullmatch(r":?-{3,}:?", cell or "") for cell in cells):
+            rows.append(cells)
+    return rows[:max_rows]
+
+
+def extract_execution_priorities(markdown: str, max_items: int = 5) -> list[str]:
+    match = re.search(r"### 실행 우선순위\s*(.+?)(?:\n## |\Z)", markdown, flags=re.DOTALL)
+    if not match:
+        return []
+    items = []
+    for line in match.group(1).splitlines():
+        ordered = re.match(r"\d+\.\s+(.+)", line.strip())
+        if ordered:
+            items.append(strip_markdown(ordered.group(1))[:150])
+        if len(items) >= max_items:
+            break
+    return items
+
+
+def executive_cells(markdown: str) -> dict[str, str]:
+    rows = extract_table_rows(markdown, "0. Executive Summary", 8)
+    result: dict[str, str] = {}
+    for row in rows[1:]:
+        if len(row) >= 2:
+            result[strip_markdown(row[0])] = strip_markdown(row[1])
+    return result
+
+
 def build_slides(topic: str, slug: str, markdown: str, source_count: int, official_count: int, html_path: Path | None) -> list[dict]:
-    summary = extract_section(markdown, "0. Executive Summary") or extract_section(markdown, "1. 주제 개요")
-    architecture = extract_section(markdown, "3. 아키텍처 / 구조 분석")
-    references = extract_section(markdown, "11. 참고 자료")
-    priorities = extract_section(markdown, "14. 최종 요약")
-    bullets = extract_bullets(markdown)
+    summary = executive_cells(markdown)
+    one_liner = summary.get("한 줄 결론") or extract_section(markdown, "1. 주제 개요", 260)
+    practical = summary.get("실무 적용성") or "작게 시작하고, 반복 패턴을 규칙과 검증으로 고정한 뒤 운영화합니다."
+    concept_rows = extract_table_rows(markdown, "2.1 핵심 개념", 6)
+    component_rows = extract_table_rows(markdown, "2.2 구성 요소", 6)
+    priorities = extract_execution_priorities(markdown) or [
+        "공식 문서 3개 이상 확인",
+        "최소 예제 실행",
+        "작은 업무 시나리오에 적용",
+        "검증 명령과 리뷰 기준 작성",
+        "반복 작업만 자동화로 승격",
+    ]
+    concept_table = concept_rows[1:] if len(concept_rows) > 1 else [
+        ["AGENTS.md", "repo별 작업 규칙", "반복 작업 기준 고정"],
+        ["Skill", "업무 지식 패키지", "반복 업무 표준화"],
+        ["Automation", "일정/조건 기반 실행", "정기 업무 자동화"],
+        ["Human review", "사람 승인 단계", "자동화 리스크 제어"],
+    ]
+    component_table = component_rows[1:] if len(component_rows) > 1 else [
+        ["Input", "문서/이슈/코드 수집", "작업 brief"],
+        ["Instruction", "AGENTS.md/Skill", "실행 지시"],
+        ["Execution", "Codex 도구 실행", "diff/report"],
+        ["Verification", "테스트/리뷰", "승인/수정"],
+        ["Publishing", "PR/Notion/HTML", "공유 산출물"],
+    ]
     return [
         {
             "id": "hero",
             "type": "hero",
             "title": topic,
-            "content": summary[:260] or "수집 자료 기반 LLM Wiki 전문 학습 보고서입니다.",
+            "content": one_liner[:300],
             "theme": "light",
         },
         {
-            "id": "kpi",
-            "type": "kpi",
-            "title": "수집 품질 요약",
-            "kpis": [
-                {"value": str(source_count), "label": "수집 소스"},
-                {"value": str(official_count), "label": "공식/1차 소스"},
-                {"value": f"{round((official_count / source_count) * 100) if source_count else 0}%", "label": "공식 자료 비율"},
-            ],
-            "insights": bullets[:3] or ["공식 자료와 검증 결과를 기준으로 보고서를 재구성했습니다."],
+            "id": "operating-model",
+            "type": "flow",
+            "title": "운영 모델",
+            "steps": ["Input", "Instruction", "Execution", "Verification", "Publishing"],
+            "content": practical[:320],
             "theme": "dark",
         },
         {
-            "id": "architecture",
-            "type": "flow",
-            "title": "Workflow",
-            "steps": ["Source 수집", "품질 검증", "Obsidian Vault", "Hyperframe HTML", "Notion 업로드"],
-            "content": architecture[:320],
-            "theme": "parchment",
+            "id": "core-concepts",
+            "type": "table",
+            "title": "핵심 운영 요소",
+            "headers": ["요소", "설명", "실무적 의미"],
+            "rows": concept_table[:5],
+            "content": "",
+            "theme": "light",
         },
         {
-            "id": "references",
+            "id": "system-components",
             "type": "table",
-            "title": "참고 자료 판단 기준",
-            "headers": ["구분", "판단 기준", "운영 의미"],
-            "rows": [
-                ["공식/1차", "제품/원문/공식 repo", "정의와 핵심 주장 우선 근거"],
-                ["GitHub", "최근 push, archived 여부", "실습 예제 도입 가능성 판단"],
-                ["YouTube", "실링크, 업로드 날짜", "학습 보조 자료로 분리"],
-            ],
-            "content": references[:260],
-            "theme": "light",
+            "title": "자동화 구성 계층",
+            "headers": ["계층", "역할", "산출물"],
+            "rows": [row[:3] for row in component_table[:5]],
+            "content": "",
+            "theme": "parchment",
         },
         {
             "id": "priorities",
             "type": "insights",
             "title": "실행 우선순위",
-            "insights": bullets or [priorities[:160], "작은 PoC 후 lint와 품질 검증을 운영 루프로 고정합니다."],
-            "reportPath": str(html_path) if html_path else "",
+            "insights": priorities,
+            "reportPath": "",
             "theme": "dark",
         },
     ]

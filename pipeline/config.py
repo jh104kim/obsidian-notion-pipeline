@@ -43,6 +43,18 @@ def notion_parent_page_id() -> str | None:
     return os.environ.get("NOTION_PARENT_PAGE_ID", "").strip() or None
 
 
+def slack_bot_token() -> str | None:
+    return os.environ.get("SLACK_BOT_TOKEN", "").strip() or os.environ.get("SLACK_API_TOKEN", "").strip() or None
+
+
+def slack_default_channel() -> str:
+    return os.environ.get("LLM_WIKI_SLACK_CHANNEL", "").strip() or "교육"
+
+
+def slack_default_channel_id() -> str | None:
+    return os.environ.get("LLM_WIKI_SLACK_CHANNEL_ID", "").strip() or None
+
+
 def report_public_base_url() -> str | None:
     value = os.environ.get("LLM_WIKI_REPORT_PUBLIC_BASE_URL", "").strip()
     return value.rstrip("/") if value else None

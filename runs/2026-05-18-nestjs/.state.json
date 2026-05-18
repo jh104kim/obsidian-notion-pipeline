@@ -1,0 +1,64 @@
+{
+  "topic": "NestJS",
+  "slug": "nestjs",
+  "started_at": "2026-05-18T19:57:17+09:00",
+  "updated_at": "2026-05-18T19:58:09+09:00",
+  "steps": {
+    "collect": {
+      "status": "success",
+      "started_at": "2026-05-18T19:57:17+09:00",
+      "completed_at": "2026-05-18T19:57:36+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_light": {
+      "status": "success",
+      "started_at": "2026-05-18T19:57:36+09:00",
+      "completed_at": "2026-05-18T19:57:39+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_deep": {
+      "status": "success",
+      "started_at": "2026-05-18T19:57:39+09:00",
+      "completed_at": "2026-05-18T19:58:08+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "report": {
+      "status": "success",
+      "started_at": "2026-05-18T19:58:08+09:00",
+      "completed_at": "2026-05-18T19:58:08+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "hyperframe_report": {
+      "status": "success",
+      "started_at": "2026-05-18T19:58:08+09:00",
+      "completed_at": "2026-05-18T19:58:08+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "notion_package": {
+      "status": "success",
+      "started_at": "2026-05-18T19:58:08+09:00",
+      "completed_at": "2026-05-18T19:58:08+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "validate": {
+      "status": "success",
+      "started_at": "2026-05-18T19:58:08+09:00",
+      "completed_at": "2026-05-18T19:58:09+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    }
+  }
+}

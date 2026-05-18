@@ -46,6 +46,7 @@ last_generated_at:
 - Deep verification results are stored in `github-quality.json` and `youtube-quality.json`.
 - Notion package artifacts are stored in `notion-package.json` and `notion-payload.json`.
 - Direct Notion upload results are stored in `notion-upload-result.json`.
+- Slack education-channel summary artifacts are stored in `slack-message.md`, `slack-payload.json`, and `slack-post-result.json` when Slack sharing runs.
 - Hyperframe dynamic HTML reports are stored in `LLM_WIKI_HARNESS_ROOT/Hyperframe_{topic-slug}_{yyyymmdd}.html`.
 - Hyperframe slide data is stored in `LLM_WIKI_HARNESS_ROOT/data/hyperframe_{topic-slug}_{yyyymmdd}.json`.
 - Hyperframe public embed metadata is stored in `hyperframe-publish.json` when `publish-hyperframe` runs.
@@ -69,13 +70,14 @@ For maintainability, use a hybrid model:
 The recommended mode is dual-output:
 
 - repo-local generated output in `vault/topics/{topic-slug}/`
-- optional synced output in `LLM_WIKI_EXTERNAL_VAULT_ROOT/topics/{topic-slug}/`
+- optional synced output in `LLM_WIKI_EXTERNAL_VAULT_ROOT/{topic-slug}/`
 - HTML report output in `LLM_WIKI_HARNESS_ROOT`
 - Hyperframe dynamic HTML report output in `LLM_WIKI_HARNESS_ROOT`
 - Hyperframe public staging output in `LLM_WIKI_REPORT_PUBLIC_DIR`
 - Notion upload Markdown in `runs/{date}-{topic-slug}/notion-upload.md`
 - Notion retry payloads in `runs/{date}-{topic-slug}/notion-package.json` and `notion-payload.json`
 - Notion API upload result in `runs/{date}-{topic-slug}/notion-upload-result.json`
+- Optional Slack education-channel summary and result in `runs/{date}-{topic-slug}/slack-message.md`, `slack-payload.json`, and `slack-post-result.json`
 
 This keeps the repository auditable while allowing Obsidian to open a stable user-facing vault elsewhere.
 
@@ -83,4 +85,10 @@ Current recommended external vault path:
 
 ```text
 F:\ai-obsidian\지식창고
+```
+
+With this default, topic vaults are synced directly under:
+
+```text
+F:\ai-obsidian\지식창고\{topic-slug}\
 ```

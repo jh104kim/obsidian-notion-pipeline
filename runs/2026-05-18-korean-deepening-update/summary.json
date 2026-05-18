@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "langgraph",
+    "ko_title": "LangGraph 그래프 기반 에이전트 워크플로우",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\langgraph"
+  },
+  {
+    "slug": "google-adk",
+    "ko_title": "Google ADK와 Gemini 에이전트 개발",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\google-adk"
+  },
+  {
+    "slug": "openai-agents-sdk",
+    "ko_title": "OpenAI Agents SDK 경량 에이전트 구성",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\openai-agents-sdk"
+  },
+  {
+    "slug": "pydantic-ai",
+    "ko_title": "Pydantic AI와 구조화 출력 안정화",
+    "youtube_ko": 4,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\pydantic-ai"
+  },
+  {
+    "slug": "llamaindex",
+    "ko_title": "LlamaIndex 문서 기반 RAG",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\llamaindex"
+  },
+  {
+    "slug": "mcp",
+    "ko_title": "MCP 외부 도구 연결 표준",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\mcp"
+  },
+  {
+    "slug": "crewai",
+    "ko_title": "CrewAI 역할 기반 멀티에이전트",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\crewai"
+  },
+  {
+    "slug": "langsmith-langfuse-phoenix",
+    "ko_title": "LangSmith Langfuse Phoenix 관측과 평가",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\langsmith-langfuse-phoenix"
+  },
+  {
+    "slug": "dify-n8n",
+    "ko_title": "Dify와 n8n 빠른 자동화 프로토타입",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\dify-n8n"
+  },
+  {
+    "slug": "agent-workflow-verification",
+    "ko_title": "에이전트 워크플로우 검증",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\agent-workflow-verification"
+  },
+  {
+    "slug": "next-js",
+    "ko_title": "Next.js 풀스택 앱 개발",
+    "youtube_ko": 4,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\next-js"
+  },
+  {
+    "slug": "supabase",
+    "ko_title": "Supabase PostgreSQL BaaS",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\supabase"
+  },
+  {
+    "slug": "fastapi",
+    "ko_title": "FastAPI Python AI 백엔드",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\fastapi"
+  },
+  {
+    "slug": "postgresql",
+    "ko_title": "PostgreSQL 실무 데이터베이스",
+    "youtube_ko": 3,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\postgresql"
+  },
+  {
+    "slug": "prisma",
+    "ko_title": "Prisma TypeScript ORM",
+    "youtube_ko": 2,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\prisma"
+  },
+  {
+    "slug": "chroma-qdrant",
+    "ko_title": "Chroma와 Qdrant 벡터 검색",
+    "youtube_ko": 0,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\chroma-qdrant"
+  },
+  {
+    "slug": "vercel",
+    "ko_title": "Vercel Next.js 배포",
+    "youtube_ko": 5,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\vercel"
+  },
+  {
+    "slug": "render-railway",
+    "ko_title": "Render와 Railway 백엔드 배포",
+    "youtube_ko": 4,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\render-railway"
+  },
+  {
+    "slug": "nestjs",
+    "ko_title": "NestJS 구조화 Node.js 백엔드",
+    "youtube_ko": 5,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\nestjs"
+  },
+  {
+    "slug": "hono-cloudflare",
+    "ko_title": "Hono와 Cloudflare Edge API",
+    "youtube_ko": 5,
+    "blog_ko": 5,
+    "external_path": "F:\\ai-obsidian\\지식창고\\hono-cloudflare"
+  }
+]

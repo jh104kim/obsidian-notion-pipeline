@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 991,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/issues/6052",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph/issues/6052",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1000,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://gist.github.com/cristipufu/1d7280ee7ec3cdf7a5faf53c45507043",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/cristipufu/1d7280ee7ec3cdf7a5faf53c45507043",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 880,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/authzed/langchain-spicedb/blob/main/docs/langgraph-guide.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/authzed/langchain-spicedb/blob/main/docs/langgraph-guide.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1193,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1171,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph-101",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph-101",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1252,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langgraph/issues/3365",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langgraph/issues/3365",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1102,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/langchain-ai/docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1043,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/mkassaf/langgraph-complete-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/mkassaf/langgraph-complete-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1160,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:10+09:00"
+  },
+  {
+    "url": "https://github.com/girijesh-ai/langgraph-ai-assistant-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/girijesh-ai/langgraph-ai-assistant-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1322,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://github.com/leslieo2/LangGraph-Mastery-Playbook",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/leslieo2/LangGraph-Mastery-Playbook",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 921,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://github.com/doomL/langchain-langgraph-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/doomL/langchain-langgraph-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 666,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://github.com/teddynote-lab/langgraph-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/braincrew-lab/langgraph-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1120,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Hz21KVo0t4E",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Hz21KVo0t4E",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1090,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/SVPz6JX7ZHk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/shorts/SVPz6JX7ZHk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1696,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BEFCp_glwvQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=BEFCp_glwvQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1043,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=jGg_1h0qzaM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1327,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PL58s_RQF5ToP97bzlgLsz08K1XWhLc_8s",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL58s_RQF5ToP97bzlgLsz08K1XWhLc_8s",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 556,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=W_uwR_yx4-c",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=W_uwR_yx4-c",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1207,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/LangChain/comments/1gm51vl/new_on_langchain_any_good_youtube_channel_or/?tl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/LangChain/comments/1gm51vl/new_on_langchain_any_good_youtube_channel_or/?tl=ko",
+    "content_type": "text/html",
+    "elapsed_ms": 32,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=1w5cCXlh7JQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=1w5cCXlh7JQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 982,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  },
+  {
+    "url": "https://datasciencedojo.com/tutorial/build_a_react_ai_agent_with_langgraph/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://datasciencedojo.com/tutorial/build_a_react_ai_agent_with_langgraph/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 296,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=pdeJgUolRk0",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=pdeJgUolRk0",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 923,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLfaIDFEXuae16n2TWUkKq5PgJ0w6Pkwtg",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLfaIDFEXuae16n2TWUkKq5PgJ0w6Pkwtg",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 307,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://academy.langchain.com/courses/intro-to-langgraph",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://academy.langchain.com/courses/intro-to-langgraph",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 118,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:11+09:00"
+  },
+  {
+    "url": "https://www.coursera.org/projects/ai-agents-in-langgraph",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.coursera.org/projects/ai-agents-in-langgraph",
+    "content_type": "text/html",
+    "elapsed_ms": 960,
+    "error": null,
+    "checked_at": "2026-05-18T19:39:12+09:00"
+  }
+]

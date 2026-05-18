@@ -1,0 +1,16 @@
+topic: "풀스택 개발 Framework 패키지 조합 지도"
+slug: "fullstack-framework-package-map"
+status: "collected"
+created_at: "2026-05-18T20:21:51+09:00"
+updated_at: "2026-05-18T20:21:51+09:00"
+scope:
+  include:
+    - "fullstack framework package combinations"
+    - "official documentation"
+    - "Korean learning links"
+    - "decision matrix"
+  exclude:
+    - "duplicate individual topic vault regeneration"
+review_status: "needs-review"
+confidence: "medium"
+vault_path: "vault/topics/fullstack-framework-package-map"

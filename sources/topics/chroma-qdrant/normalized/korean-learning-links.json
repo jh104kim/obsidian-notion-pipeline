@@ -1,0 +1,45 @@
+{
+  "youtube_ko": [],
+  "blog_ko": [
+    {
+      "title": "Chroma vs Qdrant: Best Vector Database for Local Development",
+      "url": "https://zenvanriel.com/ai-engineer-blog/chroma-vs-qdrant-local-development/",
+      "note": "### Start with Either if: 1. You’re genuinely unsure what you need 2. Scale is modest (< 100K vectors locally) 3. Standard similarity search is sufficient 4. You’re willing to abstract the interface ## Abstracting the Choice If you’re unce…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:11:12+09:00"
+    },
+    {
+      "title": "Chroma vs Qdrant: Easy Comparison Guide for Beginners - MyScale",
+      "url": "https://myscale.com/blog/chroma-vs-qdrant-comparison-guide-for-beginners/",
+      "note": "#### # Scalability: Qdrant: Efficiently handles large-scale datasets with real-time analytics support. Chroma: Scales databases seamlessly for high-dimensional vectors. ## # Performance ### # Chroma vs Qdrant #### # Real-world applications…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:11:12+09:00"
+    },
+    {
+      "title": "Qdrant Demos and Tutorials",
+      "url": "https://qdrant.tech/demo/",
+      "note": "logo Industries logo Industries ## Qdrant Demos and Tutorials Experience firsthand how Qdrant powers intelligent search, anomaly detection, and personalized recommendations, showcasing the full capabilities of vector search to revolutioniz…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:11:13+09:00"
+    },
+    {
+      "title": "Chroma DB Vs Qdrant - Key Differences | Airbyte",
+      "url": "https://airbyte.com/data-engineering-resources/chroma-db-vs-qdrant",
+      "note": "##### ✨ AI Generated Summary Chroma DB and Qdrant are leading vector databases tailored for AI applications, with Chroma DB focusing on simplicity, rapid prototyping, and moderate-scale deployments, while Qdrant targets enterprise-grade pe…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:11:13+09:00"
+    },
+    {
+      "title": "Qdrant vs Chroma | Vector Database Comparison - Zilliz",
+      "url": "https://zilliz.com/comparison/qdrant-vs-chroma",
+      "note": "This Qdrant vs Chroma comparison is written for engineers and technical teams evaluating vector databases for real-world, production workloads. While Qdrant and Chroma both support basic vector search capability, they differ significantly …",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:11:14+09:00"
+    }
+  ]
+}

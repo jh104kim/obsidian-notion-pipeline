@@ -104,19 +104,29 @@ python pipeline/cli.py hyperframe-report topic-slug
 python pipeline/cli.py publish-hyperframe topic-slug
 python pipeline/cli.py notion-package topic-slug
 python pipeline/cli.py notion-upload topic-slug --include-hyperframe-embed
-python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion
+python pipeline/cli.py slack-package topic-slug
+python pipeline/cli.py slack-post topic-slug --channel 교육
+python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion --post-slack
 ```
 
-Use `run-llm-wiki.cmd` on Windows. Read API keys from the environment or ignored `.env`; never commit API keys. If `LLM_WIKI_EXTERNAL_VAULT_ROOT` is set, sync the generated topic vault there as well.
+Use `run-llm-wiki.cmd` on Windows. Read API keys from the environment or ignored `.env`; never commit API keys. If `LLM_WIKI_EXTERNAL_VAULT_ROOT` is set, sync the generated topic vault directly under that root as `{topic-slug}/`, not under an extra `topics/` folder.
 
 Current local defaults:
 
 - External vault: `F:\ai-obsidian\지식창고`
 - Harness/report workspace: `F:\ai-app-dev\01-harness`
 
+External vault sync target:
+
+```text
+F:\ai-obsidian\지식창고\{topic-slug}\
+```
+
 After `collect`, create `runs/{date}-{topic-slug}/notion-package.json`, then upload with `python pipeline/cli.py notion-upload topic-slug` when `NOTION_TOKEN` is configured. Use the parent configured in `F:\ai-app-dev\01-harness\config\notion-destination.json` unless `NOTION_PARENT_PAGE_ID` overrides it. The Notion page title must be `토픽[주제]`.
 
 Before Notion upload, convert `runs/{date}-{topic-slug}/notion-upload.md` into a Hyperframe-style dynamic HTML report under `F:\ai-app-dev\01-harness`. If `LLM_WIKI_REPORT_PUBLIC_BASE_URL` is configured, run `publish-hyperframe` before `notion-package` and include the resulting HTTPS URL as a Notion embed block. The Notion package must preserve the static HTML report path, the Hyperframe HTML report path, and the Hyperframe public URL when available.
+
+After Notion upload, optionally create a Slack education-channel summary with `python pipeline/cli.py slack-package topic-slug` and post it with `python pipeline/cli.py slack-post topic-slug --channel 교육`. The integrated flag is `--post-slack`. Slack output must be a short learning summary, not the full report body. Store retryable artifacts in `slack-message.md`, `slack-payload.json`, and `slack-post-result.json`. If `SLACK_BOT_TOKEN` is missing or invalid, record the skipped/failed status without breaking the rest of the workflow unless `--strict` is explicitly used.
 
 ## Report Writing Contract
 
@@ -144,6 +154,7 @@ The required section structure is defined in `docs/report-writing-rules.md`. Use
 - Deep verification should use token-free GitHub `git ls-remote` and YouTube oEmbed first, then enrich with `GITHUB_TOKEN` and `YOUTUBE_API_KEY`/`YOUTUBE_ACCESS_TOKEN` when configured.
 - Store retryable Notion upload artifacts in `notion-package.json` and `notion-payload.json`.
 - Direct Notion upload is standardized as `python pipeline/cli.py notion-upload topic-slug` and writes `notion-upload-result.json`.
+- Slack education-channel sharing is standardized as `python pipeline/cli.py slack-post topic-slug --channel 교육` and writes `slack-post-result.json`.
 - Hyperframe report generation is standardized as `python pipeline/cli.py hyperframe-report topic-slug` and runs before `notion-package`.
 - Hyperframe public staging is standardized as `python pipeline/cli.py publish-hyperframe topic-slug`; Notion embed insertion requires an HTTPS `LLM_WIKI_REPORT_PUBLIC_BASE_URL`.
 - Topic reports should consume `sources.json` notes and quality outputs directly so topic-specific implementation guidance is stronger than the base template.

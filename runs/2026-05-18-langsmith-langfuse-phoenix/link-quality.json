@@ -1,0 +1,302 @@
+[
+  {
+    "url": "https://github.com/langgenius/dify/issues/12140",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langgenius/dify/issues/12140",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1219,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/develop/examples/observability/simple_calculator_observability/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/blob/develop/examples/observability/simple_calculator_observability/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 703,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/mirkokiefer/agent-otel",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/mirkokiefer/agent-otel",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 791,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/theopenconversationkit/tock/issues/1819",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/theopenconversationkit/tock/issues/1819",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1065,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/oxbshw/LLM-Agents-Ecosystem-Handbook",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 802,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/aegra/aegra",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/aegra/aegra",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 974,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/GiovanniPasq/agentic-rag-for-dummies/blob/main/project/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/GiovanniPasq/agentic-rag-for-dummies/blob/main/project/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 894,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/langgenius/dify/issues/27286",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langgenius/dify/issues/27286",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 924,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/microsoft/agent-governance-toolkit/blob/main/agent-governance-python/agent-sre/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/microsoft/agent-governance-toolkit/blob/main/agent-governance-python/agent-sre/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 966,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 6138,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:57+09:00"
+  },
+  {
+    "url": "https://github.com/orgs/langfuse/discussions/8192",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/orgs/langfuse/discussions/8192",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 474,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://github.com/restatedev/ai-examples/blob/main/openai-agents/examples/langfuse/evaluation.py",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/restatedev/ai-examples/blob/main/openai-agents/examples/langfuse/evaluation.py",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 900,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://github.com/Arize-ai/phoenix",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Arize-ai/phoenix",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 884,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://github.com/langfuse/langfuse/issues/12873",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langfuse/langfuse/issues/12873",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 866,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://www.cekura.ai/blogs/langfuse-vs-langsmith",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.cekura.ai/blogs/langfuse-vs-langsmith",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 139,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.langchain.com/articles/langsmith-vs-langfuse",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.langchain.com/articles/langsmith-vs-langfuse",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 253,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.zenml.io/blog/langfuse-vs-langsmith",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.zenml.io/blog/langfuse-vs-langsmith",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 221,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://mirascope.com/blog/langsmith-vs-langfuse",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://mirascope.com/blog/langsmith-vs-langfuse",
+    "content_type": "text/html",
+    "elapsed_ms": 179,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://medium.com/@heyamit10/langsmith-vs-langfuse-ef3d493ea74e",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/@heyamit10/langsmith-vs-langfuse-ef3d493ea74e",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 38,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.langflow.org/blog/llm-observability-explained-feat-langfuse-langsmith-and-langwatch",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.langflow.org/blog/llm-observability-explained-feat-langfuse-langsmith-and-langwatch",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 130,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://langfuse.com/faq/all/langsmith-alternative",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://langfuse.com/faq/all/langsmith-alternative",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 613,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://github.com/hyunjun/bookmarks/blob/master/nlp.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/hyunjun/bookmarks/blob/master/nlp.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1480,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:54+09:00"
+  },
+  {
+    "url": "https://www.eduhubspot.com/packages/genai-professional-training",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.eduhubspot.com/packages/genai-professional-training",
+    "content_type": "text/html",
+    "elapsed_ms": 873,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://towardsdatascience.com/llm-monitoring-and-observability-hands-on-with-langfuse/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://towardsdatascience.com/llm-monitoring-and-observability-hands-on-with-langfuse/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 315,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=TDcT9ao47Tk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=TDcT9ao47Tk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1053,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://academy.langchain.com/pages/intro-to-langsmith-preview",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://academy.langchain.com/pages/intro-to-langsmith-preview",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 82,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:52+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=tFXm5ijih98",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=tFXm5ijih98",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1041,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jx7xuHlfsEQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=jx7xuHlfsEQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1058,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://langfuse.com/academy",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://langfuse.com/academy",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 735,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  },
+  {
+    "url": "https://medium.com/@adnanmasood/establishing-trust-in-ai-agents-ii-observability-in-llm-agent-systems-fe890e887a08",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/@adnanmasood/establishing-trust-in-ai-agents-ii-observability-in-llm-agent-systems-fe890e887a08",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 29,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:53+09:00"
+  }
+]

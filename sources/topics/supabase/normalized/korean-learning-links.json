@@ -1,0 +1,62 @@
+{
+  "youtube_ko": [
+    {
+      "title": "바이브코딩, 초보 개발자도 할 수 있는 Supabase 데이터베이스 완벽 가이드",
+      "url": "https://www.youtube.com/watch?v=v-chwgvrt5M",
+      "note": "# 바이브코딩, 초보 개발자도 할 수 있는 Supabase 데이터베이스 완벽 가이드 ## 고준호의 똑똑한 마케팅 1740 subscribers 57 likes ### Description 2937 views Posted: 21 Oct 2025 #Supabase데이터베이스, #4060바이브코딩 #백엔드구축 00:00 인트로 및 sup abase 설명 01:24 Supabase 개요 및 주요 사용법 안내 05:50 sup aba…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:17+09:00"
+    },
+    {
+      "title": "Supabase, Next 풀 스택 시작하기 | 강의 소개 ep01",
+      "url": "https://www.youtube.com/watch?v=JXYgoWfMq-g",
+      "note": "안녕하세요 슈퍼베이스 넥스트 풀스택 시작하기 강의에 오신 것을 환영합니다이 강의는 슈파 베이스를 이용해서 넥스 제이에서 풀 스택을 만들기 위한 기초를 마스터할 수 있는 강의라고 보시면 되고요 저희가 만들 프로젝트 한번 살펴보도록 하죠네 이런 식의 프로젝트이고 현재 퍼셀의 배포된 상태예요 그래서 프리스 로그인 스라고 나오고 있고요 그다음에 구글 로그인이 이제 가능합니다이 구글 로그인 하게 되면 저희가 만든 투드 리스트들이 쭉 …",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:18+09:00"
+    }
+  ],
+  "blog_ko": [
+    {
+      "title": "What is Supabase? The Open-Source Postgres BaaS Platform",
+      "url": "https://www.closefuture.io/blogs/what-is-supabase",
+      "note": "## Introduction Building a reliable backend infrastructure isn’t hectic anymore with Supabase. In today’s fast-growing digital world, Supabase is a powerful open-source backend platform built on PostgreSQL. This intuitive setup provides a …",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:21+09:00"
+    },
+    {
+      "title": "A Supa Explanation of Supabase: The BaaS Everyone Is Talking About (And Why)",
+      "url": "https://pradyumnachippigiri.substack.com/p/a-supa-explanation-of-supabase-the",
+      "note": "If we want to query data (“name” and “price”) from the products table where products categorized as electronics. 2. At first glance, it feels like you’re writing SQL right in your frontend but there’s a lot happening under the hood. Supaba…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:22+09:00"
+    },
+    {
+      "title": "Overview of Supabase Backend as a Service Platform",
+      "url": "https://medium.com/@anshuldevx/overview-of-supabase-backend-as-a-service-platform-e192da9a369c",
+      "note": "# Overview of Supabase Backend as a Service Platform | by Anshul Chauhan | Medium Sitemap Open in app Sign up Sign in : PostgreSQL is the core of Supabase. Supabase provides tools which makes easier to work with postgres github.com/postgre…",
+      "ok": false,
+      "status": "HTTP Error 403: Forbidden",
+      "captured_at": "2026-05-18T20:10:22+09:00"
+    },
+    {
+      "title": "Supabase | The Postgres Development Platform.",
+      "url": "https://supabase.com/",
+      "note": "Pricing Docs Blog # Build in a weekendScale to millions Supabase is the Postgres development platform. Start your project with a Postgres database, Authentication, instant APIs, Edge Functions, Realtime subscriptions, Storage, and Vector e…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:22+09:00"
+    },
+    {
+      "title": "[Supabase] Supabase 사용하기",
+      "url": "https://rlawo32.tistory.com/entry/SUPABASE-SUPABASE-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0",
+      "note": "rlawo32.tistory.com #### 'Server > Supabase' 카테고리의 다른 글 | | | --- | | [[Supabase] Realtime 사용하기](/entry/Supabase-Realtime-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0) (0) | 2026.01.11 | | [[Supabase] PostgreSQL 함수, RPC 사용하기](/entry/Supabase-Postg…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:10:22+09:00"
+    }
+  ]
+}

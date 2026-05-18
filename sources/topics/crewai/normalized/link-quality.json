@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://github.com/crewAIInc/crewAI-examples/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI-examples/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 755,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc/crewAI/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 842,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/alexfazio/crewAI-quickstart/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/alexfazio/crewAI-quickstart/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 725,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc/crewAI-examples",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI-examples",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 718,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc/crewAI/issues/2862",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI/issues/2862",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 824,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc/crewAI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 775,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/luckyPipewrench/pipelock/blob/main/docs/guides/crewai.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/luckyPipewrench/pipelock/blob/main/docs/guides/crewai.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 927,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc/crewAI-quickstarts",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc/crewAI-quickstarts",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 735,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/PaloAltoNetworks/stock_advisory_assistant/blob/main/CrewAI/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/PaloAltoNetworks/stock_advisory_assistant/blob/main/CrewAI/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 874,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/crewaiinc/crewai",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewaiinc/crewai",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 874,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://github.com/alexfazio/crewAI-quickstart",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/alexfazio/crewAI-quickstart",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 784,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://github.com/crewAIInc",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/crewAIInc",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 665,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://github.com/pavanbelagatti/Multi-AI-Agent-Tutorial/blob/main/CrewAI-LlamaIndex-AIAgents.ipynb",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pavanbelagatti/Multi-AI-Agent-Tutorial/blob/main/CrewAI-LlamaIndex-AIAgents.ipynb",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 647,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://docs.crewai.com/ko/guides/crews/first-crew",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.crewai.com/ko/guides/crews/first-crew",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 638,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/crewai/comments/1caff6v/crewai_i_love_you_i_used_crew_ai_to_manage_my/?tl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/crewai/comments/1caff6v/crewai_i_love_you_i_used_crew_ai_to_manage_my/?tl=ko",
+    "content_type": "text/html",
+    "elapsed_ms": 27,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOopmcsafIhi5EYk0j8IO8SI9OTFZudK-tg2FdjyiNaTsbLCJ994R",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOopmcsafIhi5EYk0j8IO8SI9OTFZudK-tg2FdjyiNaTsbLCJ994R",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 742,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOorZZltQe-phNYqNd1imv2NSWWOOq_6GXsVxFejUCylMpQ4yLav6",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOorZZltQe-phNYqNd1imv2NSWWOOq_6GXsVxFejUCylMpQ4yLav6",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 721,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOop-xnBAyPKYIQqw0lTNP6osm8MisTttr2LsjUcdulyvH1XCVt3z",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%ED%95%9C-%EB%B2%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B0%9C%EB%B0%9C?cid=338838&srsltid=AfmBOop-xnBAyPKYIQqw0lTNP6osm8MisTttr2LsjUcdulyvH1XCVt3z",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 419,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:00+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QCr2a8qmVtE",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=QCr2a8qmVtE",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 951,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=awXacH8HB0Y",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=awXacH8HB0Y",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 995,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "http://www.koreatimes.com/article/20250430/1562494",
+    "ok": true,
+    "status": 200,
+    "final_url": "http://www.koreatimes.com/article/20250430/1562494",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 894,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=EB8AVMNCj6I",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=EB8AVMNCj6I",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 951,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=PrUPnsk_s1s",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=PrUPnsk_s1s",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1172,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:02+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sPzc6hMg7So",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=sPzc6hMg7So",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1023,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:02+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLYQsp-tXX9w7O_Dwt712-h5ou1a4FAq9-",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLYQsp-tXX9w7O_Dwt712-h5ou1a4FAq9-",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 429,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://crewai.com/webinars",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://crewai.com/webinars",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 313,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://learn.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai/lesson/wwou5/introduction",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://learn.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai/lesson/wwou5/introduction",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1025,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:02+09:00"
+  },
+  {
+    "url": "https://docs.crewai.com/en/quickstart",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.crewai.com/en/quickstart",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 482,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:01+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=hLvVDGaV-8w",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=hLvVDGaV-8w",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 868,
+    "error": null,
+    "checked_at": "2026-05-18T19:45:02+09:00"
+  }
+]

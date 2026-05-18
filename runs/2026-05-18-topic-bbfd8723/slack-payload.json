@@ -1,0 +1,12 @@
+{
+  "topic": "업무용 대시보드 전략: 재료비 총원가 과제 관리 시료 현황",
+  "slug": "topic-bbfd8723",
+  "channel": "교육",
+  "text": "*교육 자료 업데이트*\n*토픽*: 업무용 대시보드 전략: 재료비 총원가 과제 관리 시료 현황\n*개념*\n- 업무용 대시보드는 예쁜 차트 모음이 아니라 비용, 과제, 시료, 납기, 리스크를 같은 기준으로 연결하는 의사결정 시스템으로 설계해야 합니다.\n- 업무용 대시보드는 Dashboard라는 시각화 화면을 넘어, 부서가 매일 확인해야 하는 상태와 의사결정 기준을 한곳에 모은 운영 도구입니다. 이번 범위에서는 다음 네 가지 축을 중심으로 설계합니다.\n- 많은 조직에서 재료비는 구매 파일, 총원가는 회계 파일, 과제는 Notion/Excel, 시료는 개인별 관리표에 흩어져 있습니다. 이 상태에서는 왜 비용이 올랐는지, 어떤 과제가 총원가를 악화시키는지, 시료 지연이 매출 또는 개발 일정에 어떤 영향을 주는지를 한 번에 판단하기 어렵습니다.\n*구조*\n- Microsoft Power BI의 star schema 권장처럼, 필터와 그룹 기준은 Dimension Table, 금액과 이벤트는 Fact Table로 나누는 것이 장기적으로 유리합니다. 공식 문서 기준으로도 차원 테이블은 필터링/그룹화, 사실 테이블은 요약 수치에 적합합니다.\n*실습 순서*\n- 현재 관리 중인 재료비, 총원가, 과제, 시료 파일을 모두 모읍니다.\n- 각 파일에서 공통으로 쓸 수 있는 키를 찾습니다.\n- 과제코드, 시료ID, 재료코드, 담당자, 상태, 일자 표준을 만듭니다.\n- 재료비 증감 원인을 단가 영향과 사용량 영향으로 분해합니다.\n*다음 학습*\n- 업무용 대시보드는 먼저 KPI와 데이터 정의를 고정해야 합니다.\n- 재료비, 총원가, 과제, 시료는 반드시 공통 키로 연결해야 합니다.\n- 첫 화면은 경영 요약, 상세 화면은 원인 분석과 조치 목록 중심으로 나눕니다.\n- 초기에는 Notion/Excel로 표준화하고, 반복 사용이 확인되면 Power BI 또는 웹 대시보드로 확장합니다.\n*링크*\n- Notion: <https://www.notion.so/3647ea7f5c5a81d7abaaca41aea50df6|열기>\n- 로컬 Hyperframe HTML: `F:\\ai-app-dev\\01-harness\\Hyperframe_topic-bbfd8723_20260518.html`\n- Run log: `F:\\ai-app-dev\\03-obsidian-notion\\runs\\2026-05-18-topic-bbfd8723`",
+  "notion_url": "https://www.notion.so/3647ea7f5c5a81d7abaaca41aea50df6",
+  "hyperframe_public_url": null,
+  "hyperframe_html_path": "F:\\ai-app-dev\\01-harness\\Hyperframe_topic-bbfd8723_20260518.html",
+  "content_markdown_path": "F:\\ai-app-dev\\03-obsidian-notion\\runs\\2026-05-18-topic-bbfd8723\\notion-upload.md",
+  "created_at": "2026-05-18T18:06:40+09:00",
+  "retry_note": "Use `python pipeline/cli.py slack-post topic-slug --channel 교육` after Slack token configuration."
+}

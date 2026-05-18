@@ -1,0 +1,9 @@
+{
+  "channel": "교육",
+  "channel_id": "C0B54PY7056",
+  "channel_source": "config:교육",
+  "source_package": "F:\\ai-app-dev\\03-obsidian-notion\\runs\\2026-05-18-topic-bbfd8723\\slack-payload.json",
+  "ok": false,
+  "status": "skipped_missing_token",
+  "error": "SLACK_BOT_TOKEN is not configured."
+}

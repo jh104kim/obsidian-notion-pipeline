@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://github.com/tus/official-images-docs/blob/master/postgres/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/tus/official-images-docs/blob/master/postgres/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 748,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/docker-library/docs/blob/master/postgres/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/docker-library/docs/blob/master/postgres/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 900,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/postgres/postgres",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/postgres/postgres",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 906,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://docs.cloud.google.com/sql/docs/postgres",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/sql/docs/postgres",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1137,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/linode/docs/blob/develop/docs/guides/databases/postgresql/how-to-install-use-postgresql-ubuntu-20-04/index.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/linode/docs/blob/develop/docs/guides/databases/postgresql/how-to-install-use-postgresql-ubuntu-20-04/index.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 939,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/1764",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/paperless-ngx/paperless-ngx/discussions/1764",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 439,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://cloud.google.com/discover/what-is-postgresql",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://cloud.google.com/discover/what-is-postgresql",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 726,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/postgres",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/postgres",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 719,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/drminnaar/guides/blob/master/postgresql-guide/1-getting-started.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/drminnaar/guides/blob/master/postgresql-guide/1-getting-started.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 919,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/linode/docs/blob/develop/docs/guides/databases/postgresql/an-introduction-to-postgresql/index.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/linode/docs/blob/develop/docs/guides/databases/postgresql/an-introduction-to-postgresql/index.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 972,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://gist.github.com/morisono/e89921bbfb062ef53e76a1cbc16903fe",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/morisono/e89921bbfb062ef53e76a1cbc16903fe",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 511,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://github.com/ovh/docs/blob/develop/pages/public_cloud/public_cloud_databases/postgresql_03_connect_cli/guide.en-gb.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/ovh/docs/blob/develop/pages/public_cloud/public_cloud_databases/postgresql_03_connect_cli/guide.en-gb.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 852,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://github.com/dwyl/learn-postgresql/blob/master/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/dwyl/learn-postgresql/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1154,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=dKuLA5BGPTY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=dKuLA5BGPTY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1007,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QXmKhy3molY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=QXmKhy3molY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 885,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://finepiz.tistory.com/735",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://finepiz.tistory.com/735",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 144,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2pFS1MocM2k",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=2pFS1MocM2k",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 921,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/PostgreSQL/comments/1gqt2xd/best_courses_to_learn_postgresql_for/?tl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/PostgreSQL/comments/1gqt2xd/best_courses_to_learn_postgresql_for/?tl=ko",
+    "content_type": "text/html",
+    "elapsed_ms": 36,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:30+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLyebPLlVYXChdBToTPrmyePWczWe3l59m",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLyebPLlVYXChdBToTPrmyePWczWe3l59m",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 565,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=SJMcIZzfBeY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=SJMcIZzfBeY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1150,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=tQSKm-tcpXI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=tQSKm-tcpXI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1114,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=yyYBBhfgBX8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=yyYBBhfgBX8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 928,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://postgrescourse.com/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://postgrescourse.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 534,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=SpfIwlAYaKk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=SpfIwlAYaKk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 929,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:32+09:00"
+  },
+  {
+    "url": "https://pganalyze.com/resources/webinars",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://pganalyze.com/resources/webinars",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 967,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:32+09:00"
+  },
+  {
+    "url": "https://neon.com/postgresql/tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://neon.com/postgresql/tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 145,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=qw--VYLpxG4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 962,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:32+09:00"
+  },
+  {
+    "url": "https://www.learningtree.com/courses/postgresql-administration-hands-on-training/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.learningtree.com/courses/postgresql-administration-hands-on-training/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 993,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:32+09:00"
+  },
+  {
+    "url": "https://www.postgresql.org/docs/online-resources/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.postgresql.org/docs/online-resources/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1453,
+    "error": null,
+    "checked_at": "2026-05-18T19:52:33+09:00"
+  }
+]

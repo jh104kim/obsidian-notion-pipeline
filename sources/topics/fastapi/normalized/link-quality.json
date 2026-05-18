@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/11685",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi/discussions/11685",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 551,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/tiangolo/fastapi/discussions/9597",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi/discussions/9597",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 838,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/10805",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi/discussions/10805",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 496,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:27+09:00"
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 772,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/fastapi/fastapi/discussions/11748",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi/discussions/11748",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 546,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/zhanymkanov/fastapi-best-practices",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 626,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/fastapi",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 586,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/tiangolo/fastapi/blob/master/fastapi/openapi/docs.py",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/fastapi/blob/master/fastapi/openapi/docs.py",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1121,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/behai-nguyen/fastapi_learning",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/behai-nguyen/fastapi_learning",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 787,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/fastapi/full-stack-fastapi-template",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/fastapi/full-stack-fastapi-template",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 863,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/ChristopherGS/ultimate-fastapi-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/ChristopherGS/ultimate-fastapi-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 662,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://github.com/DerevenetsArtyom/ultimate-fastapi-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/DerevenetsArtyom/ultimate-fastapi-tutorial",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 994,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7ll9UoGU-zM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=7ll9UoGU-zM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 823,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KMNeGiMceyQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=KMNeGiMceyQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 970,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 80,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://yoonschallenge.tistory.com/199",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://yoonschallenge.tistory.com/199",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 162,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 56,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://designbase.co.kr/webdesign-12",
+    "ok": false,
+    "status": null,
+    "final_url": null,
+    "content_type": null,
+    "elapsed_ms": 18,
+    "error": "Cannot connect to host designbase.co.kr:443 ssl:True [SSLCertVerificationError: (1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)')]",
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://www.news2day.co.kr/article/20250612500077",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.news2day.co.kr/article/20250612500077",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 65,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1143,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=7AMjmCTumuo",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=7AMjmCTumuo",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1129,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=rvFsGRvj9jo",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=rvFsGRvj9jo",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 933,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=nWWPlEO0he8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=nWWPlEO0he8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1285,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://fastapitutorial.com/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://fastapitutorial.com/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 845,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://dev.to/stamigos/learn-fastapi-the-interactive-way-a-hands-on-tutorial-platform-lnn",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://dev.to/stamigos/learn-fastapi-the-interactive-way-a-hands-on-tutorial-platform-lnn",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 749,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=VirndPTeRaw",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=VirndPTeRaw",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1058,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  },
+  {
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://fastapi.tiangolo.com/tutorial/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 68,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7qF4ASwCZZDXor_Y0YJ3Qfc",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7qF4ASwCZZDXor_Y0YJ3Qfc",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 236,
+    "error": null,
+    "checked_at": "2026-05-18T19:51:29+09:00"
+  }
+]

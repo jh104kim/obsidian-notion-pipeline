@@ -53,6 +53,12 @@ LLM_WIKI_HARNESS_ROOT=F:\ai-app-dev\01-harness
 
 The repository includes `.env.example` only.
 
+When `LLM_WIKI_EXTERNAL_VAULT_ROOT` is configured, generated topic vaults are synced directly under that root:
+
+```text
+F:\ai-obsidian\지식창고\{topic-slug}\
+```
+
 ## Provenance Fields
 
 Each source entry should include:

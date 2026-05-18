@@ -1,0 +1,64 @@
+{
+  "topic": "Codex를 활용한 자동화 workflow 생성 방법",
+  "slug": "codex-workflow-2c973830",
+  "started_at": "2026-05-18T14:50:41+09:00",
+  "updated_at": "2026-05-18T14:51:07+09:00",
+  "steps": {
+    "collect": {
+      "status": "success",
+      "started_at": "2026-05-18T14:50:41+09:00",
+      "completed_at": "2026-05-18T14:50:57+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_light": {
+      "status": "success",
+      "started_at": "2026-05-18T14:50:57+09:00",
+      "completed_at": "2026-05-18T14:50:59+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_deep": {
+      "status": "success",
+      "started_at": "2026-05-18T14:50:59+09:00",
+      "completed_at": "2026-05-18T14:51:06+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "report": {
+      "status": "success",
+      "started_at": "2026-05-18T14:51:06+09:00",
+      "completed_at": "2026-05-18T14:51:07+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "hyperframe_report": {
+      "status": "success",
+      "started_at": "2026-05-18T14:51:07+09:00",
+      "completed_at": "2026-05-18T14:51:07+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "notion_package": {
+      "status": "success",
+      "started_at": "2026-05-18T14:51:07+09:00",
+      "completed_at": "2026-05-18T14:51:07+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "validate": {
+      "status": "success",
+      "started_at": "2026-05-18T14:51:07+09:00",
+      "completed_at": "2026-05-18T14:51:07+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    }
+  }
+}

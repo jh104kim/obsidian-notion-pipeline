@@ -1,0 +1,292 @@
+[
+  {
+    "url": "https://github.com/run-llama/llama_index",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/run-llama/llama_index",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 895,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://docs.cloud.google.com/spanner/docs/llama-index",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.cloud.google.com/spanner/docs/llama-index",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 881,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/QwenLM/Qwen1.5/blob/main/docs/source/framework/LlamaIndex.rst",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/QwenLM/Qwen3/blob/main/docs/source/framework/LlamaIndex.rst",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1026,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/LiteObject/llamaindex-mcp-server",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/LiteObject/llamaindex-mcp-server",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 775,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/wenqiglantz/hands-on-llamaindex",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/wenqiglantz/hands-on-llamaindex",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 845,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/run-llama/llama_index/issues/17752",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/run-llama/llama_index/issues/17752",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 868,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/run-llama/llama_index/issues/18529",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/run-llama/llama_index/issues/18529",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1173,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/thekishandev/AI-Agents/blob/main/Unit-2-Framework-for-AI-Agents/Unit-2.2-LlamaIndex/Intro-to-LlamaIndex.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/thekishandev/AI-Agents/blob/main/Unit-2-Framework-for-AI-Agents/Unit-2.2-LlamaIndex/Intro-to-LlamaIndex.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 895,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/karan-nanonets/llamaindex-guide/blob/main/Nanonets%20Llamaindex%20Guide.ipynb",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/karan-nanonets/llamaindex-guide/blob/main/Nanonets%20Llamaindex%20Guide.ipynb",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 860,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/andyli11/llamaindex-quickstart",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/andyli11/llamaindex-quickstart",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 810,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/homerokzam/rag-docling-llamaindex",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/homerokzam/rag-docling-llamaindex",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 735,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/pavanbelagatti/Multi-AI-Agent-Tutorial/blob/main/CrewAI-LlamaIndex-AIAgents.ipynb",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pavanbelagatti/Multi-AI-Agent-Tutorial/blob/main/CrewAI-LlamaIndex-AIAgents.ipynb",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 645,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://github.com/run-llama",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/run-llama",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 677,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ONQ-C1RAG5Y",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ONQ-C1RAG5Y",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1027,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/haADICopAZg",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/shorts/haADICopAZg",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1663,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://skywork.ai/skypage/ko/llamaindex-ai-data-guide/1982689544911294464",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://skywork.ai/skypage/ko/llamaindex-ai-data-guide/1982689544911294464",
+    "content_type": "text/html;charset=utf-8",
+    "elapsed_ms": 1444,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://yoonschallenge.tistory.com/199",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://yoonschallenge.tistory.com/199",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 139,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://www.youngju.dev/blog/culture/2026-03-21-developer-study-guide-tech-stack-resources-2025",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youngju.dev/blog/culture/2026-03-21-developer-study-guide-tech-stack-resources-2025",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 144,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.mfk.co.kr/%ED%8C%8C%EC%9D%B4%EB%84%90-%EC%BB%B7-%ED%94%84%EB%A1%9C-%EC%95%A0%ED%94%8C%EA%B3%B5%EC%9D%B8%EA%B5%90%EC%9C%A1-%EC%9E%85%EB%AC%B8/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 70,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.wisecasting.com/specialist/expert_personal_vw/psq1146/cate2/ctm6",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 105,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:10+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=O-EK1JtolwI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1207,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=fchu01SQ33Q",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=fchu01SQ33Q",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1193,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLTZkGHtR085YK5CdOy8vAWQ7c-mUFzTBC",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLTZkGHtR085YK5CdOy8vAWQ7c-mUFzTBC",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 546,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=URsnyUTe7rk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=URsnyUTe7rk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1484,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:12+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/@LlamaIndex",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/@LlamaIndex",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 688,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.tonic.ai/webinars/preserve-privacy-using-local-rag-with-tonic-ai-llamaindex",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.tonic.ai/webinars/preserve-privacy-using-local-rag-with-tonic-ai-llamaindex",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 353,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=YY0VaSjPV1Y",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=YY0VaSjPV1Y",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 981,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://developers.llamaindex.ai/python/framework/getting_started/discover_llamaindex/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.llamaindex.ai/python/framework/getting_started/discover_llamaindex/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 123,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  },
+  {
+    "url": "https://landing.llamaindex.ai/beynd-ocr-how-ai-agents-parse-complex-docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://landing.llamaindex.ai/beynd-ocr-how-ai-agents-parse-complex-docs",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 689,
+    "error": null,
+    "checked_at": "2026-05-18T19:43:11+09:00"
+  }
+]

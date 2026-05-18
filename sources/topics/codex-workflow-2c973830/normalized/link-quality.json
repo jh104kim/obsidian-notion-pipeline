@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://developers.openai.com/codex/learn/best-practices",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/learn/best-practices",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 185,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/workflows",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/workflows",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 171,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 192,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/skills",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/skills",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 181,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/cloud",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/cloud",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 182,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/api/docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/api/docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 168,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/quickstart",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/quickstart",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 172,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://github.com/swhan0329/codex-101/blob/main/README_KO.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/swhan0329/codex-101/blob/main/README_KO.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 689,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 192,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/cli/reference",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/cli/reference",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 197,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://code.claude.com/docs/ko/routines",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://code.claude.com/docs/ko/routines",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 434,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://code.claude.com/docs/ko/sub-agents",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://code.claude.com/docs/ko/sub-agents",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 417,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=eGQ_2pMsjTM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=eGQ_2pMsjTM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 925,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://goddaehee.tistory.com/598",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://goddaehee.tistory.com/598",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 363,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_qwow5Zy6dQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=_qwow5Zy6dQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 947,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%EC%9B%90%ED%81%B4%EB%A6%AD%EC%9C%BC%EB%A1%9C-ai%EA%B0%80-%EC%83%9D%EC%84%B1%ED%95%B4%EC%A3%BC%EB%8A%94-yout?cid=339209&srsltid=AfmBOoq2N4aCL-LkqlitnvlCcqUPGfnF9OYhGuxEiZKq1FYa4piNqs_P",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%EC%9B%90%ED%81%B4%EB%A6%AD%EC%9C%BC%EB%A1%9C-ai%EA%B0%80-%EC%83%9D%EC%84%B1%ED%95%B4%EC%A3%BC%EB%8A%94-yout?cid=339209&srsltid=AfmBOoq2N4aCL-LkqlitnvlCcqUPGfnF9OYhGuxEiZKq1FYa4piNqs_P",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 441,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=wScdyoQjj8E",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=wScdyoQjj8E",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1031,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=kX5Pg_doB4g",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=kX5Pg_doB4g",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 998,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=3KcGktSx-gk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=3KcGktSx-gk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 908,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=0iHoKQvfank",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=0iHoKQvfank",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1123,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://codesignal.com/learn/courses/introduction-to-codex-1/lessons/getting-started-with-the-codex-interface-1",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://codesignal.com/learn/courses/introduction-to-codex-1/lessons/getting-started-with-the-codex-interface-1",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1050,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://medium.com/@productikit2046/how-to-use-codex-a-guide-from-beginner-to-hardcore-configuration-with-tutorial-be941cca2e04",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/@productikit2046/how-to-use-codex-a-guide-from-beginner-to-hardcore-configuration-with-tutorial-be941cca2e04",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 57,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ZP_ezBSkwTI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ZP_ezBSkwTI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 962,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://developers.openai.com/codex/concepts/customization",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://developers.openai.com/codex/concepts/customization",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 41,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:57+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KXIdYEdOPys",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=KXIdYEdOPys",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1033,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://sidsaladi.substack.com/p/openai-codex-101-the-complete-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://sidsaladi.substack.com/p/openai-codex-101-the-complete-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 415,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://chatgpt.com/codex/",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://chatgpt.com/codex/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 52,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  },
+  {
+    "url": "https://jaycold3080.tistory.com/entry/GPT%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%9A%94%EC%95%BD-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%A9%EB%B2%95",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://jaycold3080.tistory.com/entry/GPT%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EC%9A%94%EC%95%BD-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%A9%EB%B2%95",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 353,
+    "error": null,
+    "checked_at": "2026-05-18T14:50:58+09:00"
+  }
+]

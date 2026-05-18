@@ -1,0 +1,62 @@
+{
+  "youtube_ko": [
+    {
+      "title": "Observability for AI Apps feat. LangSmith, Langfuse, and LangWatch",
+      "url": "https://www.youtube.com/watch?v=TDcT9ao47Tk",
+      "note": "36:10 LangSmith Tutorial - LLM Evaluation for Beginners Dave Ebbelaar 55K views • 2 years ago Live Playlist ()Mix (50+)15:21 OpenAI AgentKit v. Langflow: An Honest Comparison Langflow 2.5K views • 7 months ago Live Playlist ()Mix (50+)6:20…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:21+09:00"
+    },
+    {
+      "title": "LangSmith로 RAG 성능 평가하기 - LangSmith Walkthrough",
+      "url": "https://www.youtube.com/watch?v=hJoH61nFGHo",
+      "note": "# LangSmith로 RAG 성능 평가하기 - LangSmith Walkthrough ## AISchool 13500 subscribers 43 likes ### Description 2087 views Posted: 7 Jun 2024 #langchain #llm #chatgpt 🌟 랭체인을 이용해서 나만의 ChatGPT를 만들어보기😀 ✳️ [모두를 위한 대규모 언어 모델 LLM(Large Language Model) P…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:22+09:00"
+    }
+  ],
+  "blog_ko": [
+    {
+      "title": "Comparing LLM Production Monitoring Platforms - Chaos and Order",
+      "url": "https://www.youngju.dev/blog/ai-platform/2026-03-09-ai-platform-llm-monitoring-langsmith-langfuse-arize.en",
+      "note": "Introduction: Why LLM Monitoring Matters Core LLM Observability Metrics LangSmith Architecture and Practice + Core Architecture + Python Code Example: LangSmith Tracing Setup LangFuse Architecture and Practice + Python Code Example: LangFu…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:26+09:00"
+    },
+    {
+      "title": "AI Convergence :: [LangSmith] LLM Management 시작하기",
+      "url": "https://mobicon.tistory.com/601",
+      "note": "- LangFuse: Langfuse Open source LLM engineering platform - LLM observability, metrics, evaluations, prompt management. langfuse.com - Pheonix: Arize Phoenix | Phoenix AI Observability and Evaluation docs.arize.com ### References 02. LangS…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:26+09:00"
+    },
+    {
+      "title": "LangSmith vs Langfuse vs Arize Phoenix: LLM Observability in 2026",
+      "url": "https://turion.ai/blog/langsmith-vs-langfuse-vs-arize-phoenix",
+      "note": "LangSmith is LangChain’s observability platform, and it shows. The trace UI renders LangGraph checkpoint states natively — you can see exactly which node ran, what state it mutated, and why a router chose a particular path. The prompt play…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:27+09:00"
+    },
+    {
+      "title": "Choosing the Right AI Evaluation and Observability Platform",
+      "url": "https://www.getmaxim.ai/articles/choosing-the-right-ai-evaluation-and-observability-platform-an-in-depth-comparison-of-maxim-ai-arize-phoenix-langfuse-and-langsmith",
+      "note": "### Arize Phoenix Arize Phoenix is an open-source LLM observability platform focused on essential monitoring for machine learning and LLM applications. Built on OpenTelemetry standards, Phoenix provides broad compatibility and unlimited us…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:27+09:00"
+    },
+    {
+      "title": "Choosing the Right AI Evaluation and Observability Platform",
+      "url": "https://www.getmaxim.ai/articles/choosing-the-right-ai-evaluation-and-observability-platform-an-in-depth-comparison-of-maxim-ai-arize-phoenix-langfuse-and-langsmith/",
+      "note": "### Arize Phoenix Arize Phoenix is an open-source LLM observability platform focused on essential monitoring for machine learning and LLM applications. Built on OpenTelemetry standards, Phoenix provides broad compatibility and unlimited us…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:09:27+09:00"
+    }
+  ]
+}

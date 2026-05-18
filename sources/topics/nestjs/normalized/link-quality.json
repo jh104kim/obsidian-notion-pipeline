@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://github.com/nestpy/docs.nestjs.org",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestpy/docs.nestjs.org",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 755,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/docs.nestjs.com",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/docs.nestjs.com",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 805,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/courses.nestjs.com",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/courses.nestjs.com",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1047,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/manuel-valles/nest-guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/manuel-valles/nest-guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 861,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/nest/issues/6872",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/nest/issues/6872",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 942,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/nest",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/nest",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1069,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/awesome-nestjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/awesome-nestjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1055,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/nestjs/nestjs.com",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nestjs/nestjs.com",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 775,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://gist.github.com/NisalG/87a7e88383414fea700cb169d9a32ad2",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/NisalG/87a7e88383414fea700cb169d9a32ad2",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 571,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://github.com/NadirBakhsh/nestjs-learn-zero-to-hero",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/NadirBakhsh/nestjs-learn-zero-to-hero",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 852,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://codegear.tistory.com/53",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://codegear.tistory.com/53",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 116,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_7EVIozaAmM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=_7EVIozaAmM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1074,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_fKntgZolUo",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=_fKntgZolUo",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1184,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%ED%83%84%ED%83%84%ED%95%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%84%A4%EC%8A%A4%ED%8A%B8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%ED%83%84%ED%83%84%ED%95%9C-%EB%B0%B1%EC%97%94%EB%93%9C-%EB%84%A4%EC%8A%A4%ED%8A%B8?cid=327273",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 460,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:37+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PL9a7QRYt5fqnCYYs9YfcBXcWuDnAnQ5sI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL9a7QRYt5fqnCYYs9YfcBXcWuDnAnQ5sI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 559,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=QniEcuwvLSU",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=QniEcuwvLSU",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 974,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=myL2N9Kre0U",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=myL2N9Kre0U",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1007,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/tag-curation/skill/nest-js",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/tag-curation/skill/nest-js",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 387,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/comprehensive-nestjs-course/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.freecodecamp.org/news/comprehensive-nestjs-course/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 395,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://courses.nestjs.com/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://courses.nestjs.com/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 807,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=sFnAHC9lLaw",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=sFnAHC9lLaw",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1093,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=juNVinepwKA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=juNVinepwKA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 866,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLlaDAvA2MhR2jb8zavu6I-w1BA878aHcB",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLlaDAvA2MhR2jb8zavu6I-w1BA878aHcB",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 568,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8_X0nSrzrCw",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=8_X0nSrzrCw",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 932,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/the-nestjs-handbook-learn-to-use-nest-with-code-examples/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.freecodecamp.org/news/the-nestjs-handbook-learn-to-use-nest-with-code-examples/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 386,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:38+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=pcX97ZrTE6M",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=pcX97ZrTE6M",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 912,
+    "error": null,
+    "checked_at": "2026-05-18T19:57:39+09:00"
+  }
+]

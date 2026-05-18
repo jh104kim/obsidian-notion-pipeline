@@ -1,0 +1,19 @@
+{
+  "parent": {
+    "type": "page_id",
+    "page_id": "3267ea7f5c5a80f8929bf68891d09798",
+    "url": "https://www.notion.so/3267ea7f5c5a80f8929bf68891d09798",
+    "title": "바이코딩 수업 내용"
+  },
+  "pages": [
+    {
+      "properties": {
+        "title": "토픽[Chroma Qdrant]"
+      },
+      "content_markdown_path": "F:\\ai-app-dev\\03-obsidian-notion\\runs\\2026-05-18-chroma-qdrant\\notion-upload.md",
+      "html_report_path": "F:\\ai-app-dev\\01-harness\\Topic_chroma-qdrant_20260518.html",
+      "hyperframe_html_report_path": "F:\\ai-app-dev\\01-harness\\Hyperframe_chroma-qdrant_20260518.html",
+      "hyperframe_public_url": null
+    }
+  ]
+}

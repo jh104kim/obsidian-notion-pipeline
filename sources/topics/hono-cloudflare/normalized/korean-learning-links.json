@@ -1,0 +1,86 @@
+{
+  "youtube_ko": [
+    {
+      "title": "Hono Learning",
+      "url": "https://www.youtube.com/playlist?list=PLw5h0DiJ-9PA2mOSuSb8DSGxSs2ch-WvE",
+      "note": "Deploy A Hono API to Render, fly.io, Vercel and Cloudflare Workers. Syntax · 29:31 · Build a RESTful API with Node.js & Hono | Beginner-Friendly Tutorial.",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:11+09:00"
+    },
+    {
+      "title": "Deploy A Hono API to Render, fly.io, Vercel and Cloudflare ...",
+      "url": "https://www.youtube.com/watch?v=QDgdUtd6ZRs",
+      "note": "In this video CJ shows how to deploy a hono API to several platforms including render.com, fly.io, vercel and cloudflare workers.",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:12+09:00"
+    },
+    {
+      "title": "Cloudflare & Hono Full Stack System Design Walkthrough",
+      "url": "https://www.youtube.com/watch?v=qUrkVyv7mcI",
+      "note": "In this video I'm going to walk you through the system design of a weight list web application hosted on Cloudflare.",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:13+09:00"
+    },
+    {
+      "title": "How To Easily Build and Deploy an API in 5 Minutes w/ ...",
+      "url": "https://www.youtube.com/watch?v=_NbezLW09e4",
+      "note": "In this video, I looked into the Hono web framework and deploy a very simple application using Cloudflare Workers. Hono is a quite minimal,",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:14+09:00"
+    },
+    {
+      "title": "Deploy to Cloudflare and Setup Cloudflare Access with Hono",
+      "url": "https://www.youtube.com/watch?v=7STida34FRU",
+      "note": "In this chapter we'll be deploying to Cloudflare and a quick outline for this chapter.",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:15+09:00"
+    }
+  ],
+  "blog_ko": [
+    {
+      "title": "Hono and Cloudflare Workers: Building Your Edge API in Minutes! - DEV Community",
+      "url": "https://dev.to/isnan__h/hono-and-cloudflare-building-your-edge-api-in-minutes-4ddd",
+      "note": "## 🎩 Unpacking the Magic Let's break down what's happening in our concise TypeScript code, line by line, to see how we're crafting this edge-powered \"Hello World.\" `import { Hono } from 'hono';:` This is our first step! We're bringing in t…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:22+09:00"
+    },
+    {
+      "title": "Hono × Cloudflare Workers Complete Guide — Build Lightning-Fast Edge APIs Serverlessly [2026] | Oflight Inc.",
+      "url": "https://www.oflight.co.jp/en/columns/hono-cloudflare-workers-edge-api-guide-2026",
+      "note": "import { Hono } from 'hono' import { cors } from 'hono/cors' import { logger } from 'hono/logger' import { HTTPException } from 'hono/http-exception' const app = new Hono<{ Bindings: Bindings }>() // Security headers and CORS app.use('', c…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:23+09:00"
+    },
+    {
+      "title": "Supercharge Your Edge Apps: Hono Meets Cloudflare Workers! - Red Sky Digital",
+      "url": "https://redskydigital.com/supercharge-your-edge-apps-hono-meets-cloudflare-workers",
+      "note": "One of the standout features of using Hono with Cloudflare Workers is the ability to implement edge caching and optimization strategies seamlessly. By caching frequently accessed data and static assets at the edge, you can drastically redu…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:27+09:00"
+    },
+    {
+      "title": "프런트엔드, 백엔드, 데이터베이스를 이제 하나의 Cloudflare Worker에 담았습니다",
+      "url": "https://blog.cloudflare.com/ko-kr/full-stack-development-on-cloudflare-workers/",
+      "note": "#### SPA 예시: Worker 코드 이 블로그 상단의 'Cloudflare에 배포' 예시를 살펴보겠습니다. `api/index.js`에서 자희는 Hyperdrive를 통해 호스팅된 데이터베이스에 연결하는 API(Hono 사용)를 정의했습니다. `api/index.js` `import { Hono } from \"hono\"; import postgres from \"postgres\"; import booksRouter fro…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:29+09:00"
+    },
+    {
+      "title": "Hono and Cloudflare Workers | Raul Carini",
+      "url": "https://www.raulcarini.dev/blog/hono-and-cloudflare-workers",
+      "note": "## Conclusion By using Hono with Cloudflare Workers, developers can build a serverless API that is not only high-performing but also cost-effective and easy to deploy. With Cloudflare's edge network, you can ensure low latency and high sca…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:12:30+09:00"
+    }
+  ]
+}

@@ -30,6 +30,11 @@ def is_llm_wiki_topic(topic: str, sources: list[dict]) -> bool:
     return "llm wiki" in haystack or ("karpathy" in haystack and "obsidian" in haystack)
 
 
+def is_codex_workflow_topic(topic: str, sources: list[dict]) -> bool:
+    haystack = " ".join([topic] + [str(item.get("title", "")) + " " + str(item.get("url", "")) + " " + str(item.get("notes", "")) for item in sources]).lower()
+    return "codex" in haystack and any(word in haystack for word in ("workflow", "automation", "automations", "skills", "cli", "worktrees"))
+
+
 def source_signal_rows(sources: list[dict], max_rows: int = 8) -> list[list[str]]:
     ranked = sorted(
         sources,
@@ -77,6 +82,7 @@ def topic_specific_context(topic: str, slug: str, sources: list[dict], run_dir: 
     official_count = sum(1 for item in sources if item.get("official"))
     community_count = len(sources) - official_count
     is_llm_wiki = is_llm_wiki_topic(topic, sources)
+    is_codex_workflow = is_codex_workflow_topic(topic, sources)
     if is_llm_wiki:
         definition = (
             "Andrej Karpathy의 LLM Wiki는 raw sources를 단순 검색 대상으로 두는 것이 아니라, "
@@ -98,6 +104,34 @@ def topic_specific_context(topic: str, slug: str, sources: list[dict], run_dir: 
             ["LLM agent", "source를 읽고 wiki page를 생성/수정", "raw, schema, index", "concept/entity/synthesis pages"],
             ["Obsidian vault", "사람이 읽고 그래프로 탐색하는 wiki IDE", "Markdown wiki", "탐색/검토/연결"],
             ["Quality loop", "link, GitHub, YouTube, lint 결과 검증", "source-quality, wiki", "수정 후보와 review queue"],
+        ]
+    elif is_codex_workflow:
+        definition = (
+            "Codex 자동화 workflow는 반복 가능한 업무를 `입력 소스 -> 작업 지시 -> 도구 실행 -> 산출물 검증 -> 리뷰/배포`의 "
+            "루프로 분해하고, Codex CLI/IDE/앱/클라우드 작업, Skills, Automations, GitHub review를 상황별로 조합하는 운영 방식입니다."
+        )
+        one_liner = "Codex 자동화는 한 번짜리 프롬프트가 아니라 AGENTS.md, Skills, run log, 검증 명령, 리뷰 큐를 갖춘 반복 실행 시스템으로 설계해야 합니다."
+        problem = (
+            "사람이 매번 같은 리서치, 코드 수정, 보고서 작성, 테스트, PR 리뷰를 손으로 반복하면 맥락 손실과 품질 편차가 커집니다. "
+            "Codex workflow는 반복 업무를 명령/스킬/검증 기준으로 고정해 재실행 가능한 작업 단위로 바꾸는 데 초점이 있습니다."
+        )
+        recommended = (
+            "처음에는 CLI에서 단일 repo 작업을 자동화하고, 반복 패턴이 보이면 Skills와 AGENTS.md로 표준화한 뒤, "
+            "일정 실행이 필요한 작업만 Codex Automations 또는 외부 스케줄러로 올리는 방식을 추천합니다."
+        )
+        concepts = [
+            ["AGENTS.md", "repo별 작업 규칙과 품질 기준을 Codex에 전달하는 운영 계약", "반복 작업의 스타일, 금지사항, 검증 명령을 고정"],
+            ["Skill", "특정 업무 지식, 템플릿, 스크립트를 패키징한 Codex 확장 단위", "보고서 생성, PR 리뷰, 배포 점검 같은 반복 업무를 표준화"],
+            ["Automation", "정해진 조건이나 일정에 따라 Codex가 백그라운드 작업을 수행하는 방식", "정기 리포트, 이슈 triage, CI 실패 요약에 적합"],
+            ["Worktree/Cloud task", "격리된 작업 공간에서 병렬로 변경을 만들고 리뷰하는 실행 단위", "여러 실험이나 PR 후보를 충돌 없이 병렬 처리"],
+            ["Human review gate", "Codex 결과를 사람이 승인/수정/병합하는 단계", "자동화 과신을 막고 운영 리스크를 낮춤"],
+        ]
+        components = [
+            ["Input layer", "문서, 이슈, Slack, Notion, 코드, 로그를 작업 입력으로 모음", "source URL, repo, issue, run log", "작업 brief"],
+            ["Instruction layer", "AGENTS.md, prompt, Skill로 작업 방식과 제약을 정의", "업무 목적, 금지사항, 검증 기준", "Codex 실행 지시"],
+            ["Execution layer", "Codex CLI/IDE/앱/클라우드가 파일 수정, 명령 실행, 보고서 생성을 수행", "작업 지시, 도구 권한", "diff, markdown, test result"],
+            ["Verification layer", "테스트, lint, 링크 검증, 사람 리뷰로 결과를 확인", "산출물, 로그, 체크리스트", "승인/수정 요청"],
+            ["Publishing layer", "PR, Obsidian, Notion, HTML report 등으로 배포", "검증된 산출물", "공유 가능한 결과물"],
         ]
     else:
         definition = f"`{topic}`은 수집한 자료를 공식 문서와 검증 가능한 학습 자료 중심으로 정리해 실무 적용 기준까지 만드는 학습/운영 단위입니다."
@@ -128,5 +162,6 @@ def topic_specific_context(topic: str, slug: str, sources: list[dict], run_dir: 
         "official_count": official_count,
         "community_count": community_count,
         "is_llm_wiki": is_llm_wiki,
+        "is_codex_workflow": is_codex_workflow,
         "slug": slug,
     }

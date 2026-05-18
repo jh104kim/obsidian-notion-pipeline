@@ -1,0 +1,322 @@
+[
+  {
+    "url": "https://github.com/daehyub71/etf-portfolio-manager",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/daehyub71/etf-portfolio-manager",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1004,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/kookmin-sw/capstone-2025-41",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/kookmin-sw/capstone-2025-41",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 996,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/greatbps/trading_system",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/greatbps/trading_system",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 999,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/TimePise/TimePise",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/TimePise/TimePise",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 849,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:14+09:00"
+  },
+  {
+    "url": "https://github.com/Tencent/AngelSlim/blob/main/dataset/sharegpt_gpt4_qwen/sharegpt_gpt4-qwen3_a22B_output.jsonl",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Tencent/AngelSlim/blob/main/dataset/sharegpt_gpt4_qwen/sharegpt_gpt4-qwen3_a22B_output.jsonl",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1008,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/choulyong/bithumb-trading-bot",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/choulyong/bithumb-trading-bot",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 926,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:14+09:00"
+  },
+  {
+    "url": "https://github.com/hyunjun/bookmarks/blob/master/nlp.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/hyunjun/bookmarks/blob/master/nlp.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1688,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://cloud.google.com/products/gemini-enterprise-agent-platform?hl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://cloud.google.com/products/gemini-enterprise-agent-platform?hl=ko",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1099,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/modu-ai/k-harness/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/modu-ai/cowork-plugins/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1273,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/taehojo/vibecoding/blob/master/PROMPTS.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/taehojo/vibecoding/blob/master/PROMPTS.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 849,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:14+09:00"
+  },
+  {
+    "url": "https://github.com/initNirvana/SCaSV/blob/master/Data/Word.txt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/initNirvana/SCaSV/blob/master/Data/Word.txt",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 996,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/must-goldenrod/think-prompt/blob/main/docs/09-browser-extension-design.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/must-goldenrod/think-prompt/blob/main/docs/09-browser-extension-design.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 752,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/bellhyeon/2021-ai-seeps-into-hunmin/blob/main/vocab_45000.json",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/bellhyeon/2021-ai-seeps-into-hunmin/blob/main/vocab_45000.json",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1013,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/jukangpark/Code_King_Builder",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/jukangpark/Code_King_Builder",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 930,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/dsdanielpark/amazing-bard-prompts",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/dsdanielpark/amazing-bard-prompts",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 947,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook/blob/main/README_KR.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/slowmist/Blockchain-dark-forest-selfguard-handbook/blob/main/README_KR.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 993,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://huggingface.co/kisti/korscideberta/resolve/61503209f0553a9b4ff7aef76e1a52225663ac49/vocab.txt?download=true",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/api/resolve-cache/models/kisti/korscideberta/61503209f0553a9b4ff7aef76e1a52225663ac49/vocab.txt?download=true&etag=%22a4fb6f7e86a27e677535eaa9fb0ab56d85125c55%22",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 372,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://huggingface.co/MRAIRR/kakao_deberta_intent_cls/commit/1640d053905122132e8e722da244c3aaf4e543ea.diff?file=vocab.txt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/MRAIRR/kakao_deberta_intent_cls/commit/1640d053905122132e8e722da244c3aaf4e543ea.diff?file=vocab.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 646,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://huggingface.co/api/resolve-cache/models/bongsoo/bert-base-kor-v1/35b10c56b7ab1df78e82dea9f6d29bc6c7bb9d7f/vocab.txt?download=true&etag=%22639efe6eceaae4bcbaaca09c33fe2996fd558d9c%22",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/api/resolve-cache/models/bongsoo/bert-base-kor-v1/35b10c56b7ab1df78e82dea9f6d29bc6c7bb9d7f/vocab.txt?download=true&etag=%22639efe6eceaae4bcbaaca09c33fe2996fd558d9c%22",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 34,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://huggingface.co/lots-o/ko-albert-large-v1/resolve/main/vocab.txt?download=true",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/api/resolve-cache/models/lots-o/ko-albert-large-v1/4d6f116e5ecfb60c376477d3abe50fd7dd3eb324/vocab.txt?download=true&etag=%225a544a965b2b3c622167973d20468d439b3dfd7e%22",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 231,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://huggingface.co/kakaobank/kf-deberta-base/commit/363b171d71443b0874b0bf9cea053eb5b1650633.diff?file=tokenizer.json",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/kakaobank/kf-deberta-base/commit/363b171d71443b0874b0bf9cea053eb5b1650633.diff?file=tokenizer.json",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 1181,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://hrd4u.or.kr/portal/cmm/fms/FileDown.do?atchFileId=FILE_000000000600167&fileSn=1&bbsId=",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://hrd4u.or.kr/portal/cmm/fms/FileDown.do?atchFileId=FILE_000000000600167&fileSn=1&bbsId=",
+    "content_type": "application/x-msdownload;charset=UTF-8",
+    "elapsed_ms": 389,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:15+09:00"
+  },
+  {
+    "url": "https://huggingface.co/young/BertForFinance/raw/6771814103b4c88c77114eff449d655ae54a3cc4/vocab.txt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://huggingface.co/young/BertForFinance/raw/6771814103b4c88c77114eff449d655ae54a3cc4/vocab.txt",
+    "content_type": "text/plain; charset=utf-8",
+    "elapsed_ms": 417,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://www.kpc.or.kr/download/pt/2025_%ED%95%9C%EA%B5%AD%EC%83%9D%EC%82%B0%EC%84%B1%EB%B3%B8%EB%B6%80_%EC%97%B0%EA%B0%84%EC%9D%BC%EC%A0%95.pdf",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.kpc.or.kr/download/pt/2025_%ED%95%9C%EA%B5%AD%EC%83%9D%EC%82%B0%EC%84%B1%EB%B3%B8%EB%B6%80_%EC%97%B0%EA%B0%84%EC%9D%BC%EC%A0%95.pdf",
+    "content_type": "application/pdf",
+    "elapsed_ms": 1457,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:17+09:00"
+  },
+  {
+    "url": "https://fastercapital.com/ko/content/%EC%9E%AC%EB%A3%8C%EB%B9%84--%EC%A0%9C%EC%A1%B0%EB%B9%84-%EC%A0%88%EA%B0%90--%EC%9E%AC%EB%A3%8C%EB%B9%84-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5.html",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://fastercapital.com/ko/content/%EC%9E%AC%EB%A3%8C%EB%B9%84--%EC%A0%9C%EC%A1%B0%EB%B9%84-%EC%A0%88%EA%B0%90--%EC%9E%AC%EB%A3%8C%EB%B9%84-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5.html",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 376,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLXTZTI9YjEQ28ylyUk56aPXYhKbfgZw6U",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLXTZTI9YjEQ28ylyUk56aPXYhKbfgZw6U",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 629,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=P3Wcu6eJLtI",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=P3Wcu6eJLtI",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1011,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=b7npj1HKaL4",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=b7npj1HKaL4",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1302,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:17+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=HFMX0jXkQVQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=HFMX0jXkQVQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1407,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:17+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BMVouJLfQ6o",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=BMVouJLfQ6o",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1167,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:17+09:00"
+  },
+  {
+    "url": "https://hollobit.github.io/K-AI2026",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://hollobit.github.io/K-AI2026/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 448,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  },
+  {
+    "url": "https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO201800036944",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO201800036944",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 321,
+    "error": null,
+    "checked_at": "2026-05-18T17:32:16+09:00"
+  }
+]

@@ -34,6 +34,7 @@ the agent should run the LLM wiki collection workflow for that topic.
 11. Stage the Hyperframe HTML for public hosting with `publish-hyperframe` when Notion embed is requested.
 12. Write validation, collection, and Notion package reports.
 13. Upload a Notion page titled `토픽[주제]` under the configured parent when `NOTION_TOKEN` is available and upload is requested.
+14. Optionally create and post a short Slack learning summary to the configured `교육` channel when Slack posting is requested.
 
 The generated report must follow `docs/report-writing-rules.md`.
 
@@ -74,6 +75,12 @@ Use `--upload-notion` when the generated report should be published directly to 
 python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion
 ```
 
+Add Slack sharing when the generated learning report should also be posted to the education channel:
+
+```bash
+python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion --post-slack
+```
+
 ## Topic Vault Path
 
 Use topic-contained paths by default:
@@ -95,7 +102,7 @@ This keeps each collected topic portable and easier to regenerate. A later globa
 The repo-local vault is always generated. If `LLM_WIKI_EXTERNAL_VAULT_ROOT` is set, the same topic vault is copied to:
 
 ```text
-{LLM_WIKI_EXTERNAL_VAULT_ROOT}/topics/{topic-slug}/
+{LLM_WIKI_EXTERNAL_VAULT_ROOT}/{topic-slug}/
 ```
 
 This supports using the repository as the source project on this PC while also maintaining a separate user-facing Obsidian vault.
@@ -104,6 +111,12 @@ Current default:
 
 ```text
 F:\ai-obsidian\지식창고
+```
+
+With the current default, an external topic vault is synced to:
+
+```text
+F:\ai-obsidian\지식창고\{topic-slug}\
 ```
 
 ## Report and Notion Stage
@@ -139,6 +152,35 @@ The upload result is written to:
 ```text
 runs/{date}-{topic-slug}/notion-upload-result.json
 ```
+
+## Slack Education Channel Stage
+
+After Notion upload, the pipeline can create a Slack-ready learning summary:
+
+```bash
+python pipeline/cli.py slack-package topic-slug
+python pipeline/cli.py slack-post topic-slug --channel 교육
+```
+
+The message is intentionally shorter than the report and follows the education channel shape:
+
+```text
+개념
+구조
+예제 / 실습 순서
+다음 학습
+링크
+```
+
+Slack artifacts are written to:
+
+```text
+runs/{date}-{topic-slug}/slack-message.md
+runs/{date}-{topic-slug}/slack-payload.json
+runs/{date}-{topic-slug}/slack-post-result.json
+```
+
+`slack-post` uses `SLACK_BOT_TOKEN` or `SLACK_API_TOKEN`. If no token is configured, or if Slack returns an auth error, the result is recorded and the workflow continues. Use `--strict` only when Slack failure should fail the command.
 
 The upload target uses the parent configured in:
 

@@ -1,0 +1,18 @@
+{
+  "topic": "Vercel",
+  "slug": "vercel",
+  "title": "토픽[Vercel]",
+  "parent": {
+    "type": "page_id",
+    "page_id": "3267ea7f5c5a80f8929bf68891d09798",
+    "url": "https://www.notion.so/3267ea7f5c5a80f8929bf68891d09798",
+    "title": "바이코딩 수업 내용"
+  },
+  "content_markdown_path": "F:\\ai-app-dev\\03-obsidian-notion\\runs\\2026-05-18-vercel\\notion-upload.md",
+  "html_report_path": "F:\\ai-app-dev\\01-harness\\Topic_vercel_20260518.html",
+  "hyperframe_html_report_path": "F:\\ai-app-dev\\01-harness\\Hyperframe_vercel_20260518.html",
+  "hyperframe_public_url": null,
+  "blocks": [],
+  "created_at": "2026-05-18T19:55:59+09:00",
+  "retry_note": "Use this package to retry upload if Notion upload fails."
+}

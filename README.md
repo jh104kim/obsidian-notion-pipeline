@@ -37,9 +37,18 @@ or:
 python pipeline/cli.py collect "Claude Code agent teams와 subagents 운영 방식"
 ```
 
-Set `TAVILY_API_KEY` to enable automatic Tavily search. Set `LLM_WIKI_EXTERNAL_VAULT_ROOT` to also copy generated topic vaults into a separate Obsidian vault. Current local external vault path is `F:\ai-obsidian\지식창고`.
+Set `TAVILY_API_KEY` to enable automatic Tavily search. Set `LLM_WIKI_EXTERNAL_VAULT_ROOT` to also copy generated topic vaults into a separate Obsidian vault. Current local external vault path is `F:\ai-obsidian\지식창고`; generated topic vaults are copied directly below it as `F:\ai-obsidian\지식창고\{topic-slug}\`.
 
 After collection, the pipeline writes static and Hyperframe HTML reports into `F:\ai-app-dev\01-harness`, prepares retryable Notion payloads, and can publish the report with `python pipeline/cli.py notion-upload topic-slug` when `NOTION_TOKEN` is configured. The title format is `토픽[주제]`.
+
+The same report can also produce a short education-channel Slack summary:
+
+```cmd
+python pipeline/cli.py slack-package topic-slug
+python pipeline/cli.py slack-post topic-slug --channel 교육
+```
+
+Slack posting uses `SLACK_BOT_TOKEN` and the configured `교육` channel. If the token is missing or invalid, the pipeline writes `slack-post-result.json` and continues unless `--strict` is used.
 
 To embed the dynamic Hyperframe report in Notion, expose the generated HTML through a public HTTPS URL and publish it before upload:
 
@@ -59,7 +68,7 @@ python pipeline/cli.py run "옵시디언 사용법" --resume --deep-verify
 To include direct Notion publishing in the same run:
 
 ```cmd
-python pipeline/cli.py run "옵시디언 사용법" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion
+python pipeline/cli.py run "옵시디언 사용법" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion --post-slack
 ```
 
 See [`docs/operations-roadmap.md`](./docs/operations-roadmap.md) for the verification, Pydantic data contract, Notion packaging, and subagent orchestration plan.

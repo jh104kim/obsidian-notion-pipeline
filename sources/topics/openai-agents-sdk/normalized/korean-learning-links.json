@@ -1,0 +1,70 @@
+{
+  "youtube_ko": [
+    {
+      "title": "37분만에 정리하는 OpenAI Agents SDK (AI 에이전트 개발 툴)",
+      "url": "https://www.youtube.com/watch?v=LmVUTbivKSg",
+      "note": "이때네 저희가 이거를 위트이스라는 걸 같이 이용을 해서 전체를 하나의 워크플로 정의를 해 주면은 하나로 저희가 기록을 해서 이렇게 유머 번역 워크플로라고 하나의 트레이스로 관리를 할 수도 있습니다. 이상으로 에이전트 STK에 대해서 가장 기본적인 에이전트부터 복잡한 멀티에트 기반의 여행 일정 에이전트까지 한번 만들어 보았습니다. 감사합니다. [...] 그 몇 달 전에 채치비를 만든 오픈 AI에서 에이전트를 효과적으로 만드는 …",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:10+09:00"
+    },
+    {
+      "title": "Introduction | OpenAI Agents Tutorial Ep. 1",
+      "url": "https://www.youtube.com/watch?v=qdcB4Y_h_Z0",
+      "note": "research tasks to another agent specialized in doing web research this teamwork between our agents or our large language models streamlines complex tasks and breaks them down into a much more manageable set of tasks because each agent can …",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:12+09:00"
+    },
+    {
+      "title": "Agents SDK from OpenAI! | Full Tutorial",
+      "url": "https://www.youtube.com/watch?v=35nxORG1mtg",
+      "note": "Twitter: LinkedIn: #aiagents #openai #ai #coding #artificialintellegence #programming 00:00 OpenAI Agents SDK 01:05 Agents SDK Code 02:38 Agent and Runner 06:56 Function Tools 12:13 Agents SDK Guardrails 18:29 Conversational Agents 21:02 T…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:13+09:00"
+    }
+  ],
+  "blog_ko": [
+    {
+      "title": "OpenAI Agents SDK - GitHub Pages",
+      "url": "https://openai.github.io/openai-agents-python/agents/",
+      "note": "# Agents - OpenAI Agents SDK - [x] - [x] Skip to content Image 1: logo OpenAI Agents SDK Agents English 日本語 한국어 简体中文 Initializing search openai-agents-python Image 2: logo OpenAI Agents SDK openai-agents-python Intro Quickstart Configurati…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:16+09:00"
+    },
+    {
+      "title": "소개 - OpenAI Agents SDK",
+      "url": "https://openai.github.io/openai-agents-python/ko/",
+      "note": "## 설치 `pip install openai-agents` ## Hello world 예제 `from agents import Agent, Runner agent = Agent(name=\"Assistant\", instructions=\"You are a helpful assistant\") result = Runner.run_sync(agent, \"Write a haiku about recursion in programming…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:16+09:00"
+    },
+    {
+      "title": "OpenAI Agents SDK Tutorial: Build Multi-Agent AI Systems in Python (2025) - DEV Community",
+      "url": "https://dev.to/akhileshpothuri/openai-agents-sdk-tutorial-build-multi-agent-ai-systems-in-python-2025-1pe5",
+      "note": "Start with a single agent. Give it tools. Only split when you hit a clear wall—like needing fundamentally different models or system prompts for subtasks. The email triage example above uses three agents because classification, summarizati…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:17+09:00"
+    },
+    {
+      "title": "Agents SDK | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "note": "| If you want to | Start here | Why | --- | Build a code-first agent app | Quickstart | This is the shortest path to a working SDK integration. | | Define one specialist cleanly | Agent definitions | Start here when you are still shaping t…",
+      "ok": true,
+      "status": "200",
+      "captured_at": "2026-05-18T20:08:17+09:00"
+    },
+    {
+      "title": "The next evolution of the Agents SDK - OpenAI",
+      "url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk/",
+      "note": ")2829 agent = SandboxAgent(30 name=\"Dataroom Analyst\",31 model=\"gpt-5.4\",32 instructions=\"Answer using only files in data/. Cite source filenames.\",33 default_manifest=Manifest(entries={\"data\": LocalDir(src=dataroom)}),34 )3536 result = aw…",
+      "ok": false,
+      "status": "HTTP Error 403: Forbidden",
+      "captured_at": "2026-05-18T20:08:17+09:00"
+    }
+  ]
+}

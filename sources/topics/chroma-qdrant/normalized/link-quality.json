@@ -1,0 +1,272 @@
+[
+  {
+    "url": "https://github.com/langchain-ai/langchain/actions/runs/25871955865",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langchain-ai/langchain/actions/runs/25871955865",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 695,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/qdrant/qdrant",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/qdrant/qdrant",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 879,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/qdrant/mcp-server-qdrant",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/qdrant/mcp-server-qdrant",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 925,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/aimclub/CoScientist/blob/main/docs/INSTALLATION.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/aimclub/CoScientist/blob/main/docs/INSTALLATION.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 868,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/philippgille/chromem-go",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/philippgille/chromem-go",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 884,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/PavanMudigonda/zero-to-ai",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/PavanMudigonda/zero-to-ai",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1051,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-chroma/SKILL.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/rag-chroma/SKILL.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 979,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://github.com/qdrant/examples/blob/master/rag-with-qdrant-deepseek/deepseek-qdrant.ipynb",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/qdrant/examples/blob/master/rag-with-qdrant-deepseek/deepseek-qdrant.ipynb",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 685,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/qdrant/migration/blob/main/README.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/qdrant/migration/blob/main/README.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 773,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DATABASES/VECTOR-DATABASES/VECTOR-DIMENSIONS.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/stevereiner/flexible-graphrag/blob/main/docs/DATABASES/VECTOR-DATABASES/VECTOR-DIMENSIONS.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 806,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://github.com/open-webui/open-webui/discussions/11597",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/open-webui/open-webui/discussions/11597",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 599,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://qdrant.tech/documentation/migrate-to-qdrant/from-chroma/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 723,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://zenvanriel.com/ai-engineer-blog/chroma-vs-qdrant-local-development/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://zenvanriel.com/ai-engineer-blog/chroma-vs-qdrant-local-development/",
+    "content_type": "text/html",
+    "elapsed_ms": 1649,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://www.youngju.dev/transcribe/culture/2026-03-23-ai-job-roles-complete-map-2025",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youngju.dev/transcribe/culture/2026-03-23-ai-job-roles-complete-map-2025",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 62,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://airbyte.com/data-engineering-resources/chroma-db-vs-qdrant",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://airbyte.com/data-engineering-resources/chroma-db-vs-qdrant",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 266,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://zilliz.com/comparison/qdrant-vs-chroma",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://zilliz.com/comparison/qdrant-vs-chroma",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 567,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://www.youngju.dev/split/culture/2026-03-23-ai-job-roles-complete-map-2025",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youngju.dev/split/culture/2026-03-23-ai-job-roles-complete-map-2025",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 55,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:26+09:00"
+  },
+  {
+    "url": "https://www.minzkn.com/vibecoding/pages/resources.html",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.minzkn.com/vibecoding/pages/resources.html",
+    "content_type": "text/html",
+    "elapsed_ms": 645,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://www.how-toai.com/blog",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.how-toai.com/blog",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1472,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=LRcZ9pbGnno",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=LRcZ9pbGnno",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1039,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Gw5rufgoAOM",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Gw5rufgoAOM",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 916,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://qdrant.tech/documentation/tutorials-build-essentials/qdrant-n8n/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://qdrant.tech/documentation/tutorials-build-essentials/qdrant-n8n/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 1195,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://www.trychroma.com/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.trychroma.com/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 724,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:27+09:00"
+  },
+  {
+    "url": "https://qdrant.tech/llms-full.txt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://qdrant.tech/llms-full.txt",
+    "content_type": "text/plain; charset=UTF-8",
+    "elapsed_ms": 1330,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://try.qdrant.tech/ai-agents-webinar",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://try.qdrant.tech/ai-agents-webinar",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 809,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLg3aCccT32scNyH86WH626dXvUMzK_YjL",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLg3aCccT32scNyH86WH626dXvUMzK_YjL",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 542,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  },
+  {
+    "url": "https://qdrant.tech/blog/datatalks-course/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://qdrant.tech/blog/datatalks-course/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 825,
+    "error": null,
+    "checked_at": "2026-05-18T19:54:28+09:00"
+  }
+]

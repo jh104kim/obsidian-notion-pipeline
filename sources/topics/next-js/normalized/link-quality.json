@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://github.com/linode/docs/blob/develop/docs/guides/development/next-js/getting-started-next-js/index.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/linode/docs/blob/develop/docs/guides/development/next-js/getting-started-next-js/index.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1037,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/nextjsargentina/next.js-docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nextjsargentina/next.js-docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 879,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/next.js/discussions/35643",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/next.js/discussions/35643",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 957,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/Fakher-Zaman/Next.js-Docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Fakher-Zaman/Next.js-Docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 669,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/next.js/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/next.js/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 901,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/primer/doctocat-nextjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/primer/doctocat-nextjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 877,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/PacktPublishing/Next.js-Quick-Start-Guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/PacktPublishing/Next.js-Quick-Start-Guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 766,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/zenstackhq/docs-tutorial-nextjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/zenstackhq/docs-tutorial-nextjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 826,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/ephraimduncan/how-to-nextjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/ephraimduncan/how-to-nextjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 865,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/dwyl/learn-nextjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/dwyl/learn-nextjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 851,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/nikolovlazar/egghead-beginners-guide-nextjs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/nikolovlazar/egghead-beginners-guide-nextjs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 577,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://github.com/vercel/next.js/blob/canary/docs/index.mdx",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/vercel/next.js/blob/canary/docs/index.mdx",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 690,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOoob89m1AAfoASOiSyYc0lOO7vudG4gP0G2ECinXvLzqPCF_ClYt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOoob89m1AAfoASOiSyYc0lOO7vudG4gP0G2ECinXvLzqPCF_ClYt",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 329,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOopmjswMTGNtFoYgRJWpcmjtnOLjocv0KFNsJhJLH6-XHE7X0ULP",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOopmjswMTGNtFoYgRJWpcmjtnOLjocv0KFNsJhJLH6-XHE7X0ULP",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 356,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOorj5ZEVeP8Ozq7RJPbVmK1c1xoDLAth8Rq6nXOLKxTGEyRidI2a",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/nextjs15-%EC%8B%A4%EC%A0%84-youtube-%ED%81%B4%EB%A1%A0%EA%B0%9C%EB%B0%9C?cid=336856&srsltid=AfmBOorj5ZEVeP8Ozq7RJPbVmK1c1xoDLAth8Rq6nXOLKxTGEyRidI2a",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 482,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/nextjs/comments/1j00hdu/where_can_i_get_best_nextjs_free_tutorial_videos/?tl=ko",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/nextjs/comments/1j00hdu/where_can_i_get_best_nextjs_free_tutorial_videos/?tl=ko",
+    "content_type": "text/html",
+    "elapsed_ms": 38,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:31+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=psxwzOrH8uQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=psxwzOrH8uQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1089,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=5mS_lL3KYlo",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=5mS_lL3KYlo",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1010,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=NJhUr3ht3jg",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=NJhUr3ht3jg",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 974,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=iWv3jwQPEJY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=iWv3jwQPEJY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1233,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLpPqplz6dKxWBD36B5FKdYOiaOBYJBUt2",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLpPqplz6dKxWBD36B5FKdYOiaOBYJBUt2",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 388,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://github.com/PacktPublishing/Official-Next-Js-Tutorial-Code-Along---React-Web-Development",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/PacktPublishing/Official-Next-Js-Tutorial-Code-Along---React-Web-Development",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 867,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:32+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=k7o9R6eaSes",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=k7o9R6eaSes",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1173,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:33+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ZVnjOPwW4ZA",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ZVnjOPwW4ZA",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1034,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:33+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Dv80LyJU2vY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=Dv80LyJU2vY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1051,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:33+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=6jQdZcYY8OY",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=6jQdZcYY8OY",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 864,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:33+09:00"
+  },
+  {
+    "url": "https://www.delasign.com/blog/building-static-sites-with-next-js-a-hands-on-tutorial",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.delasign.com/blog/building-static-sites-with-next-js-a-hands-on-tutorial/",
+    "content_type": "text/html",
+    "elapsed_ms": 1050,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:33+09:00"
+  },
+  {
+    "url": "https://nextjs.org/learn",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://nextjs.org/learn",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1519,
+    "error": null,
+    "checked_at": "2026-05-18T19:49:34+09:00"
+  }
+]

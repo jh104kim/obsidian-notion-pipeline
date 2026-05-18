@@ -1,0 +1,272 @@
+[
+  {
+    "url": "https://github.com/langgenius/dify/discussions/22033",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/langgenius/dify/discussions/22033",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 554,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:52+09:00"
+  },
+  {
+    "url": "https://github.com/n8n-io/n8n-docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/n8n-io/n8n-docs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 884,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/n8n-io/n8n",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/n8n-io/n8n",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 759,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:52+09:00"
+  },
+  {
+    "url": "https://github.com/kossakovsky/n8n-install",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/kossakovsky/n8n-install",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 833,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/kossakovsky/n8n-install/blob/main/CLAUDE.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/kossakovsky/n8n-install/blob/main/CLAUDE.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 868,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/av/harbor/wiki/2.3.3-Satellite:-Dify",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/av/harbor/wiki/2.3.3-Satellite:-Dify",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 570,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:52+09:00"
+  },
+  {
+    "url": "https://github.com/infranodus/n8n-infranodus-workflow-templates",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/infranodus/n8n-infranodus-workflow-templates",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1131,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/topics/n8n",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/topics/n8n",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 973,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter5/Chapter5-Building-Agents-with-Low-Code-Platforms.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter5/Chapter5-Building-Agents-with-Low-Code-Platforms.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1162,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/n8n-io",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/n8n-io",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 938,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://github.com/Shakeelkhuhro/n8n-Guide",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Shakeelkhuhro/n8n-Guide",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 606,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.inflearn.com/course/%EC%9B%90%ED%81%B4%EB%A6%AD%EC%9C%BC%EB%A1%9C-ai%EA%B0%80-%EC%83%9D%EC%84%B1%ED%95%B4%EC%A3%BC%EB%8A%94-yout?cid=339209&srsltid=AfmBOooBeLgqO90F8my-V_DYRBjlCWu93Ha1ykiAqj87k3oznSaZqjQ2",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.inflearn.com/course/%EC%9B%90%ED%81%B4%EB%A6%AD%EC%9C%BC%EB%A1%9C-ai%EA%B0%80-%EC%83%9D%EC%84%B1%ED%95%B4%EC%A3%BC%EB%8A%94-yout?cid=339209&srsltid=AfmBOooBeLgqO90F8my-V_DYRBjlCWu93Ha1ykiAqj87k3oznSaZqjQ2",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 386,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://medium.com/generative-ai-revolution-ai-native-transformation/dify-vs-n8n-which-platform-should-power-your-ai-automation-stack-in-2025-e6d971f313a5",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/generative-ai-revolution-ai-native-transformation/dify-vs-n8n-which-platform-should-power-your-ai-automation-stack-in-2025-e6d971f313a5",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 39,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.lowcode.agency/blog/n8n-vs-dify",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.lowcode.agency/blog/n8n-vs-dify",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 257,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.cyprien.io/posts/n8n-vs-dify/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.cyprien.io/posts/n8n-vs-dify/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 329,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.xda-developers.com/n8n-dify-ollama-best-self-hosted-ai-automation-stack/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.xda-developers.com/n8n-dify-ollama-best-self-hosted-ai-automation-stack/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 1194,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:54+09:00"
+  },
+  {
+    "url": "https://workflows.so/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://workflows.so/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1548,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:54+09:00"
+  },
+  {
+    "url": "https://n8n.io/integrations/diffy/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://n8n.io/integrations/diffy/",
+    "content_type": "text/html;charset=utf-8",
+    "elapsed_ms": 2727,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:55+09:00"
+  },
+  {
+    "url": "https://go.lightnode.com/tech/n8n-dify-coze",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://go.lightnode.com/tech/n8n-dify-coze",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 214,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/c/n8n-io",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/c/n8n-io",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 692,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://docs.n8n.io/video-courses/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://docs.n8n.io/video-courses/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 208,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://n8n.io/workflows/5171-learn-api-fundamentals-with-an-interactive-hands-on-tutorial-workflow/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://n8n.io/workflows/5171-learn-api-fundamentals-with-an-interactive-hands-on-tutorial-workflow/",
+    "content_type": "text/html;charset=utf-8",
+    "elapsed_ms": 597,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PLlET0GsrLUL5HKJk1rb7t32sAs_iAlpZe",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PLlET0GsrLUL5HKJk1rb7t32sAs_iAlpZe",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 436,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:53+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=jCWPqTDgplk",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=jCWPqTDgplk",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1240,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:54+09:00"
+  },
+  {
+    "url": "https://n8n.io/workflows/8527-learn-n8n-basics-in-3-easy-steps/",
+    "ok": false,
+    "status": 500,
+    "final_url": "https://n8n.io/workflows/8527-learn-n8n-basics-in-3-easy-steps/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 3308,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:56+09:00"
+  },
+  {
+    "url": "https://community.n8n.io/t/how-i-built-a-youtube-automation-that-creates-viral-long-form-videos-with-ai/105676?tl=en",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://community.n8n.io/t/how-i-built-a-youtube-automation-that-creates-viral-long-form-videos-with-ai/105676?tl=en",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 900,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:54+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2GZ2SNXWK-c",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=2GZ2SNXWK-c",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1181,
+    "error": null,
+    "checked_at": "2026-05-18T19:46:54+09:00"
+  }
+]

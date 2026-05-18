@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://github.com/google/adk-python",
+    "owner": "google",
+    "repo": "adk-python",
+    "exists": true,
+    "head_sha": "12844939f1a89b2a06c592a52bbd3c293860e808",
+    "api_checked": true,
+    "stars": 19687,
+    "forks": 3405,
+    "open_issues": 837,
+    "default_branch": "main",
+    "pushed_at": "2026-05-18T09:36:37Z",
+    "archived": false,
+    "latest_release": "v1.33.0",
+    "license_name": "Apache-2.0",
+    "activity_status": "active",
+    "maintenance_note": "GitHub API 메타데이터 확인 완료",
+    "checked_at": "2026-05-18T19:40:45+09:00",
+    "error": null
+  },
+  {
+    "url": "https://github.com/google/adk-web",
+    "owner": "google",
+    "repo": "adk-web",
+    "exists": true,
+    "head_sha": "f29b900227aaa16f622c24ee18c66bfacc7c6fd0",
+    "api_checked": true,
+    "stars": 950,
+    "forks": 224,
+    "open_issues": 130,
+    "default_branch": "main",
+    "pushed_at": "2026-05-13T20:34:47Z",
+    "archived": false,
+    "latest_release": null,
+    "license_name": "Apache-2.0",
+    "activity_status": "active",
+    "maintenance_note": "GitHub API 메타데이터 확인 완료",
+    "checked_at": "2026-05-18T19:40:48+09:00",
+    "error": null
+  }
+]
