@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://github.com/pobsiz/obsidian-diary",
+    "owner": "pobsiz",
+    "repo": "obsidian-diary",
+    "exists": true,
+    "head_sha": "75de9acc6ea4514f048bab7dbf3f5ca4da16bc4e",
+    "api_checked": true,
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "default_branch": "main",
+    "pushed_at": "2026-05-06T04:37:00Z",
+    "archived": false,
+    "latest_release": "1.0.7",
+    "license_name": "0BSD",
+    "activity_status": "active",
+    "maintenance_note": "GitHub API 메타데이터 확인 완료",
+    "checked_at": "2026-05-18T13:06:36+09:00",
+    "error": null
+  },
+  {
+    "url": "https://github.com/uhub/awesome-chatgpt",
+    "owner": "uhub",
+    "repo": "awesome-chatgpt",
+    "exists": true,
+    "head_sha": "6d33062dffd9bf5c393a673a5c1a6c34501e120e",
+    "api_checked": true,
+    "stars": 782,
+    "forks": 80,
+    "open_issues": 8,
+    "default_branch": "main",
+    "pushed_at": "2026-05-17T01:06:21Z",
+    "archived": false,
+    "latest_release": null,
+    "license_name": null,
+    "activity_status": "active",
+    "maintenance_note": "GitHub API 메타데이터 확인 완료",
+    "checked_at": "2026-05-18T13:06:39+09:00",
+    "error": null
+  }
+]

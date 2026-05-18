@@ -1,4 +1,4 @@
 # Validation
 
-- Sources collected: 18
+- Sources collected: 24
 - Review status: needs-review

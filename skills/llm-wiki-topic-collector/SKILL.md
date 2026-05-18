@@ -27,6 +27,7 @@ Use this skill when the user asks to collect data for a topic, especially:
 10. Generate the HTML report and Notion upload Markdown.
 11. If Notion MCP is available, upload a page titled `토픽[주제]`.
 12. Ensure the report follows `docs/report-writing-rules.md`.
+13. For operational runs, prefer `python pipeline/cli.py run "[topic]" --resume`.
 
 ## Guardrails
 
@@ -37,3 +38,4 @@ Use this skill when the user asks to collect data for a topic, especially:
 - Never commit API keys; read them from environment variables or ignored `.env`.
 - Search real YouTube links before adding videos; never invent links.
 - Prefer Korean YouTube videos, then English official/conference/hands-on videos.
+- Use light verification by default and deep verification only when quality metadata is needed.

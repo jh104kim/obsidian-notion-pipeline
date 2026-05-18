@@ -98,16 +98,25 @@ python pipeline/cli.py collect "[topic]"
 python pipeline/cli.py build-vault topic-slug
 python pipeline/cli.py validate topic-slug
 python pipeline/cli.py report topic-slug
+python pipeline/cli.py verify-light topic-slug
+python pipeline/cli.py verify-deep topic-slug
+python pipeline/cli.py hyperframe-report topic-slug
+python pipeline/cli.py publish-hyperframe topic-slug
+python pipeline/cli.py notion-package topic-slug
+python pipeline/cli.py notion-upload topic-slug --include-hyperframe-embed
+python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion
 ```
 
-Use `run-llm-wiki.cmd` on Windows. Read `TAVILY_API_KEY` from the environment or ignored `.env`; never commit API keys. If `LLM_WIKI_EXTERNAL_VAULT_ROOT` is set, sync the generated topic vault there as well.
+Use `run-llm-wiki.cmd` on Windows. Read API keys from the environment or ignored `.env`; never commit API keys. If `LLM_WIKI_EXTERNAL_VAULT_ROOT` is set, sync the generated topic vault there as well.
 
 Current local defaults:
 
 - External vault: `F:\ai-obsidian\지식창고`
 - Harness/report workspace: `F:\ai-app-dev\01-harness`
 
-After `collect`, upload `runs/{date}-{topic-slug}/notion-upload.md` to Notion using the parent configured in `F:\ai-app-dev\01-harness\config\notion-destination.json`. The Notion page title must be `토픽[주제]`.
+After `collect`, create `runs/{date}-{topic-slug}/notion-package.json`, then upload with `python pipeline/cli.py notion-upload topic-slug` when `NOTION_TOKEN` is configured. Use the parent configured in `F:\ai-app-dev\01-harness\config\notion-destination.json` unless `NOTION_PARENT_PAGE_ID` overrides it. The Notion page title must be `토픽[주제]`.
+
+Before Notion upload, convert `runs/{date}-{topic-slug}/notion-upload.md` into a Hyperframe-style dynamic HTML report under `F:\ai-app-dev\01-harness`. If `LLM_WIKI_REPORT_PUBLIC_BASE_URL` is configured, run `publish-hyperframe` before `notion-package` and include the resulting HTTPS URL as a Notion embed block. The Notion package must preserve the static HTML report path, the Hyperframe HTML report path, and the Hyperframe public URL when available.
 
 ## Report Writing Contract
 
@@ -126,3 +135,18 @@ All topic reports must:
 - End with execution priorities.
 
 The required section structure is defined in `docs/report-writing-rules.md`. Use the same report body for the Obsidian report note, HTML report, and Notion upload Markdown.
+
+## Operational Rules
+
+- Use `run --resume` for operational collection so successful steps are checkpointed in `.state.json`.
+- Keep verification split into light and deep stages.
+- Light verification should use async URL checks with bounded concurrency.
+- Deep verification should use token-free GitHub `git ls-remote` and YouTube oEmbed first, then enrich with `GITHUB_TOKEN` and `YOUTUBE_API_KEY`/`YOUTUBE_ACCESS_TOKEN` when configured.
+- Store retryable Notion upload artifacts in `notion-package.json` and `notion-payload.json`.
+- Direct Notion upload is standardized as `python pipeline/cli.py notion-upload topic-slug` and writes `notion-upload-result.json`.
+- Hyperframe report generation is standardized as `python pipeline/cli.py hyperframe-report topic-slug` and runs before `notion-package`.
+- Hyperframe public staging is standardized as `python pipeline/cli.py publish-hyperframe topic-slug`; Notion embed insertion requires an HTTPS `LLM_WIKI_REPORT_PUBLIC_BASE_URL`.
+- Topic reports should consume `sources.json` notes and quality outputs directly so topic-specific implementation guidance is stronger than the base template.
+- Treat Pydantic models in `pipeline/models/` as the data contract between stages.
+- Subagents may review and enrich files, but the Python CLI remains the deterministic controller.
+- Project-level Codex subagent roles live in `.codex/agents/`.

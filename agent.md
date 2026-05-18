@@ -39,6 +39,7 @@ Primary trip context:
 - For the LLM wiki refactor, treat source data as canonical input and generated vault notes as reproducible output.
 - Keep manually curated notes separate from generated notes once the `vault/` structure is introduced.
 - Use `python pipeline/cli.py collect "[topic]"` or `run-llm-wiki.cmd collect "[topic]"` for the MVP collection pipeline.
+- Prefer `python pipeline/cli.py run "[topic]" --resume` for operational runs.
 - Keep API keys in environment variables or ignored `.env` files only.
 - Sync generated topic vaults to `F:\ai-obsidian\지식창고` when `LLM_WIKI_EXTERNAL_VAULT_ROOT` is configured.
 - After collection, generate an HTML report in `F:\ai-app-dev\01-harness` and upload the Notion Markdown as `토픽[주제]` when Notion MCP is available.
@@ -79,6 +80,7 @@ Use these skill files as the project vocabulary for future work:
 - [`docs/collection-policy.md`](./docs/collection-policy.md)
 - [`docs/quality-standard.md`](./docs/quality-standard.md)
 - [`docs/report-writing-rules.md`](./docs/report-writing-rules.md)
+- [`docs/operations-roadmap.md`](./docs/operations-roadmap.md)
 - [`pipeline/README.md`](./pipeline/README.md)
 
 ## Notes

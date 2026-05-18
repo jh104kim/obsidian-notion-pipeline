@@ -29,9 +29,11 @@ the agent should run the LLM wiki collection workflow for that topic.
 6. Add supporting learning links, including relevant YouTube videos or official webinars when available.
 7. Normalize source records into `sources/topics/{topic-slug}/normalized/`.
 8. Generate an Obsidian wiki under `vault/topics/{topic-slug}/`.
-9. Generate an HTML report under `LLM_WIKI_HARNESS_ROOT`.
-10. Write validation, collection, and Notion upload reports.
-11. Upload a Notion page titled `토픽[주제]` under the configured parent when Notion MCP is available.
+9. Generate a static HTML report under `LLM_WIKI_HARNESS_ROOT`.
+10. Convert `runs/{date}-{topic-slug}/notion-upload.md` into a Hyperframe-style dynamic HTML report under `LLM_WIKI_HARNESS_ROOT`.
+11. Stage the Hyperframe HTML for public hosting with `publish-hyperframe` when Notion embed is requested.
+12. Write validation, collection, and Notion package reports.
+13. Upload a Notion page titled `토픽[주제]` under the configured parent when `NOTION_TOKEN` is available and upload is requested.
 
 The generated report must follow `docs/report-writing-rules.md`.
 
@@ -41,6 +43,9 @@ The trigger maps to:
 
 ```bash
 python pipeline/cli.py collect "[topic]"
+python pipeline/cli.py run "[topic]" --resume
+python pipeline/cli.py hyperframe-report topic-slug
+python pipeline/cli.py publish-hyperframe topic-slug
 ```
 
 On Windows:
@@ -53,6 +58,20 @@ For example:
 
 ```cmd
 run-llm-wiki.cmd collect "Claude Code agent teams와 subagents 운영 방식"
+```
+
+Operational runs should prefer:
+
+```bash
+python pipeline/cli.py run "[topic]" --resume
+```
+
+Use `--deep-verify` when GitHub and YouTube quality metadata is needed.
+
+Use `--upload-notion` when the generated report should be published directly to Notion:
+
+```bash
+python pipeline/cli.py run "[topic]" --resume --deep-verify --publish-hyperframe --include-hyperframe-embed --upload-notion
 ```
 
 ## Topic Vault Path
@@ -93,10 +112,35 @@ After topic vault generation, the pipeline writes:
 
 ```text
 F:\ai-app-dev\01-harness\Topic_{topic-slug}_{yyyymmdd}.html
+F:\ai-app-dev\01-harness\Hyperframe_{topic-slug}_{yyyymmdd}.html
 runs/{date}-{topic-slug}/notion-upload.md
+runs/{date}-{topic-slug}/notion-package.json
+runs/{date}-{topic-slug}/notion-payload.json
+runs/{date}-{topic-slug}/hyperframe-publish.json
 ```
 
-When Notion MCP is available, create a page under the parent configured in:
+To make the Hyperframe report embeddable in Notion, configure:
+
+```text
+LLM_WIKI_REPORT_PUBLIC_DIR=F:\ai-app-dev\01-harness\public\reports
+LLM_WIKI_REPORT_PUBLIC_BASE_URL=https://your-domain.example/reports
+```
+
+`publish-hyperframe` copies the generated HTML into `LLM_WIKI_REPORT_PUBLIC_DIR` and records the public URL. The URL must be HTTPS for Notion embed insertion. If the URL is not configured, the pipeline preserves the local HTML path but does not insert an embed block.
+
+When `NOTION_TOKEN` is available, publish with:
+
+```bash
+python pipeline/cli.py notion-upload topic-slug --include-hyperframe-embed
+```
+
+The upload result is written to:
+
+```text
+runs/{date}-{topic-slug}/notion-upload-result.json
+```
+
+The upload target uses the parent configured in:
 
 ```text
 F:\ai-app-dev\01-harness\config\notion-destination.json

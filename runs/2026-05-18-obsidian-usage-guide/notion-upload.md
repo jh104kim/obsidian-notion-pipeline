@@ -245,8 +245,8 @@ flowchart TD
 | 구분 | 제목 | 링크 | 추천 이유 |
 | --- | --- | --- | --- |
 | 한국어 입문 | 15분만에 훑어보는 옵시디언 사용법 - YouTube | [링크](https://www.youtube.com/watch?v=ZuEu8SDqHOE) | 검색으로 확인한 실제 링크. 업로드 날짜 미확인 자료는 검토 필요 |
-| 한국어 실습 | 옵시디언 쌩 기초는 탄탄하게, 이 한 영상으로 완벽하게 익히세요. | [링크](https://www.youtube.com/watch?v=KA1xjWQsex8) | 검색으로 확인한 실제 링크. 업로드 날짜 미확인 자료는 검토 필요 |
-| 영어 공식 | Obsidian Webinar - YouTube | [링크](https://www.youtube.com/watch?v=nntruv4ulbI) | 검색으로 확인한 실제 링크. 업로드 날짜 미확인 자료는 검토 필요 |
+| 한국어 실습 | 옵시디언 쌩 기초는 탄탄하게, 이 한 영상으로 완벽하게 익히 ... | [링크](https://www.youtube.com/watch?v=KA1xjWQsex8) | 검색으로 확인한 실제 링크. 업로드 날짜 미확인 자료는 검토 필요 |
+| 영어 공식 | 수집 부족 | - | 추가 검색 필요. 링크를 임의 생성하지 않음 |
 | 실무 사례 | 수집 부족 | - | 추가 검색 필요. 링크를 임의 생성하지 않음 |
 | 고급 학습 | 수집 부족 | - | 추가 검색 필요. 링크를 임의 생성하지 않음 |
 
@@ -260,17 +260,15 @@ flowchart TD
 | --- | --- | --- |
 | Home - Obsidian Help | [링크](https://obsidian.md/help/Home) | 공식/1차 자료로 우선 검토 |
 | 홈 - Obsidian 도움말 | [링크](https://obsidian.md/ko/help/%ED%99%88) | 공식/1차 자료로 우선 검토 |
-| Introduction to Bases - Obsidian Help | [링크](https://obsidian.md/help/bases) | 공식/1차 자료로 우선 검토 |
 | Obsidian - Sharpen your thinking | [링크](https://obsidian.md/) | 공식/1차 자료로 우선 검토 |
-| HTML 콘텐츠 - Obsidian 도움말 | [링크](https://obsidian.md/ko/help/html) | 공식/1차 자료로 우선 검토 |
-| 스타일 가이드 - Obsidian 도움말 | [링크](https://obsidian.md/ko/help/style-guide) | 공식/1차 자료로 우선 검토 |
+| Introduction to Bases - Obsidian Help | [링크](https://obsidian.md/help/bases) | 공식/1차 자료로 우선 검토 |
 
 ### 11.2 GitHub 예제
 
 | 저장소 | 링크 | 활용 목적 |
 | --- | --- | --- |
 | GitHub - POBSIZ/obsidian-diary: Obsidian Diary · GitHub | [링크](https://github.com/pobsiz/obsidian-diary) | 예제/템플릿 후보. 최근 유지보수 여부는 GitHub에서 확인 필요 |
-| GitHub - teddylee777/obsidian-templater: Obsidian Templater templates to make my life easier · GitHub | [링크](https://github.com/teddylee777/obsidian-templater) | 예제/템플릿 후보. 최근 유지보수 여부는 GitHub에서 확인 필요 |
+| A curated list of awesome ChatGPT related projects. · GitHub | [링크](https://github.com/uhub/awesome-chatgpt) | 예제/템플릿 후보. 최근 유지보수 여부는 GitHub에서 확인 필요 |
 
 > GitHub 예제는 가능하면 최근 commit, release, issue 응답 여부를 확인해야 합니다. 현재 자동 보고서는 검색 결과 기반이므로 유지보수 상태는 `assumption: 추가 검토 필요`입니다.
 
@@ -279,9 +277,13 @@ flowchart TD
 | 제목 | 링크 | 요약 |
 | --- | --- | --- |
 | 옵시디언 클래스 Chapter 2 - 데이터웨이브 | [링크](https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+2) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| Obsidian과 ZettelKasten으로 만드는 스마트 노트 - Andrea의 지식 정원 | [링크](https://publish.obsidian.md/andrea9292/2+Area/%EC%83%9D%EC%82%B0%EC%84%B1+%EB%8F%84%EA%B5%AC/Obsidian%EA%B3%BC+ZettelKasten%EC%9C%BC%EB%A1%9C+%EB%A7%8C%EB%93%9C%EB%8A%94+%EC%8A%A4%EB%A7%88%ED%8A%B8+%EB%85%B8%ED%8A%B8) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| 옵시디언 클래스 Chapter 1 - 데이터웨이브 | [링크](https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+1) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| Obsidian - Andrea의 지식 정원 | [링크](https://publish.obsidian.md/andrea9292/obsidian) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
 | Claude Code 실전 가이드 - 데이터웨이브 | [링크](https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
-| LLM Wiki | [링크](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
-| Explore our Webinar's | [링크](https://www.obsidianagency.com/webinar) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| 옵시디언(Obsidian) 사용법: 그래프 뷰·명령어·플러그인까지 한 번에 정리 I 이랜서 블로그 | [링크](https://www.elancer.co.kr/blog/detail/1049) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| 혁명적인 메모 애플리케이션, 옵시디언 설치부터 사용법까지 | [링크](https://spartacodingclub.kr/blog/obsidian) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
+| 혁명적 메모 애플리케이션, 옵시디언 설치와 사용법 정리 - 브런치 | [링크](https://brunch.co.kr/@sparta/65) | 커뮤니티 자료. 구버전 기준 가능성 있음 |
 
 ### 11.4 논문 / 백서 / 표준 문서
 

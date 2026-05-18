@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://obsidian.md/help/Home",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/help/Home",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 644,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://obsidian.md/ko/help/%ED%99%88",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/ko/help/%ED%99%88",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 265,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:48+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+2",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+2",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 647,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/andrea9292/2+Area/%EC%83%9D%EC%82%B0%EC%84%B1+%EB%8F%84%EA%B5%AC/Obsidian%EA%B3%BC+ZettelKasten%EC%9C%BC%EB%A1%9C+%EB%A7%8C%EB%93%9C%EB%8A%94+%EC%8A%A4%EB%A7%88%ED%8A%B8+%EB%85%B8%ED%8A%B8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/andrea9292/2+Area/%EC%83%9D%EC%82%B0%EC%84%B1+%EB%8F%84%EA%B5%AC/Obsidian%EA%B3%BC+ZettelKasten%EC%9C%BC%EB%A1%9C+%EB%A7%8C%EB%93%9C%EB%8A%94+%EC%8A%A4%EB%A7%88%ED%8A%B8+%EB%85%B8%ED%8A%B8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 609,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+1",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+1",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 610,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://obsidian.md/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 143,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:48+09:00"
+  },
+  {
+    "url": "https://obsidian.md/help/bases",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/help/bases",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 516,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://github.com/pobsiz/obsidian-diary",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/pobsiz/obsidian-diary",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 838,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/andrea9292/obsidian",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/andrea9292/obsidian",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 160,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 158,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.elancer.co.kr/blog/detail/1049",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.elancer.co.kr/blog/detail/1049",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 435,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://spartacodingclub.kr/blog/obsidian",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://spartaclub.kr/blog/obsidian",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 97,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ZuEu8SDqHOE",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=ZuEu8SDqHOE",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 771,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://brunch.co.kr/@sparta/65",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://brunch.co.kr/@sparta/65",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 216,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://blog.naver.com/PostView.naver?blogId=ivf486&logNo=224279881888",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://blog.naver.com/PostView.naver?blogId=ivf486&logNo=224279881888",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 125,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=oP1PhOrX5Ns",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=oP1PhOrX5Ns",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 741,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KA1xjWQsex8",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=KA1xjWQsex8",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 910,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  },
+  {
+    "url": "https://karuru1007.tistory.com/entry/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8-%EC%84%A4%EC%B9%98-%ED%9B%84-%EB%B0%98%EB%93%9C%EC%8B%9C-%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%B4%88%EA%B8%B0-%EC%85%8B%ED%8C%85-%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://karuru1007.tistory.com/entry/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8-%EC%84%A4%EC%B9%98-%ED%9B%84-%EB%B0%98%EB%93%9C%EC%8B%9C-%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%B4%88%EA%B8%B0-%EC%85%8B%ED%8C%85-%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "content_type": "text/html;charset=UTF-8",
+    "elapsed_ms": 142,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/playlist?list=PL-KPFbwFiAWA3bR3QSK3w6r_XM0KRzEFl",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/playlist?list=PL-KPFbwFiAWA3bR3QSK3w6r_XM0KRzEFl",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 535,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  },
+  {
+    "url": "https://zerotay-blog.vercel.app/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://zerotay-blog.vercel.app/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 51,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:49+09:00"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DLzC77hyab2/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.instagram.com/reel/DLzC77hyab2/",
+    "content_type": "text/html; charset=\"utf-8\"",
+    "elapsed_ms": 642,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  },
+  {
+    "url": "https://www.justsimple.tools/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.justsimple.tools/",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1229,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  },
+  {
+    "url": "https://github.com/uhub/awesome-chatgpt",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/uhub/awesome-chatgpt",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 887,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  },
+  {
+    "url": "https://www.tiktok.com/@adamstewartmarketing/video/7619656406903393556",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.tiktok.com/@adamstewartmarketing/video/7619656406903393556",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 699,
+    "error": null,
+    "checked_at": "2026-05-18T11:54:50+09:00"
+  }
+]

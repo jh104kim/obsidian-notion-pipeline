@@ -14,6 +14,7 @@ This folder defines the target product, domain model, scenarios, and refactor pl
 - `collection-policy.md`: source collection and provenance rules
 - `quality-standard.md`: output quality and validation rules
 - `report-writing-rules.md`: required Korean professional learning report structure and source rules
+- `operations-roadmap.md`: operational pipeline plan for verification, resume, Notion packaging, and subagents
 - `../pipeline/README.md`: implemented CLI usage and environment variables
 
 ## Current Position

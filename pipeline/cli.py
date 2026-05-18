@@ -17,6 +17,23 @@ import urllib.request
 from urllib.parse import urlparse
 from pathlib import Path
 
+PACKAGE_ROOT = Path(__file__).resolve().parents[1]
+if str(PACKAGE_ROOT) not in sys.path:
+    sys.path.insert(0, str(PACKAGE_ROOT))
+
+from pipeline.generators.notion_builder import build_notion_package
+from pipeline.generators.hyperframe_report import build_hyperframe_report
+from pipeline.generators.report_context import topic_specific_context
+from pipeline.io_utils import write_json
+from pipeline.models.quality import SourceQualityReport
+from pipeline.models.source import SourceRecord
+from pipeline.publishers.hyperframe_public import publish_hyperframe_report
+from pipeline.publishers.notion_api import update_markdown_page, upload_markdown_page
+from pipeline.state import load_state, mark_step
+from pipeline.verifiers.github_verifier import verify_github_repos
+from pipeline.verifiers.light_link_verifier import verify_urls
+from pipeline.verifiers.youtube_verifier import verify_youtube_urls
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OFFICIAL_DOMAINS = [
@@ -256,6 +273,80 @@ def source_links_markdown(sources: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def sources_path(slug: str) -> Path:
+    return ROOT / "sources" / "topics" / slug / "normalized" / "sources.json"
+
+
+def load_sources(slug: str) -> list[dict]:
+    path = sources_path(slug)
+    if not path.exists():
+        raise FileNotFoundError(f"Missing {path}")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    records = [SourceRecord.model_validate(item) for item in data]
+    return [record.model_dump(mode="json") for record in records]
+
+
+def manifest_topic(slug: str) -> str:
+    path = ROOT / "sources" / "topics" / slug / "manifest.yaml"
+    if not path.exists():
+        return slug
+    text = path.read_text(encoding="utf-8")
+    match = re.search(r'^topic:\s+"?(.*?)"?\s*$', text, flags=re.MULTILINE)
+    return match.group(1) if match else slug
+
+
+def latest_report_path(slug: str) -> Path | None:
+    pattern = f"Topic_{slug}_*.html"
+    matches = sorted(harness_root().glob(pattern), key=lambda p: p.stat().st_mtime, reverse=True)
+    return matches[0] if matches else None
+
+
+def latest_hyperframe_report_path(slug: str) -> Path | None:
+    pattern = f"Hyperframe_{slug}_*.html"
+    matches = sorted(harness_root().glob(pattern), key=lambda p: p.stat().st_mtime, reverse=True)
+    return matches[0] if matches else None
+
+
+def hyperframe_public_url(run_dir: Path) -> str | None:
+    path = run_dir / "hyperframe-publish.json"
+    if not path.exists():
+        return None
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return None
+    value = data.get("public_url")
+    return value if isinstance(value, str) and value.startswith("https://") else None
+
+
+def write_quality_markdown(run_dir: Path, slug: str, report: SourceQualityReport) -> None:
+    lines = [
+        "# Source Quality",
+        "",
+        f"- Slug: `{slug}`",
+        f"- Mode: `{report.mode}`",
+        f"- Checked at: `{report.checked_at.isoformat()}`",
+        "",
+        "## Link Quality",
+        "",
+        "| URL | OK | Status | Note |",
+        "| --- | --- | --- | --- |",
+    ]
+    for item in report.links:
+        lines.append(f"| {item.url} | {item.ok} | {item.status or ''} | {item.error or item.content_type or ''} |")
+    if report.github:
+        lines.extend(["", "## GitHub Quality", "", "| Repo | Exists | API | Activity | Stars | Pushed | Note |", "| --- | --- | --- | --- | --- | --- | --- |"])
+        for item in report.github:
+            pushed = item.pushed_at.date().isoformat() if item.pushed_at else ""
+            lines.append(f"| {item.url} | {item.exists} | {item.api_checked} | {item.activity_status} | {item.stars if item.stars is not None else ''} | {pushed} | {item.maintenance_note or item.error or ''} |")
+    if report.youtube:
+        lines.extend(["", "## YouTube Quality", "", "| Video | Exists | API | Published | Views | Title | Note |", "| --- | --- | --- | --- | --- | --- | --- |"])
+        for item in report.youtube:
+            published = item.published_at.date().isoformat() if item.published_at else ""
+            lines.append(f"| {item.url} | {item.exists} | {item.api_checked} | {published} | {item.view_count if item.view_count is not None else ''} | {item.title or ''} | {item.note or item.error or ''} |")
+    write_text(run_dir / "source-quality.md", "\n".join(lines))
+
+
 def is_youtube(url: str) -> bool:
     host = urlparse(url).netloc.lower()
     return "youtube.com" in host or "youtu.be" in host
@@ -291,13 +382,14 @@ def professional_report_markdown(topic: str, slug: str, sources: list[dict], vau
     github = source_rows(sources, lambda s: is_github(s.get("url", "")))
     blogs = [s for s in community if not is_youtube(s.get("url", "")) and not is_github(s.get("url", ""))]
     report_ref = str(report_path) if report_path else "report path pending"
+    context = topic_specific_context(topic, slug, sources, run_dir)
 
     executive = md_table(
         ["항목", "내용"],
         [
-            ["한 줄 결론", f"{topic}은 공식 문서로 기본 개념을 잡고, 작은 실습과 업무 자동화 사례로 확장하는 방식이 가장 안전합니다."],
-            ["중요성", "개인 지식 관리, 팀 문서화, 자동화 보고서 생성의 기반 역량입니다."],
-            ["실무 적용성", "높음. 문서 RAG, 업무 지식창고, 보고서 자동 생성, 품질 점검에 바로 연결됩니다."],
+            ["한 줄 결론", context["one_liner"]],
+            ["중요성", f"수집 소스 {len(sources)}개 중 공식/1차 자료 {context['official_count']}개를 기준으로 판단할 수 있어, 단순 북마크보다 재사용 가능한 지식 자산에 가깝습니다."],
+            ["실무 적용성", context["recommended"]],
             ["난이도", "초급 / 중급 / 고급"],
             ["선행 지식", "Markdown, 파일/폴더 구조, 링크 기반 문서화, 기본 검색 습관"],
             ["추천 학습 방향", "공식 문서 확인 -> 핵심 기능 실습 -> 자동화 적용 -> 운영 기준 정립"],
@@ -305,20 +397,23 @@ def professional_report_markdown(topic: str, slug: str, sources: list[dict], vau
     )
     concept_table = md_table(
         ["개념", "설명", "실무적 의미"],
-        [
-            ["Vault", "Obsidian 지식 저장소", "주제별 자료를 독립적으로 관리하는 단위"],
-            ["Markdown", "텍스트 기반 문서 형식", "자동 생성, Git 관리, LLM 입력에 적합"],
-            ["Backlink", "문서 간 역방향 연결", "지식 관계를 추적하고 탐색성을 높임"],
-            ["Source Provenance", "출처와 근거 기록", "보고서 신뢰도와 검토 가능성을 보장"],
-        ],
+        context["concepts"],
     )
     component_table = md_table(
         ["구성 요소", "역할", "입력", "출력"],
+        context["components"],
+    )
+    source_signal_table = md_table(
+        ["자료", "도메인", "분류", "수집 notes에서 뽑은 신호"],
+        context["source_signal_rows"],
+    )
+    quality = context["quality"]
+    quality_table = md_table(
+        ["검증 항목", "결과", "실무 판단"],
         [
-            ["수집기", "공식 문서/영상/예제 검색", "주제, 검색 정책", "source records"],
-            ["정규화기", "자료를 공통 스키마로 정리", "source records", "entities, links"],
-            ["Vault Builder", "Obsidian Markdown 생성", "entities, templates", "topic vault"],
-            ["Report Builder", "HTML/Notion 보고서 생성", "vault, sources", "HTML, Notion Markdown"],
+            ["URL 생존성", f"{quality['link_count']}개 확인 / 실패 {quality['broken_link_count']}개", "실패 링크는 보고서 추천 자료에서 제외하거나 `최신성 검토 필요`로 표시"],
+            ["GitHub 유지보수", f"{quality['github_count']}개 중 active {quality['active_github_count']}개", "active repo만 실습 후보로 우선 검토"],
+            ["YouTube 메타데이터", f"{quality['youtube_count']}개 확인 / Data API {quality['youtube_api_count']}개", "Data API 실패 시 업로드 날짜는 확정하지 않음"],
         ],
     )
     glossary = md_table(
@@ -392,13 +487,23 @@ def professional_report_markdown(topic: str, slug: str, sources: list[dict], vau
 
 ## 1. 주제 개요
 
-- **정의**: `{topic}`은 특정 기술/도구/업무 주제를 공식 문서와 검증 가능한 학습 자료 중심으로 이해하고, 실무 적용 기준까지 정리하는 학습 단위입니다.
+- **정의**: {context["definition"]}
 - **등장 배경**: 도구와 프레임워크가 빠르게 변하면서 단순 개념 요약보다 출처 기반 학습, 실습, 운영 판단 기준이 중요해졌습니다.
-- **해결하려는 문제**: 흩어진 문서, 영상, 예제, 블로그를 한곳에 모아 신뢰도와 실행 우선순위를 판단하기 어렵다는 문제를 해결합니다.
+- **해결하려는 문제**: {context["problem"]}
 - **기존 방식과의 차이**: 단순 북마크가 아니라 공식 자료 우선, YouTube 실링크 검증, GitHub 예제 유지보수 확인, 실무 체크리스트를 함께 제공합니다.
 - **관련 기술/프레임워크**: Markdown, Obsidian, Notion, Tavily, Firecrawl, MCP, GitHub, Mermaid, LLM.
 - **핵심 키워드**: 공식 문서, 실습, 자동화, 출처, vault, 보고서, RAG, MCP, 검증, 운영.
 - **왜 필요한가?**: 학습 내용을 실제 업무에 적용하려면 개념보다 판단 기준, 검증 기준, 실행 순서가 더 중요하기 때문입니다.
+
+### 1.1 Source-grounded 판단 근거
+
+아래 표는 `sources.json`의 notes와 검증 산출물을 보고서에 직접 반영한 것입니다. 이 표가 비어 있거나 일반 문장만 남는다면 수집 품질이 부족하다는 신호입니다.
+
+{source_signal_table}
+
+### 1.2 품질 검증 반영
+
+{quality_table}
 
 ## 2. 핵심 개념 정리
 
@@ -412,7 +517,7 @@ def professional_report_markdown(topic: str, slug: str, sources: list[dict], vau
 
 ### 2.3 쉬운 비유
 
-`{topic}` 학습 보고서는 여행 계획표와 비슷합니다. 공식 문서는 항공권과 숙소 예약 정보처럼 가장 신뢰할 수 있는 기준이고, YouTube 영상은 현지 답사 영상처럼 이해를 돕는 보조 자료입니다. GitHub 예제는 실제로 들고 갈 장비 목록에 가깝기 때문에, 오래됐거나 관리가 안 되면 그대로 쓰기 어렵습니다.
+`{topic}`은 도서관을 새로 짓는 일보다 사서의 업무 규칙을 정하는 일에 가깝습니다. 원문 자료는 서고에 보존하고, LLM은 사서처럼 요약 카드와 연결 색인을 만들며, Obsidian은 사람이 서가를 돌아다니며 검토하는 열람실 역할을 합니다.
 
 ### 2.4 용어 사전
 
@@ -1134,6 +1239,270 @@ def run_report(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_hyperframe_report(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    sources = load_sources(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    markdown_path = run_dir / "notion-upload.md"
+    if not markdown_path.exists():
+        vault_root = ROOT / "vault" / "topics" / slug
+        report_path = latest_report_path(slug) or generate_html_report(topic, slug, sources, vault_root, run_dir)
+        write_text(markdown_path, notion_markdown(topic, slug, sources, vault_root, report_path, run_dir))
+    hyperframe_path = build_hyperframe_report(
+        topic=topic,
+        slug=slug,
+        markdown_path=markdown_path,
+        harness_root=harness_root(),
+        source_count=len(sources),
+        official_count=sum(1 for item in sources if item.get("official")),
+        static_html_path=latest_report_path(slug),
+    )
+    write_text(
+        run_dir / "hyperframe-report.md",
+        f"""# Hyperframe Dynamic HTML Report
+
+- Topic: {topic}
+- Slug: `{slug}`
+- Hyperframe HTML: `{hyperframe_path}`
+- Generated from: `{markdown_path}`
+- Harness root: `{harness_root()}`
+""",
+    )
+    print(f"hyperframe_report={hyperframe_path}")
+    print(f"hyperframe_note={run_dir / 'hyperframe-report.md'}")
+    return 0
+
+
+def run_publish_hyperframe(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    hyperframe_path = latest_hyperframe_report_path(slug)
+    if not hyperframe_path:
+        code = run_hyperframe_report(argparse.Namespace(slug=slug, topic=topic))
+        if code:
+            return code
+        hyperframe_path = latest_hyperframe_report_path(slug)
+    if not hyperframe_path:
+        print(f"Missing Hyperframe report for {slug}", file=sys.stderr)
+        return 1
+    public_dir = Path(args.public_dir) if getattr(args, "public_dir", None) else None
+    metadata = publish_hyperframe_report(
+        slug=slug,
+        hyperframe_html_path=hyperframe_path,
+        public_dir=public_dir,
+        public_base_url=getattr(args, "base_url", None),
+    )
+    write_json(run_dir / "hyperframe-publish.json", metadata)
+    write_text(
+        run_dir / "hyperframe-publish.md",
+        f"""# Hyperframe Publish
+
+- Slug: `{slug}`
+- Source HTML: `{metadata["source_html_path"]}`
+- Published HTML: `{metadata["published_html_path"]}`
+- Public URL: {metadata.get("public_url") or "미설정"}
+- Status: `{metadata["status"]}`
+
+Notion embed requires an HTTPS public URL. If `Public URL` is 미설정, configure `LLM_WIKI_REPORT_PUBLIC_BASE_URL`.
+""",
+    )
+    print(f"hyperframe_published={metadata['published_html_path']}")
+    print(f"hyperframe_public_url={metadata.get('public_url') or ''}")
+    print(f"publish_status={metadata['status']}")
+    return 0
+
+
+def run_verify_light(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    sources = load_sources(slug)
+    urls = [str(item["url"]) for item in sources]
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    links = verify_urls(urls, concurrency=args.concurrency, timeout_seconds=args.timeout)
+    report = SourceQualityReport(slug=slug, mode="light", checked_at=dt.datetime.fromisoformat(now_iso()), links=links)
+    write_json(ROOT / "sources" / "topics" / slug / "normalized" / "link-quality.json", [item.model_dump(mode="json") for item in links])
+    write_json(run_dir / "link-quality.json", [item.model_dump(mode="json") for item in links])
+    write_quality_markdown(run_dir, slug, report)
+    print(f"verified_light={len(links)}")
+    print(f"quality={run_dir / 'source-quality.md'}")
+    return 0
+
+
+def run_verify_deep(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    sources = load_sources(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    github_urls = [str(item["url"]) for item in sources if is_github(str(item["url"]))]
+    youtube_urls = [str(item["url"]) for item in sources if is_youtube(str(item["url"]))]
+    github = verify_github_repos(github_urls)
+    youtube = verify_youtube_urls(youtube_urls)
+    link_quality_path = ROOT / "sources" / "topics" / slug / "normalized" / "link-quality.json"
+    links = []
+    if link_quality_path.exists():
+        from pipeline.models.quality import LinkQuality
+
+        links = [LinkQuality.model_validate(item) for item in json.loads(link_quality_path.read_text(encoding="utf-8"))]
+    report = SourceQualityReport(
+        slug=slug,
+        mode="deep",
+        checked_at=dt.datetime.fromisoformat(now_iso()),
+        links=links,
+        github=github,
+        youtube=youtube,
+    )
+    normalized = ROOT / "sources" / "topics" / slug / "normalized"
+    write_json(normalized / "github-quality.json", [item.model_dump(mode="json") for item in github])
+    write_json(normalized / "youtube-quality.json", [item.model_dump(mode="json") for item in youtube])
+    write_json(run_dir / "github-quality.json", [item.model_dump(mode="json") for item in github])
+    write_json(run_dir / "youtube-quality.json", [item.model_dump(mode="json") for item in youtube])
+    write_quality_markdown(run_dir, slug, report)
+    print(f"verified_github={len(github)}")
+    print(f"verified_youtube={len(youtube)}")
+    return 0
+
+
+def run_verify(args: argparse.Namespace) -> int:
+    if args.mode in {"light", "all"}:
+        code = run_verify_light(args)
+        if code:
+            return code
+    if args.mode in {"deep", "all"}:
+        return run_verify_deep(args)
+    return 0
+
+
+def run_notion_package(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    report_path = latest_report_path(slug)
+    hyperframe_path = latest_hyperframe_report_path(slug)
+    package = build_notion_package(topic, slug, run_dir, report_path, hyperframe_path, hyperframe_public_url(run_dir))
+    print(f"notion_package={run_dir / 'notion-package.json'}")
+    print(f"notion_payload={run_dir / 'notion-payload.json'}")
+    if hyperframe_path:
+        print(f"hyperframe_report={hyperframe_path}")
+    if package.hyperframe_public_url:
+        print(f"hyperframe_public_url={package.hyperframe_public_url}")
+    print(f"title={package.title}")
+    return 0
+
+
+def run_notion_upload(args: argparse.Namespace) -> int:
+    load_dotenv()
+    slug = args.slug
+    topic = args.topic or manifest_topic(slug)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    result_path = run_dir / "notion-upload-result.json"
+    if getattr(args, "include_hyperframe_embed", False):
+        build_notion_package(
+            topic,
+            slug,
+            run_dir,
+            latest_report_path(slug),
+            latest_hyperframe_report_path(slug),
+            hyperframe_public_url(run_dir),
+        )
+    if result_path.exists() and not getattr(args, "force", False):
+        if getattr(args, "update_existing", False) or getattr(args, "include_hyperframe_embed", False):
+            existing = json.loads(result_path.read_text(encoding="utf-8"))
+            page_id = existing.get("page_id")
+            if not page_id:
+                print(f"Missing page_id in {result_path}", file=sys.stderr)
+                return 1
+            package_path = run_dir / "notion-package.json"
+            if not package_path.exists():
+                build_notion_package(topic, slug, run_dir, latest_report_path(slug), latest_hyperframe_report_path(slug), hyperframe_public_url(run_dir))
+            result = update_markdown_page(package_path, page_id, timeout_seconds=args.timeout)
+            print(f"notion_page={result.get('url')}")
+            print(f"result={result_path}")
+            return 0
+        print(f"notion_upload_exists={result_path}")
+        return 0
+    package_path = run_dir / "notion-package.json"
+    if not package_path.exists():
+        build_notion_package(topic, slug, run_dir, latest_report_path(slug), latest_hyperframe_report_path(slug), hyperframe_public_url(run_dir))
+    result = upload_markdown_page(package_path, timeout_seconds=args.timeout)
+    print(f"notion_page={result.get('url')}")
+    print(f"result={run_dir / 'notion-upload-result.json'}")
+    return 0
+
+
+def run_pipeline(args: argparse.Namespace) -> int:
+    load_dotenv()
+    topic = args.topic
+    slug = args.slug or slugify(topic)
+    run_dir = ROOT / "runs" / f"{today()}-{slug}"
+    ensure_dir(run_dir)
+    state = load_state(run_dir, topic, slug)
+    steps = ["collect", "verify_light"]
+    if args.deep_verify:
+        steps.append("verify_deep")
+    steps.extend(["report", "hyperframe_report"])
+    if args.publish_hyperframe or args.include_hyperframe_embed:
+        steps.append("publish_hyperframe")
+    steps.append("notion_package")
+    if args.upload_notion:
+        steps.append("notion_upload")
+    steps.append("validate")
+    if args.from_step:
+        try:
+            steps = steps[steps.index(args.from_step) :]
+        except ValueError:
+            print(f"Unknown step: {args.from_step}", file=sys.stderr)
+            return 1
+    commands = {
+        "collect": lambda: run_collect(argparse.Namespace(topic=topic, slug=slug)),
+        "verify_light": lambda: run_verify_light(argparse.Namespace(slug=slug, concurrency=args.concurrency, timeout=args.timeout)),
+        "verify_deep": lambda: run_verify_deep(argparse.Namespace(slug=slug)),
+        "report": lambda: run_report(argparse.Namespace(slug=slug, topic=topic)),
+        "hyperframe_report": lambda: run_hyperframe_report(argparse.Namespace(slug=slug, topic=topic)),
+        "publish_hyperframe": lambda: run_publish_hyperframe(
+            argparse.Namespace(slug=slug, topic=topic, base_url=args.report_public_base_url, public_dir=args.report_public_dir)
+        ),
+        "notion_package": lambda: run_notion_package(argparse.Namespace(slug=slug, topic=topic)),
+        "notion_upload": lambda: run_notion_upload(
+            argparse.Namespace(
+                slug=slug,
+                topic=topic,
+                timeout=args.notion_timeout,
+                force="notion_upload" in args.force_step,
+                update_existing=False,
+                include_hyperframe_embed=args.include_hyperframe_embed,
+            )
+        ),
+        "validate": lambda: run_validate(argparse.Namespace(slug=slug)),
+    }
+    for step in steps:
+        current = state.steps.get(step)
+        if args.resume and current and current.status == "success" and step not in args.force_step:
+            print(f"skip={step}")
+            continue
+        mark_step(run_dir, state, step, "running")
+        try:
+            code = commands[step]()
+        except Exception as exc:
+            mark_step(run_dir, state, step, "failed", error=str(exc))
+            raise
+        if code:
+            mark_step(run_dir, state, step, "failed", error=f"exit code {code}")
+            return code
+        mark_step(run_dir, state, step, "success")
+    print(f"state={run_dir / '.state.json'}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="LLM wiki automation CLI")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -1156,6 +1525,66 @@ def main(argv: list[str] | None = None) -> int:
     report.add_argument("slug")
     report.add_argument("--topic")
     report.set_defaults(func=run_report)
+
+    hyperframe_report = sub.add_parser("hyperframe-report", help="Generate a Hyperframe-style dynamic HTML report from the Notion markdown")
+    hyperframe_report.add_argument("slug")
+    hyperframe_report.add_argument("--topic")
+    hyperframe_report.set_defaults(func=run_hyperframe_report)
+
+    publish_hyperframe = sub.add_parser("publish-hyperframe", help="Stage Hyperframe HTML for public hosting and record its public URL")
+    publish_hyperframe.add_argument("slug")
+    publish_hyperframe.add_argument("--topic")
+    publish_hyperframe.add_argument("--base-url", help="Override LLM_WIKI_REPORT_PUBLIC_BASE_URL for this publish")
+    publish_hyperframe.add_argument("--public-dir", help="Override LLM_WIKI_REPORT_PUBLIC_DIR for this publish")
+    publish_hyperframe.set_defaults(func=run_publish_hyperframe)
+
+    verify_light = sub.add_parser("verify-light", help="Run async light URL verification")
+    verify_light.add_argument("slug")
+    verify_light.add_argument("--concurrency", type=int, default=10)
+    verify_light.add_argument("--timeout", type=int, default=8)
+    verify_light.set_defaults(func=run_verify_light)
+
+    verify_deep = sub.add_parser("verify-deep", help="Run GitHub ls-remote and YouTube oEmbed verification")
+    verify_deep.add_argument("slug")
+    verify_deep.set_defaults(func=run_verify_deep)
+
+    verify = sub.add_parser("verify", help="Run verification")
+    verify.add_argument("slug")
+    verify.add_argument("--mode", choices=["light", "deep", "all"], default="light")
+    verify.add_argument("--concurrency", type=int, default=10)
+    verify.add_argument("--timeout", type=int, default=8)
+    verify.set_defaults(func=run_verify)
+
+    notion_package = sub.add_parser("notion-package", help="Create retryable Notion upload package JSON")
+    notion_package.add_argument("slug")
+    notion_package.add_argument("--topic")
+    notion_package.set_defaults(func=run_notion_package)
+
+    notion_upload = sub.add_parser("notion-upload", help="Upload the packaged topic report to Notion using NOTION_TOKEN")
+    notion_upload.add_argument("slug")
+    notion_upload.add_argument("--topic")
+    notion_upload.add_argument("--timeout", type=int, default=30)
+    notion_upload.add_argument("--force", action="store_true")
+    notion_upload.add_argument("--update-existing", action="store_true")
+    notion_upload.add_argument("--include-hyperframe-embed", action="store_true")
+    notion_upload.set_defaults(func=run_notion_upload)
+
+    run = sub.add_parser("run", help="Run the full idempotent pipeline")
+    run.add_argument("topic")
+    run.add_argument("--slug")
+    run.add_argument("--resume", action="store_true")
+    run.add_argument("--deep-verify", action="store_true")
+    run.add_argument("--from-step", choices=["collect", "verify_light", "verify_deep", "report", "hyperframe_report", "publish_hyperframe", "notion_package", "notion_upload", "validate"])
+    run.add_argument("--force-step", action="append", default=[])
+    run.add_argument("--upload-notion", action="store_true")
+    run.add_argument("--publish-hyperframe", action="store_true")
+    run.add_argument("--include-hyperframe-embed", action="store_true")
+    run.add_argument("--report-public-base-url")
+    run.add_argument("--report-public-dir")
+    run.add_argument("--notion-timeout", type=int, default=30)
+    run.add_argument("--concurrency", type=int, default=10)
+    run.add_argument("--timeout", type=int, default=8)
+    run.set_defaults(func=run_pipeline)
 
     args = parser.parse_args(argv)
     return args.func(args)

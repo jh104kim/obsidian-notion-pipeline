@@ -1,0 +1,242 @@
+[
+  {
+    "url": "https://gist.github.com/rohitg00/2067ab416f7bbe447c1977edaaa681e2",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/rohitg00/2067ab416f7bbe447c1977edaaa681e2",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 973,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://github.com/Pratiyush/llm-wiki",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Pratiyush/llm-wiki",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 817,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://forum.obsidian.md/t/new-plugin-llm-wiki-turn-your-vault-into-a-queryable-knowledge-base-privately/113223",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://forum.obsidian.md/t/new-plugin-llm-wiki-turn-your-vault-into-a-queryable-knowledge-base-privately/113223",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 451,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:07+09:00"
+  },
+  {
+    "url": "https://github.com/balukosuri/llm-wiki-karpathy",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/balukosuri/llm-wiki-karpathy",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 563,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 1859,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://github.com/Ar9av/obsidian-wiki",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/Ar9av/obsidian-wiki",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 813,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://github.com/megaphone-tokyo/kioku/blob/main/README.ko.md",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/megaphone-tokyo/kioku/blob/main/README.ko.md",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 774,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 590,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=S6w4g2OQlVQ",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=S6w4g2OQlVQ",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 858,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=t61HGh4NsPs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=t61HGh4NsPs",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 805,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-knowledge-base-claude-code/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-knowledge-base-claude-code",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 205,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://medium.com/@urvvil08/andrej-karpathys-llm-wiki-create-your-own-knowledge-base-8779014accd5",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/@urvvil08/andrej-karpathys-llm-wiki-create-your-own-knowledge-base-8779014accd5",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 29,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=cNlvrU-KcRg",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.youtube.com/watch?v=cNlvrU-KcRg",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 800,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://aimaker.substack.com/p/llm-wiki-obsidian-knowledge-base-andrej-karphaty",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://aimaker.substack.com/p/llm-wiki-obsidian-knowledge-base-andrej-karphaty",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 59,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://publish.obsidian.md/nobrain711/wiki/meta/concepts/llm-wiki",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://publish.obsidian.md/nobrain711/wiki/meta/concepts/llm-wiki",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 158,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1sqg5ew/spent_a_weekend_actually_understanding_and/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.reddit.com/r/AI_Agents/comments/1sqg5ew/spent_a_weekend_actually_understanding_and/",
+    "content_type": "text/html",
+    "elapsed_ms": 33,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://levelup.gitconnected.com/beyond-rag-how-andrej-karpathys-llm-wiki-pattern-builds-knowledge-that-actually-compounds-31a08528665e",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://levelup.gitconnected.com/beyond-rag-how-andrej-karpathys-llm-wiki-pattern-builds-knowledge-that-actually-compounds-31a08528665e",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 45,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://datasciencedojo.com/blog/llm-wiki-tutorial/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://datasciencedojo.com/blog/llm-wiki-tutorial/",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 85,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-obsidian-codeex-second-brain/",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-obsidian-codeex-second-brain",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 34,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://medium.com/artificial-intel-ligence-playground/beyond-catastrophic-forgetting-how-to-build-an-llm-wiki-for-the-long-game-8cea92f3868c",
+    "ok": false,
+    "status": 403,
+    "final_url": "https://medium.com/artificial-intel-ligence-playground/beyond-catastrophic-forgetting-how-to-build-an-llm-wiki-for-the-long-game-8cea92f3868c",
+    "content_type": "text/html; charset=UTF-8",
+    "elapsed_ms": 34,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:08+09:00"
+  },
+  {
+    "url": "https://obsidian.md/help/Home",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/help/Home",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 260,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://obsidian.md/help/web-clipper",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://obsidian.md/help/web-clipper",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 611,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://github.com/obsidianmd/obsidian-docs",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/obsidianmd/obsidian-help",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 877,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  },
+  {
+    "url": "https://github.com/obsidianmd/obsidian-clipper",
+    "ok": true,
+    "status": 200,
+    "final_url": "https://github.com/obsidianmd/obsidian-clipper",
+    "content_type": "text/html; charset=utf-8",
+    "elapsed_ms": 668,
+    "error": null,
+    "checked_at": "2026-05-18T13:12:09+09:00"
+  }
+]

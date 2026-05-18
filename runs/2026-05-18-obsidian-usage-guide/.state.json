@@ -1,0 +1,64 @@
+{
+  "topic": "옵시디언 사용법",
+  "slug": "obsidian-usage-guide",
+  "started_at": "2026-05-18T11:51:42+09:00",
+  "updated_at": "2026-05-18T13:07:51+09:00",
+  "steps": {
+    "collect": {
+      "status": "success",
+      "started_at": "2026-05-18T11:51:42+09:00",
+      "completed_at": "2026-05-18T11:54:48+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_light": {
+      "status": "success",
+      "started_at": "2026-05-18T11:51:58+09:00",
+      "completed_at": "2026-05-18T11:54:50+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "verify_deep": {
+      "status": "success",
+      "started_at": "2026-05-18T11:52:01+09:00",
+      "completed_at": "2026-05-18T11:54:56+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "report": {
+      "status": "success",
+      "started_at": "2026-05-18T11:52:06+09:00",
+      "completed_at": "2026-05-18T11:54:56+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "notion_package": {
+      "status": "success",
+      "started_at": "2026-05-18T11:52:06+09:00",
+      "completed_at": "2026-05-18T11:54:56+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "validate": {
+      "status": "success",
+      "started_at": "2026-05-18T11:52:06+09:00",
+      "completed_at": "2026-05-18T11:54:56+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    },
+    "notion_upload": {
+      "status": "success",
+      "started_at": "2026-05-18T13:07:51+09:00",
+      "completed_at": "2026-05-18T13:07:51+09:00",
+      "outputs": [],
+      "reason": null,
+      "error": null
+    }
+  }
+}

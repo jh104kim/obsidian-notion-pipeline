@@ -26,3 +26,4 @@ description: Use after topic collection to generate an Obsidian wiki under vault
 - Use wikilinks for internal notes and Markdown links for external URLs.
 - Current default external vault path is `F:\ai-obsidian\지식창고`.
 - Use the same professional report Markdown for Obsidian, HTML, and Notion.
+- Preserve generated reports under `Reports/` and validation reports under `_reports/`.

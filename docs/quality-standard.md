@@ -42,6 +42,17 @@ last_generated_at:
 - YouTube links are real collected links, not invented placeholders.
 - GitHub examples are labeled with maintenance uncertainty if active status is not verified.
 - The report ends with execution priorities.
+- Light verification results are stored in `link-quality.json`.
+- Deep verification results are stored in `github-quality.json` and `youtube-quality.json`.
+- Notion package artifacts are stored in `notion-package.json` and `notion-payload.json`.
+- Direct Notion upload results are stored in `notion-upload-result.json`.
+- Hyperframe dynamic HTML reports are stored in `LLM_WIKI_HARNESS_ROOT/Hyperframe_{topic-slug}_{yyyymmdd}.html`.
+- Hyperframe slide data is stored in `LLM_WIKI_HARNESS_ROOT/data/hyperframe_{topic-slug}_{yyyymmdd}.json`.
+- Hyperframe public embed metadata is stored in `hyperframe-publish.json` when `publish-hyperframe` runs.
+- Notion Hyperframe embeds must use HTTPS public URLs; local `F:\...` paths are preserved only as review artifacts.
+- Reports should include source-grounded evidence extracted from `sources.json` notes and `source-quality.md`/quality JSON, not only generic template text.
+- API-enriched GitHub checks should record `api_checked`, `activity_status`, `pushed_at`, `stars`, `latest_release`, and `license_name` when available.
+- API-enriched YouTube checks should record `api_checked`, `published_at`, `duration`, `channel_title`, and `view_count` when available.
 
 ## Recommended Handling Mode
 
@@ -60,7 +71,11 @@ The recommended mode is dual-output:
 - repo-local generated output in `vault/topics/{topic-slug}/`
 - optional synced output in `LLM_WIKI_EXTERNAL_VAULT_ROOT/topics/{topic-slug}/`
 - HTML report output in `LLM_WIKI_HARNESS_ROOT`
+- Hyperframe dynamic HTML report output in `LLM_WIKI_HARNESS_ROOT`
+- Hyperframe public staging output in `LLM_WIKI_REPORT_PUBLIC_DIR`
 - Notion upload Markdown in `runs/{date}-{topic-slug}/notion-upload.md`
+- Notion retry payloads in `runs/{date}-{topic-slug}/notion-package.json` and `notion-payload.json`
+- Notion API upload result in `runs/{date}-{topic-slug}/notion-upload-result.json`
 
 This keeps the repository auditable while allowing Obsidian to open a stable user-facing vault elsewhere.
 
