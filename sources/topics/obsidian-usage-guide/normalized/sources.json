@@ -1,0 +1,200 @@
+[
+  {
+    "source_id": "8dde069c64a2",
+    "topic": "obsidian-usage-guide",
+    "title": "Home - Obsidian Help",
+    "url": "https://obsidian.md/help/Home",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Welcome to the official Obsidian Help site, where you can find tips and guides on how to use Obsidian. For API documentation visit the Obsidian Developer Docs."
+  },
+  {
+    "source_id": "b28fd72a8fd7",
+    "topic": "obsidian-usage-guide",
+    "title": "홈 - Obsidian 도움말",
+    "url": "https://obsidian.md/ko/help/%ED%99%88",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Obsidian 공식 도움말 사이트예요. 여기에서 Obsidian 사용 방법과 참고 자료를 확인할 수 있어요. API 문서는 Obsidian Developer Docs를 참고하세요."
+  },
+  {
+    "source_id": "7d55c581df88",
+    "topic": "obsidian-usage-guide",
+    "title": "Introduction to Bases - Obsidian Help",
+    "url": "https://obsidian.md/help/bases",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "# Introduction to Bases - Obsidian Help\n\nImage 1Obsidian Help\n\nEnglish\n   English\n   العربية\n   Català\n   Čeština\n   Dansk\n   Deutsch\n   Ελληνικά\n   Español\n   فارسی\n   Suomi\n   Français\n   עברית\n   Magyar\n   Bahasa Indonesia\n   Italiano\n   日本語\n   ខ្មែរ\n   한국어\n   Nederlands\n   Norsk\n   Polski\n   Português\n   Português (Brasil)\n   Русский\n   Slovenčina\n   Svenska\n   ภาษาไทย\n   Türkçe\n   Українська\n   Tiếng Việt\n   中文\n   繁體中文\n\nGetting started\n\nImport notes\n\nUser interface\n\nEditing and formatting\n\nLinking notes and files\n\nFiles and folders\n\nPlugins\n\nBases\n\nIntroduction to Bases\n\nCreate a base\n\nViews\n\nBases syntax\n\nFunctions\n\nFormulas\n\nLayouts\n\nObsidian Publish\n\nObsidian Sync\n\nObsidian Web Clipper\n\nExtending Obsidian\n\nContributing to Obsidian\n\nLicenses and payment\n\nTeams\n\nObsidian [...] ## How to use bases\n\n   Create a base\n       Learn how to create and embed a base.\n\n   Views\n       Explore layouts, filter, sort, and group properties.\n\n   Formulas\n       Create calculations using data from other properties.\n\n   Functions\n       Functions you can use in formulas and filters.\n\n   Bases syntax\n       How base files are formatted.\n\n## View types\n\nView can be displayed with different layouts. Additional layouts can be added by Community plugins.\n\n   Table\n       Display files as rows with columns that show properties of those files.\n\n   List\n       Display files as a list with bulleted or numbered markers.\n\n   Cards\n       Display files as a grid. Lets you create gallery-like views with images.\n\n   Map\n       Display files as pins on an interactive map.\n\nLinks to this page [...] Licenses and payment\n\nTeams\n\nObsidian\n\nHelp and support\n\nHome\n\nImage 2Obsidian Help\n\nEN\n   English\n   العربية\n   Català\n   Čeština\n   Dansk\n   Deutsch\n   Ελληνικά\n   Español\n   فارسی\n   Suomi\n   Français\n   עברית\n   Magyar\n   Bahasa Indonesia\n   Italiano\n   日本語\n   ខ្មែរ\n   한국어\n   Nederlands\n   Norsk\n   Polski\n   Português\n   Português (Brasil)\n   Русский\n   Slovenčina\n   Svenska\n   ภาษาไทย\n   Türkçe\n   Українська\n   Tiếng Việt\n   中文\n   繁體中文\n\n# Introduction to Bases\n\n```yaml\npermalink: bases\naliases:\n  - Bases\n  - Base\ncssclasses:\n  - list-cards\n  - list-cards-mobile-full\ndescription: Create database-like views of your notes, formatted as tables or cards. Edit, sort, and filter files using their properties.\n```"
+  },
+  {
+    "source_id": "77fa620f926d",
+    "topic": "obsidian-usage-guide",
+    "title": "Obsidian - Sharpen your thinking",
+    "url": "https://obsidian.md/",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Optimized for performance.\n:   Obsidian Publish sites are fast, mobile-friendly, and optimized for SEO, no configuration required.\n\nExample of Obsidian Help site powered by Obsidian Publish\n\nExplore the Obsidian Help site, powered by Obsidian Publish.\n\n## It’s your time to shine.\n\nGet Obsidian\n\nJoin us on Discord\n\nGet help, ask questions, meet other Obsidian users, and learn about their setup. Discussion forum\n\nPost feature requests, report bugs, and explore in-depth discussions about knowledge management. Developer docs\n\nLearn how to build your own Obsidian plugins and themes, using our open API and documentation. [...] - Obsidian saves notes as text files.\n\n+ Obsidian stores your notes locally as plain text Markdown files.\n\n- Create links between your notes\n\n- Use tags to organize your ideas\n\n+ - Build your own personal wiki\n\nShared vaults\n\nInvite by email...\n\nEX\n\nErica Xu\n\nOwner\n\nSA\n\nSteph Ango\n\nCan edit\n\nLC\n\nLiam Cain\n\nCan edit\n\nTG\n\nTony Grosinger\n\nCan edit\n\n## Publish instantly.\n\nTurn your notes into an online wiki, knowledge base, documentation, or digital garden. Learn more.\n\nSeamless editing.\n:   Publish your notes instantly from the Obsidian app, and make it easy for readers to explore your web of ideas.\n\nCustomization.\n:   Control the look and feel of your site with themes, custom domains, password protection, and more. [...] ✓ Andrew\n\nGarrett\n\nResearch ryokans in Kyoto\n\nItinerary\n\n1\n\nYour thoughts are yours.\n:   Obsidian stores notes privately on your device, so you can access them quickly, even offline. No one else can read them, not even us.\n\nYour mind is unique.\n:   With thousands of plugins and themes, you can shape Obsidian to fit your way of thinking.\n\nYour knowledge should last.\n:   Obsidian uses open file formats, so you’re never locked in. You own your data for the long term.\n\nObsidian\n\nFree without limits.  \n  Download now\n\n## Spark ideas.\n\nFrom personal notes to journaling, knowledge bases, and project management, Obsidian gives you the tools to come up with ideas and organize them."
+  },
+  {
+    "source_id": "1450b7296ce6",
+    "topic": "obsidian-usage-guide",
+    "title": "옵시디언 클래스 Chapter 2 - 데이터웨이브",
+    "url": "https://publish.obsidian.md/datawave/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4/%EC%98%B5%EC%8B%9C%EB%94%94%EC%96%B8+%ED%81%B4%EB%9E%98%EC%8A%A4+Chapter+2",
+    "source_type": "community",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "[!tip] 옵시디언 내부 링크 사용법 > 옵시디언에서는 노트 제목을 대괄호 두 개로 감싸면 내부 링크가 자동 생성됩니다. > 링크를 클릭하면 해당 노트로 이동할 수"
+  },
+  {
+    "source_id": "2813d1bbd82c",
+    "topic": "obsidian-usage-guide",
+    "title": "GitHub - POBSIZ/obsidian-diary: Obsidian Diary · GitHub",
+    "url": "https://github.com/pobsiz/obsidian-diary",
+    "source_type": "github",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "### Navigation\n\n## Settings\n\n| Setting | Description |\n --- |\n| Language | UI language (English / 한국어) |\n| Planner folder | Folder for date and range notes (default: `Planner`) |\n| Date format | Filename date format (default: `YYYY-MM-DD`) |\n| Show holidays | Show public holidays in the planner |\n| Holiday country | Country for holidays (South Korea, US, Japan, China, UK, Germany, France, Australia, Canada, Taiwan) |\n| Mobile bottom padding | Bottom padding (rem) on mobile so the table is not covered by the tools tab |\n| Mobile cell width | Width (rem) of month cells on mobile |\n\n`Planner`\n`YYYY-MM-DD`\n\n## File formats [...] | Name | | Name | Last commit message | Last commit date |\n ---  --- \n| Latest commit   History43 Commits   43 Commits | | |\n| .github/workflows | | .github/workflows |  |  |\n| docs | | docs |  |  |\n| locales | | locales |  |  |\n| scripts | | scripts |  |  |\n| src | | src |  |  |\n| .editorconfig | | .editorconfig |  |  |\n| .gitignore | | .gitignore |  |  |\n| .npmrc | | .npmrc |  |  |\n| AGENTS.md | | AGENTS.md |  |  |\n| LICENSE | | LICENSE |  |  |\n| README.md | | README.md |  |  |\n| esbuild.config.mjs | | esbuild.config.mjs |  |  |\n| eslint.config.mts | | eslint.config.mts |  |  |\n| manifest.json | | manifest.json |  |  |\n| obsidian-reminder-endpoint-spec.md | | obsidian-reminder-endpoint-spec.md |  |  |\n| package-lock.json | | package-lock.json |  |  | [...] | package-lock.json | | package-lock.json |  |  |\n| package.json | | package.json |  |  |\n| pnpm-lock.yaml | | pnpm-lock.yaml |  |  |\n| styles.css | | styles.css |  |  |\n| tsconfig.json | | tsconfig.json |  |  |\n| version-bump.mjs | | version-bump.mjs |  |  |\n| versions.json | | versions.json |  |  |\n| View all files | | |"
+  },
+  {
+    "source_id": "56f8da8a363a",
+    "topic": "obsidian-usage-guide",
+    "title": "GitHub - teddylee777/obsidian-templater: Obsidian Templater templates to make my life easier · GitHub",
+    "url": "https://github.com/teddylee777/obsidian-templater",
+    "source_type": "github",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "## License\n\nMIT License\n\nCopyright (c) 2025 테디노트\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software. [...] 좋은 인사이트를 주신 두 분께 감사드립니다.\n\n참고 자료\n\n데모 영상\n\nObsidian + Dify 연동하여 RAG / Agent / Workflow 사용하기\n\nObsidian + Dify 연동하여 RAG / Agent / Workflow 사용하기\n\nObsidian + Dify 연동하여 RAG / Agent / Workflow 사용하기\n\nObsidian Templater 를 활용한 메타데이터, 제목, 요약 자동화\n\nObsidian Templater 를 활용한 메타데이터, 제목, 요약 자동화\n\nObsidian Templater 를 활용한 메타데이터, 제목, 요약 자동화\n\n## 준비사항\n\n## Template 소개\n\n## 예시\n\n태그 자동 생성\n\n태그 자동 생성\n\n요약 자동 생성\n\n요약 자동 생성\n\n주제 자동 생성\n\n주제 자동 생성\n\n## Templater 설치 및 활용 강의(YouTube)\n\nTemplater 설치 및 활용 강의\n\nTemplater 설치 및 활용 강의\n\n## License\n\nMIT License\n\nCopyright (c) 2025 테디노트 [...] ## Navigation Menu\n\n# Search code, repositories, users, issues, pull requests...\n\n# Provide feedback\n\nWe read every piece of feedback, and take your input very seriously.\n\n# Saved searches\n\n## Use saved searches to filter your results more quickly\n\nTo see all available qualifiers, see our documentation.\n\n# teddylee777/obsidian-templater\n\n## Folders and files\n\n| Name | | Name | Last commit message | Last commit date |\n ---  --- \n| Latest commit   History8 Commits   8 Commits | | |\n| assets | | assets |  |  |\n| dify | | dify |  |  |\n| templates | | templates |  |  |\n| README.md | | README.md |  |  |\n| View all files | | |\n\n## Latest commit\n\n## History\n\n## Repository files navigation\n\n# Obsidian Templater\n\n본 Template 은 구요한 교수님의 Obsidian AI 활용 원데이 세미나와 안피곤의 성장블로그의 내용을 참고하여 만들었습니다."
+  },
+  {
+    "source_id": "cadd8434b1f7",
+    "topic": "obsidian-usage-guide",
+    "title": "HTML 콘텐츠 - Obsidian 도움말",
+    "url": "https://obsidian.md/ko/help/html",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Obsidian은 노트를 원하는 방식으로 표시하거나 웹 페이지를 삽입할 수 있도록 HTML을 지원해요. 노트 내에서 HTML을 허용하면 위험이 따라요."
+  },
+  {
+    "source_id": "f79aabcce9d9",
+    "topic": "obsidian-usage-guide",
+    "title": "스타일 가이드 - Obsidian 도움말",
+    "url": "https://obsidian.md/ko/help/style-guide",
+    "source_type": "official",
+    "publisher": "",
+    "official": true,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Obsidian 문서는 이 페이지의 스타일 가이드를 따라요. 이 가이드는 업계 모범 사례, 특히 Google 개발자 문서 스타일 가이드와 Microsoft 스타일 가이드를 바탕으로"
+  },
+  {
+    "source_id": "a9b2f9e2a9c1",
+    "topic": "obsidian-usage-guide",
+    "title": "Claude Code 실전 가이드 - 데이터웨이브",
+    "url": "https://publish.obsidian.md/datawave/%ED%81%B4%EB%A1%9C%EB%93%9C+%ED%81%B4%EB%9E%98%EC%8A%A4/Claude+Code+%EC%8B%A4%EC%A0%84+%EA%B0%80%EC%9D%B4%EB%93%9C",
+    "source_type": "community",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "# Claude Code 실전 가이드 - 데이터웨이브 - Obsidian Publish\n\nImage 1데이터웨이브\n\nMCP 클래스\n\n경복대 특강\n\n노코드 자료\n\n데이터 대시보드\n\n데이터 클래스\n\n데이터베이스 클래스\n\n리스크 리서치\n\n리포트 자동화\n\n매거진 리서치\n\n부동산 리서치\n\n사업계획서\n\n시스템 프롬프트\n\n에이전트 클래스\n\n옵시디언 클래스\n\n요약 노트\n\n웹 클리핑\n\n유저 프롬프트\n\n유튜브 크롤링\n\n이커머스 클래스\n\n자동화 노드\n\n자동화 부가자료\n\n자동화 스크립트\n\n자동화 시나리오\n\n자동화 에이전트\n\n자동화 클래스\n\n클로드 코드\n\n클로드 클래스\n\n2026-04-25 바이브코딩 특강\n\n2026-04-25 스킬 분류표\n\nClaude Code 설치 가이드\n\nClaude Code 수업안 6차시\n\nClaude Code 실전 가이드\n\nClaude Code 추가 가이드\n\n트렌드 리서치\n\n학술지 크롤링\n\nImage 2데이터웨이브\n\n# Claude Code 실전 가이드 [...] #### 용도별 큐레이션 — 지식 관리\n\n| 용도 | 스킬 |\n --- |\n| 세션 종료 | `session-handoff` → Obsidian 볼트에 저장 |\n| 학습 기록 | `learn-rule` → `02_Learnings/` |\n| 주간 회고 | `retro` → `03_Retros/` |\n| 설계 결정 | `brainstorming` → `06_Designs/` |\n| 리서치 결과 | `prometheus-planning` → `05_Research/` |\n| 볼트 검색 | `qmd-search` · `qmd-manage` |\n| 지식 그래프 | `graphify` · `wiki` (9-verb 통합) |\n| 볼트 저장 | `vault-save` (자동 호출 체인) |\n\n#### 용도별 큐레이션 — 디자인 [...] 핵심 에이전트\n\n```markdown\n분석/설계: explore(Haiku), analyst(Opus), planner(Opus), architect(Opus)\n구현: executor(Sonnet), deep-executor(Opus), debugger(Sonnet), build-fixer(Sonnet)\n검증: verifier(Sonnet), test-engineer(Sonnet)\n리뷰: quality-reviewer(Sonnet), security-reviewer(Sonnet), code-reviewer(Opus)\n기타: designer(Sonnet), writer(Haiku), scientist(Sonnet), critic(Opus)\n```\n\n   주요 스킬\n\n```bash\n# 완전 자율 실행 (아이디어 → 완성 코드)\n> /oh-my-claudecode:autopilot 로그인 페이지 만들어줘\n\n# 끝날 때까지 반복 (시지프스 전략)\n> /oh-my-claudecode:ralph 모든 타입 에러를 0개로 만들어줘\n\n# 최대 병렬성 (여러 파일 동시 수정)\n> /oh-my-claudecode:ultrawork 5개 컴포넌트를 동시에 리팩토링해줘\n\n# N개 에이전트 팀 협업\n> /oh-my-claudecode:team 인증 시스템 전체 구축\n\n# 전략 계획 (Planner + Architect + Critic 합의)\n> /oh-my-claudecode:plan API 리디자인 계획\n\n# 딥 분석\n> /oh-my-claudecode:analyze 이 메모리 누수의 원인 찾아줘"
+  },
+  {
+    "source_id": "b3ad08eabd0b",
+    "topic": "obsidian-usage-guide",
+    "title": "LLM Wiki",
+    "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+    "source_type": "github",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Marp is a markdown-based slide deck format. Obsidian has a plugin for it. Useful for generating presentations directly from wiki content.\n   Dataview is an Obsidian plugin that runs queries over page frontmatter. If your LLM adds YAML frontmatter to wiki pages (tags, dates, source counts), Dataview can generate dynamic tables and lists.\n   The wiki is just a git repo of markdown files. You get version history, branching, and collaboration for free. [...] 1.   Also new: \"synthadoc plugin install\" CLI installs the Obsidian plugin directly without locating the plugins directory manually; a contradiction detection end-to-end demo in the AI research wiki; and a decision cache fix that makes purpose.md changes immediately effective rather than serving stale decisions until source content changes.\n\nRelease notes:\n\n 👉 \n\nDocs:\n\n 👉 [Quick orientation and feature overview] \n\n 👉 [Up and running in minutes] \n\nFeedback on v0.4.0 is very welcome.\n\nSorry, something went wrong.\n\n### Uh oh!\n\nThere was an error while loading. Please reload this page.\n\nImage 6: @cagataysengor\n\n Copy link  Copy Markdown \n\n### cagataysengor commented May 11, 2026\n\nAgentic RAG → Agentic LLM Wiki\n\nQuick follow-up on this. [...] ## The core idea\n\n write the wiki yourself — the LLM writes and maintains all of it. You're in charge of sourcing, exploration, and asking the right questions. The LLM does all the grunt work — the summarizing, cross-referencing, filing, and bookkeeping that makes a knowledge base actually useful over time. In practice, I have the LLM agent open on one side and Obsidian open on the other. The LLM makes edits based on our conversation, and I browse the results in real time — following links, checking the graph view, reading the updated pages. Obsidian is the IDE; the LLM is the programmer; the wiki is the codebase.\n\nThis can apply to a lot of different contexts. A few examples:"
+  },
+  {
+    "source_id": "1f7507ad357a",
+    "topic": "obsidian-usage-guide",
+    "title": "15분만에 훑어보는 옵시디언 사용법 - YouTube",
+    "url": "https://www.youtube.com/watch?v=ZuEu8SDqHOE",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "이번 영상은 15분만에 훑어보는 옵시디언 (Obsidian) 의 전반적인 기능들입니다. 복잡한 기능들을 처음부터 모두 익힐 필요없이 핵심만 간략하게 익히"
+  },
+  {
+    "source_id": "2e3e0f9748f9",
+    "topic": "obsidian-usage-guide",
+    "title": "Obsidian Webinar - YouTube",
+    "url": "https://www.youtube.com/watch?v=nntruv4ulbI",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "We were joined by Salboy, the developers behind Obsidian, for a live webinar exploring the Manchester opportunity in detail."
+  },
+  {
+    "source_id": "28f2c371128b",
+    "topic": "obsidian-usage-guide",
+    "title": "옵시디언 사용법 A to Z - YouTube",
+    "url": "https://www.youtube.com/playlist?list=PL-KPFbwFiAWA3bR3QSK3w6r_XM0KRzEFl",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "옵시디언을 활용하여 독서노트 작성이나 스터디, 지식관리 등 세컨드브레인을 구축하려고 하시는 분들이 처음부터 쉽게 따라하실 수 있는 영상입니다. ...more"
+  },
+  {
+    "source_id": "2c240e5704c1",
+    "topic": "obsidian-usage-guide",
+    "title": "옵시디언 쌩 기초는 탄탄하게, 이 한 영상으로 완벽하게 익히세요.",
+    "url": "https://www.youtube.com/watch?v=KA1xjWQsex8",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "... 사용하는 꿀팁 1:39:32 (04) 나가는 링크(Outgoing Link)와 백 ... 유튜브: @thebetter-today - 오픈카톡방: https://open.kakao.com/o"
+  },
+  {
+    "source_id": "a1470382f79b",
+    "topic": "obsidian-usage-guide",
+    "title": "아내와 함께하는 옵시디언 튜토리얼 01편 - 노트 연결하기 (개인지식 ...",
+    "url": "https://www.youtube.com/watch?v=0DNNOBCdtbU",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "... 옵시디언으로 정리 02:50 카테고리별 지식 메모 구조화 경험 04:00 독서 메모 작성법 & 고전 독서 사례 06:00 옵시디언 연결 기능 사용법 ([[예시]"
+  },
+  {
+    "source_id": "9c9313816445",
+    "topic": "obsidian-usage-guide",
+    "title": "[클로드 코드 + 옵시디언] AI 개인지식관리 (제텔카스텐 & PKM) 15분 완벽 가이드!",
+    "url": "https://www.youtube.com/watch?v=veA3bpAWJQA",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "601 Likes\n\n20,764 Views\n\nSep 13 2025\n\nHere's a 15-minute tutorial on how to build an AI-powered Personal Knowledge Management (PKM) system using Obsidian and Claude Code. We'll guide you through the Zettelkasten memo method and PARA structure to easily get started with your AI-based knowledge network. 👉 Coaching Program Guide (Includes Webinar Replay)  📌 Time Stamp 00:00 - Introduction & Problem Raising 02:00 - Claude Code Installation & Initial Setup 03:00 - Creating the Zettelkasten Folder Structure 07:20 - Creating a Zettelkasten Template 09:00 - Creating Permanent Memos & Managing Linked Ideas 13:30 - Introduction to Long-Term Knowledge Management & Knowledge Arc 2.0…...more \n\n...more Show less \n\nHow this was made\n\nAuto-dubbed [...] 52:33 카파시의 LLM Wiki로 나만의 AI 세컨드 브레인 만들기, 이것만 보세요— 클로드 코드 × 옵시디언 × Graphify 브레인 트리니티 (Brain Trinity)47K views • 1 month ago Live Playlist ()Mix (50+)55:41 ‘옵시디언’으로 내 지식을 쌓고 연결하고 편하게 꺼내쓰자 (커맨드스페이스 구요한 대표)티타임즈TV 40K views • 11 months ago Live Playlist ()Mix (50+)14:44 Give Me 15 Minutes. I'll Teach You 80% of Obsidian Linking Your Thinking with Nick Milo 1.1M views • 7 months ago Live Playlist ()Mix (50+)39:21 AI 에이전트 100개를 한 번에 관리하는 1인 유니콘 개발자 (커서맛피아 최수민님)빌더 조쉬 Builder Josh 174K views • 5 months ago Live Playlist ()Mix (50+)37:12 The Man Who Built a Second Brain with Obsidian | Interview with Knowledge Management Expert Yooha...윤자동 19K views • 7 months ago Live Playlist ()Mix (50+)26:26 옵시디언에 클로드 코드 연결하면 이런 일이 가능합니다 | 정보 정리부터 사업 시스템까지 obsidian & claude code 태오의 실행 비즈니스 | AI 에이전트 14K views • [...] obsidian & claude code 태오의 실행 비즈니스 | AI 에이전트 14K views • 4 days ago Live Playlist ()Mix (50+)26:47 안쓰면 손해! 클로드코드가 내 노하우를 나무위키처럼 정리해줍니다 (feat. 안드레 카파시)시민개발자 구씨 39K views • 1 month ago Live Playlist ()Mix (50+)18:17 AI 잘쓰는 사람들이 요즘 클로드 스킬에 미쳐있는 이유 | 클로드 쓴다면 무조건 이 기능 쓰셔야합니다 (200% 활용법 전부 공개)긍정필터 224K views • 1 month ago Live Playlist ()Mix (50+)10:46 Claude Code 비용 80% 절감하는 settings.json 3줄과 14만명이 쓰는 everything-claude-code 설정법 헤이제임스 - AI 쉽게 배우기 105K views • 1 month ago Live Playlist ()Mix (50+)39:41 클로드 코드는 옵시디언으로 비로소 완성됩니다. 진짜 자동화 협업 사례를 보여드리겠습니다. (셀피쉬클럽 젬마님)빌더 조쉬 Builder Josh 17K views • 2 weeks ago Live Playlist ()Mix (50+)39:19 AI 마스터의 기록과 정보 검색 방법 (천만원 짜리 강의) - 구요한, obsidian 엘랑비탈 AI 50K views • 1 year ago Live Playlist ()Mix (50+)28:43 My AI Agent Transition (w. Claude Code,"
+  },
+  {
+    "source_id": "b1b288c460d2",
+    "topic": "obsidian-usage-guide",
+    "title": "Explore our Webinar's",
+    "url": "https://www.obsidianagency.com/webinar",
+    "source_type": "learning",
+    "publisher": "",
+    "official": false,
+    "captured_at": "2026-05-18T08:59:53+09:00",
+    "notes": "Paper Planes is now Obsidian - Learn more\n\nObsidian text logo\n\nWhite globe\n\nWhite globe\n\nEnglish\n\nDanish\n\nFinnish\n\nGerman\n\nLet´s talk\n\nArrow right\n\ncross\n\n# Explore our webinars\n\nSuper graphic that is round with blue and green tones\n\n### Calender\n\nOn demand\n\n###### Sweden awaits. Here's how you build a strong digital presence from day one.\n\nMark Jonassen\n\nSimon Hemph\n\n11 May\n\n13:00 - 14:00\n\nDanish\n\nLearn moreLearn moreLearn more\n\nWebinar\n\nUpcoming:\n\n11/5/26\n\nOn demand\n\n###### Get greater creative output: How to scale content that performs.\n\nChristoffer Sandau\n\n.webp)\n\nJonas Noer Petersen\n\n11 May\n\n10:00 - 10:45\n\nDanish\n\nLearn moreLearn moreLearn more\n\nWebinar\n\nUpcoming:\n\nOn demand\n\n###### AI Masterclass: Strategien for en AI- first marketing-fremtid\n\nNicklas Lindby\n\nEmil Eriksen [...] Danish\n\nLearn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\nOn demand\n\n###### Consent Mode V2, Cookie Consent & the Phasing Out of Cookies\n\nHalfdan Timm\n\n10 Jan\n\nDanish\n\nLearn moreLearn moreWatch now\n\nObsidian logo\n\nEnglish\n\nDanish\n\nFinnish\n\nGerman\n\nSign up to our newsletter\n\nThank you! Your submission has been received!\n\nOops! Something went wrong while submitting the form\\\n\nServices\n\nAI\n\nOrganic Social\n\nMedia Activation\n\nMarketing Automation\n\nWebsite Development\n\nSocial Ads\n\nDigital Strategy\n\nCreative Production\n\nOrganic Search\n\nPaid Search\n\nTracking\n\nAbout usCareersContactEventsPrivacy PolicyWhistleblower\n\nBanja Luka\n\n© 2025 Obsidian Digital A/S. All rights reserved\n\nCVR nr.: 37407739 [...] Learn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\n20/2/25\n\nOn demand\n\n###### From top line to bottom line: Maximize profit in your e-commerce business\n\nMorten Bie\n\n20 Feb\n\nDanish\n\nLearn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\n11/2/25\n\nOn demand\n\n###### The Perfect Digital Marketing Tracking-setup in 2025\n\nVille Peltari\n\nHalfdan Timm\n\n11 Feb\n\n08:00 - 09:00\n\nEnglish\n\nLearn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\n6/2/25\n\nOn demand\n\n###### Programmatic SEO in 2025\n\nJaakko Soudunsaari\n\n6 Feb\n\n09:00-10:00\n\nFinnish\n\nLearn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\n24/1/25\n\nOn demand\n\n###### AI-driven SEO on Shopify\n\nHalfdan Timm\n\nCasper Høeg Pedersen\n\n24 Jan\n\n10:00-11:00\n\nDanish\n\nLearn moreLearn moreWatch now\n\nWebinar\n\nUpcoming:\n\n6/12/24\n\nOn demand"
+  }
+]

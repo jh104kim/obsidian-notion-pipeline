@@ -1,0 +1,18 @@
+defaults:
+  confidence: medium
+  review_status: needs-review
+  generated: true
+vault:
+  topic_root: "vault/topics/{topic-slug}"
+  index: "_index.md"
+  concepts: "Concepts"
+  sources: "Sources"
+  learning: "Learning"
+  reports: "_reports"
+source_priority:
+  - official_docs
+  - official_blog
+  - official_github
+  - official_webinar
+  - community_learning
+  - general_web

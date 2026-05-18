@@ -3,4 +3,4 @@ if "%OBSIDIAN_API_KEY%"=="" (
   echo OBSIDIAN_API_KEY is required.
   exit /b 1
 )
-"C:\Users\user\.local\bin\uvx.exe" mcp-obsidian
+wsl.exe env OBSIDIAN_API_KEY=%OBSIDIAN_API_KEY% python3 /mnt/f/ai-app-dev/03-obsidian-notion/obsidian_mcp_proxy.py

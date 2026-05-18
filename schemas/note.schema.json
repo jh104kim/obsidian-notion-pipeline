@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Note",
+  "type": "object",
+  "required": ["id", "type", "topic", "title", "path"],
+  "properties": {
+    "id": { "type": "string" },
+    "type": { "type": "string" },
+    "topic": { "type": "string" },
+    "title": { "type": "string" },
+    "path": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "source_ids": { "type": "array", "items": { "type": "string" } },
+    "confidence": { "type": "string" },
+    "review_status": { "type": "string" },
+    "generated": { "type": "boolean" },
+    "last_generated_at": { "type": "string" }
+  },
+  "additionalProperties": true
+}

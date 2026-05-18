@@ -13,6 +13,7 @@
 - Obsidian Local REST API는 Windows 내부 `http://127.0.0.1:27123`에서 정상 응답합니다.
 - WSL에서 Windows `127.0.0.1`로 직접 접근할 수 없어, `obsidian_mcp_proxy.py`를 통해 PowerShell 경유 REST 호출을 수행하도록 MCP 서버를 등록했습니다.
 - `obsidian_mcp_proxy.py`는 수동 MCP 프로토콜 테스트에서 `obsidian_list_files_in_vault` 호출에 성공했습니다.
+- Codex에 보이는 `Auth: Unsupported`는 이 서버가 stdio 프록시라서 정상입니다.
 - 현재 실행 중인 Codex 대화 세션/비대화 세션은 새 로컬 MCP 도구를 즉시 노출하지 않아, Codex에서 직접 도구 호출하려면 세션 재시작이 필요할 수 있습니다.
 - REST API 기준으로 `Travel/2026_Oze_Trekking/` 파일 목록과 `README.md` 내용 조회를 검증했습니다.
 

@@ -1,0 +1,27 @@
+topic: "Claude Code agent teams, subagents, Codex subagents, and Gemini CLI subagents"
+slug: "ai-coding-agent-teams"
+status: "collected"
+created_at: "2026-05-18T00:00:00+09:00"
+updated_at: "2026-05-18T00:00:00+09:00"
+scope:
+  include:
+    - "Claude Code agent teams"
+    - "Claude Code subagents"
+    - "Claude Code forked subagents"
+    - "OpenAI Codex subagents and custom agents"
+    - "Gemini CLI subagents and extensions"
+    - "project operating patterns"
+    - "official links"
+    - "learning videos and webinars"
+  exclude:
+    - "general multi-agent theory not tied to these tools"
+    - "unverified product rumors"
+preferred_sources:
+  - "official docs"
+  - "official developer blogs"
+  - "official GitHub repositories"
+  - "official webinars or videos"
+  - "high-quality community videos clearly labeled as community"
+vault_path: "vault/topics/ai-coding-agent-teams"
+review_status: "needs-review"
+confidence: "medium"
